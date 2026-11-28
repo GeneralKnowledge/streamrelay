@@ -1,0 +1,140 @@
+{
+ "broadcast_id": "01a223ed-e7c1-76cb-99f1-0ce8c749188c",
+ "offline_windows_rel_s": [
+  [
+   30.0,
+   70.0
+  ],
+  [
+   120.0,
+   140.0
+  ]
+ ],
+ "viewer_warning_lines": [],
+ "recording_seconds": 289.1,
+ "source_seconds_shown": 240,
+ "source_seconds_range": [
+  0,
+  239
+ ],
+ "source_frame_largest_step": 1,
+ "clock_mapping": {
+  "offset_frames": 60,
+  "recorded_switches": 4,
+  "max_mismatch_frames": 0
+ },
+ "final_delay_s": 42.1,
+ "total_offline_s": 60.0,
+ "holding_s": 34.1,
+ "cpu_mean_core": 0.218,
+ "cpu_by_showing": {
+  "starting": 0.224,
+  "footage": 0.225,
+  "holding": 0.186,
+  "ended": 0.153
+ },
+ "cpu_max_1s": 0.506,
+ "late_ticks": 4,
+ "late_max_s": 0.123,
+ "phone_puts": {
+  "201": 120
+ },
+ "phone_acknowledged": 120,
+ "phone_segments": 120,
+ "store_play_results": {
+  "played": "120"
+ },
+ "checks": [
+  {
+   "name": "publish sessions at the receiver",
+   "passed": true,
+   "value": 1,
+   "gate": "1"
+  },
+  {
+   "name": "viewer sessions (no reconnect)",
+   "passed": true,
+   "value": 1,
+   "gate": "1"
+  },
+  {
+   "name": "viewer disconnected only after the broadcast ended",
+   "passed": true,
+   "value": true,
+   "gate": "True"
+  },
+  {
+   "name": "viewer warnings",
+   "passed": true,
+   "value": 0,
+   "gate": "0"
+  },
+  {
+   "name": "video PTS strictly increasing",
+   "passed": true,
+   "value": "0 non-increasing of 8674",
+   "gate": "0"
+  },
+  {
+   "name": "video gaps over 1.5 frames",
+   "passed": true,
+   "value": "0 (max 34.0 ms)",
+   "gate": "0"
+  },
+  {
+   "name": "audio gaps over 25 ms",
+   "passed": true,
+   "value": "0 (max 1.0 ms)",
+   "gate": "0"
+  },
+  {
+   "name": "footage frames in source order, none twice",
+   "passed": true,
+   "value": "7200 frames, 0 repeated, 0 out of order",
+   "gate": "0 repeated, 0 out of order"
+  },
+  {
+   "name": "recorded switches match the playout log",
+   "passed": true,
+   "value": "4 switches, max 0 frame off",
+   "gate": "<= 1 frame"
+  },
+  {
+   "name": "gap 1: holding visible after uploads stopped",
+   "passed": true,
+   "value": "6.2 s",
+   "gate": "<= 10 s"
+  },
+  {
+   "name": "gap 1: footage back after uploads resumed",
+   "passed": true,
+   "value": "0.3 s",
+   "gate": "<= 12 s"
+  },
+  {
+   "name": "gap 2: covered by 40 s of stored footage, no holding",
+   "passed": true,
+   "value": "none",
+   "gate": "none"
+  },
+  {
+   "name": "every source second shown (nothing skipped)",
+   "passed": true,
+   "value": "240 of 240",
+   "gate": "all"
+  },
+  {
+   "name": "hold without a limit never speeds up",
+   "passed": true,
+   "value": "max 1.0x",
+   "gate": "1x"
+  },
+  {
+   "name": "final delay = starting delay + time holding",
+   "passed": true,
+   "value": "42.1 s vs 43.2 s",
+   "gate": "\u00b12 s"
+  }
+ ],
+ "verdict": "pass"
+}

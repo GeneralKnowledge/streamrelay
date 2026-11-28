@@ -2,14 +2,15 @@
 
 ## What exists
 
-Updated 2026-11-22 (evening), from the repository.
+Updated 2026-11-28, from the repository.
 
 | State | Items |
 |---|---|
 | **Done, with evidence** | **M1 (media pipeline proof)**: upload API, durable segment store, playout service (skip-to-live, checkpoints), supervisor, testclip, fake phone, verify, Compose and CI; `m1_gaps.sh` passed every gate ([results](../../tests/results/m1/2026-11-22/RESULTS.md)). Spike S1 passed every measured gate ([results](../../spikes/s1_playout/RESULTS.md)); the listening check is still open. `tests/sql/cross_account.sql` passes. |
 | **Built, Linux part tested, phone part waiting** | **M3 server**: pairing and device tokens, revocation, ownership checks, media validation (ffprobe), storage caps (`507`), rate limits, path safety, heartbeat, late uploads archived as `skipped`; unit tests in `tests/unit/test_m3.py`. **M3 chaos harness** and its 2-hour run: 3600/3600 segments stored once with the right checksum through 28 outages and 6 API kills ([results](../../tests/results/m3/2026-11-22/RESULTS.md)). **iPhone app** (`ios/`): the upload core (manifest, protocol client, queue) is tested on Linux, in CI, and against the real server through the bad-network proxy; the recorder, the condition handling, the background hand-off and the screens are written but **not yet compiled** (they need the iOS SDK: laptop xtool build). **Recording checker** for pulled phone folders. |
 | **Waiting on the phone** | M2 segment validity, reconstruction and condition matrix; the M3 iPhone run. Steps in [phone-sitting-m2-m3.md](phone-sitting-m2-m3.md). |
-| **Not started** | M4 catch-up speed stage and end-to-end proof, M5 destinations, M6, M7. |
+| **Built, bench part tested, phone part waiting** (2026-11-28) | **M4 catch-up and hold**: speed stage (frame-drop video, `atempo` audio, 4-step ramps), hold mode with the frozen last frame, lost-segment give-up, behind-live status in the API and on the phone (`Viewers: Catching up · N min behind live`), restart grace; bench results in [tests/results/m4](../../tests/results/m4/). The end-to-end proof from the iPhone ([phone-outage.md](../../tests/e2e/phone-outage.md)) waits on the phone and the https server. **M5 destinations**: API with AES-GCM-sealed stream keys (rtmps only), `streamrelay-fanout` with one verified-TLS forwarder per destination, reconnects, key redaction; local bench in `m5_fanout.sh`. Real Twitch/YouTube runs wait on test channels and the platform-terms check (R9). |
+| **Not started** | M6, M7. |
 | **Technically uncertain** | 1. AVAssetWriter's fMP4 output gives 2 s IDR-aligned segments with continuous audio that join cleanly (M2). 2. `atempo` speech at 1.25–1.5× is acceptable. 3. How the iPhone behaves under lock, background, calls, Low Power Mode, thermal pressure and low storage (M2). 4. Twitch and YouTube behaviour over long holding periods. 5. Whether the phone's uplink leaves headroom to clear a backlog. |
 | **Needs a decision (Reuben)** | None open. |
 

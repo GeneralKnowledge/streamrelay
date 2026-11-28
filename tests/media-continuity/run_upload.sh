@@ -32,10 +32,17 @@ if [[ -z "${SR_DATABASE_URL:-}" ]]; then
   export SR_DATABASE_URL="postgresql://postgres@127.0.0.1:$port/postgres"
 fi
 export SR_STORE_DIR="$work/store" SR_STATIC_TOKEN=${SR_STATIC_TOKEN:-m1-$(od -An -tx1 -N16 /dev/urandom | tr -d " \n")}
-export SR_RTMP_URL_TEMPLATE="rtmp://127.0.0.1:1935/live/{broadcast_id}" SR_PORT=${SR_PORT:-8080}
+mtx=${MTX_PORT:-1935}   # MTX_PORT, SR_PORT and PGPORT_M1 let two runs share the machine
+export SR_RTMP_URL_TEMPLATE="rtmp://127.0.0.1:$mtx/live/{broadcast_id}" SR_PORT=${SR_PORT:-8080}
+
+# the server key for destination stream keys (the API seals them, the fan-out opens them)
+if [[ -n "${FANOUT_RECEIVERS:-}" ]]; then
+  export SR_KEY_ENCRYPTION_KEY=${SR_KEY_ENCRYPTION_KEY:-$(head -c 32 /dev/urandom | base64)}
+fi
 
 # MediaMTX (the receiver; its log counts publish sessions)
-${MEDIAMTX:-mediamtx} "$root/deploy/mediamtx.yml" > "$work/mediamtx.log" 2>&1 & pids+=($!)
+sed "s/^rtmpAddress: .*/rtmpAddress: :$mtx/" "$root/deploy/mediamtx.yml" > "$work/mediamtx.yml"
+${MEDIAMTX:-mediamtx} "$work/mediamtx.yml" > "$work/mediamtx.log" 2>&1 & pids+=($!)
 # API, then the playout supervisor
 streamrelay-api > "$work/api.log" 2>&1 & pids+=($!)
 until curl -sf "http://127.0.0.1:$SR_PORT/v1/health" > /dev/null; do sleep 0.2; done
@@ -46,7 +53,6 @@ streamrelay-playout --log-dir "$work/playout" > "$work/playout.log" 2>&1 & pids+
 # random part; a recorder per receiver writes dest-<name>-<n>.flv, one file per session.
 phone_extra=()
 if [[ -n "${FANOUT_RECEIVERS:-}" ]]; then
-  export SR_KEY_ENCRYPTION_KEY=${SR_KEY_ENCRYPTION_KEY:-$(head -c 32 /dev/urandom | base64)}
   export SR_FANOUT_CA_FILE=${FANOUT_CA:?set FANOUT_CA to the receivers CA certificate}
   ids=()
   for rx in $FANOUT_RECEIVERS; do
@@ -58,7 +64,7 @@ if [[ -n "${FANOUT_RECEIVERS:-}" ]]; then
     ids+=("$id")
   done
   phone_extra=(--destinations "$(IFS=,; echo "${ids[*]}")")
-  streamrelay-fanout > "$work/fanout.log" 2>&1 & pids+=($!)
+  python3 -m streamrelay.fanout > "$work/fanout.log" 2>&1 & pids+=($!)
   while read -r name port key; do
     ( i=0; while [[ ! -f "$work/stop_viewer" ]]; do
         ffmpeg -nostdin -v warning -rw_timeout 5000000 -tls_verify 1 -ca_file "$FANOUT_CA" \
@@ -80,12 +86,12 @@ echo "broadcast $bid"
 # Independent viewer: starts as soon as the playout publishes
 until grep -q "is publishing to path 'live/$bid'" "$work/mediamtx.log"; do sleep 0.1; done
 if [[ -z "${KILL_PLAYOUT_AT:-}" ]]; then
-  ffmpeg -nostdin -v warning -i "rtmp://127.0.0.1:1935/live/$bid" -c copy -f flv "$work/rec.flv" 2> "$work/reader.log" & rec=$!
+  ffmpeg -nostdin -v warning -i "rtmp://127.0.0.1:$mtx/live/$bid" -c copy -f flv "$work/rec.flv" 2> "$work/reader.log" & rec=$!
 else
   # a viewer that reconnects, like a platform does: one recording per publish session
   ( i=0; while [[ ! -f "$work/stop_viewer" ]]; do
       if (( $(grep -c "is publishing to path 'live/$bid'" "$work/mediamtx.log") > i )); then
-        ffmpeg -nostdin -v warning -i "rtmp://127.0.0.1:1935/live/$bid" -c copy -f flv "$work/rec$i.flv" 2>> "$work/reader.log"
+        ffmpeg -nostdin -v warning -i "rtmp://127.0.0.1:$mtx/live/$bid" -c copy -f flv "$work/rec$i.flv" 2>> "$work/reader.log"
         echo "$(date +%s.%N) viewer $i closed" >> "$work/viewer.log"; i=$((i + 1))
       fi
       sleep 0.05

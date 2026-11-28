@@ -9,7 +9,8 @@ set -euo pipefail
 root=$(cd "$(dirname "$0")/../.." && pwd)
 work=${1:?work dir}; tls=$(mktemp -d)
 clip=${M5_CACHE:-$root/data/m5-clip}
-BLOCK_AT=${BLOCK_AT:-60} BLOCK_S=${BLOCK_S:-120}
+BLOCK_AT=${BLOCK_AT:-120} BLOCK_S=${BLOCK_S:-120}   # seconds after the phone starts; b is up well before
+rm -rf "$work"   # an old phone.jsonl must not be read as this run's start
 if [[ ! -f "$clip/segs/index.m3u8" ]]; then
   mkdir -p "$clip"
   python3 "$root/tools/testclip/make_clip.py" "$clip/clip.mp4" --seconds 360

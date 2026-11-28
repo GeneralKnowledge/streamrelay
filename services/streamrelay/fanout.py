@@ -102,8 +102,10 @@ class Forwarder:
             up_at, error = self.once()
             if self.stop_ev.is_set():
                 break
-            # the source can end because the playout restarted: reconnect; the manager stops this
-            # forwarder once the broadcast is no longer active
+            # the source ends when the broadcast does, or when the playout restarts: reconnect only in
+            # the second case (the playout writes its final state as it closes the output)
+            if error == "source ended" and self.broadcast_over():
+                break
             if up_at is not None and time.time() - up_at >= STEADY_S:
                 delay = 1.0
             self.reconnects += 1
@@ -112,6 +114,21 @@ class Forwarder:
             self.stop_ev.wait(delay)
             delay = min(delay * 2, BACKOFF_MAX_S)
         self.record("stopped")
+
+    def broadcast_over(self, wait_s: float = 5.0) -> bool:
+        """True once the broadcast has left the active states (checked for up to wait_s)."""
+        end = time.time() + wait_s
+        while True:
+            try:
+                with psycopg.connect(self.db_url, autocommit=True) as conn:
+                    row = conn.execute("SELECT state, deleted_at IS NOT NULL FROM broadcasts WHERE id = %s",
+                                       (self.target.broadcast_id,)).fetchone()
+                if row is None or row[1] or row[0] not in ACTIVE:
+                    return True
+            except psycopg.Error:
+                return False
+            if time.time() >= end or self.stop_ev.wait(0.5):
+                return False
 
     def once(self) -> tuple[float | None, str | None]:
         """One ffmpeg run. Returns (when it came up, the last error line)."""

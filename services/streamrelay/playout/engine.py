@@ -55,7 +55,10 @@ END_CARD_S = 10
 INTERRUPTED_FRAMES = 2 * FPS
 CATCH_UP_HYSTERESIS_S = 4.0   # start catching up only this far over the target: no flapping at the edge
 RAMP_STEPS, RAMP_STEP_FRAMES = 4, FPS // 2   # a speed change takes 4 steps of 0.5 s
-HOLE_GIVE_UP_S = 30.0         # catch_up/hold: a missing segment with this much stored footage after it is lost
+HOLE_GIVE_UP_S = 30.0
+# After a restart the receiver and every forwarder (readers of the output) reconnect, which takes a
+# second or two; footage resumes after this much holding so nothing plays before they are back.
+RESTART_GRACE_FRAMES = 3 * FPS         # catch_up/hold: a missing segment with this much stored footage after it is lost
 
 
 class Index:
@@ -242,6 +245,7 @@ class Playout:
         self.tempo: Tempo | None = None
         self.tempo_out = AudioFifo()          # audio already through the speed stage, not yet played
         self.last_frame: av.VideoFrame | None = None
+        self.grace_until = 0                  # output frame before which a restarted playout holds
         self.backlog_cache = (-1, 0.0)        # (output frame, playable backlog s)
         self.logf = open(log_path, "a") if log_path else None
 
@@ -514,6 +518,7 @@ class Playout:
             self.index.low = self.next_key
         # footage states resume in place (nothing skipped); the rest resume as they were
         self.state = {"live": "resuming", "catching_up": "resuming"}.get(state, str(state))
+        self.grace_until = self.n + RESTART_GRACE_FRAMES
         self.ev("restored", checkpoint={"state": state, "key": [e, s], "offset": offset, "output_frames": frames})
         log.info("%s: resumed from checkpoint %s", self.bid, row)
 
@@ -616,7 +621,7 @@ class Playout:
                 return self.holding_frame()
             self.set_state("live", **({"jumped_to": t} if idx.mode == "skip_to_live" else {"resumed_at": t}))
         elif self.state == "resuming":                  # after a restart: continue exactly where the checkpoint was
-            if not self.next_ready():
+            if not self.next_ready() or self.n < self.grace_until:
                 return self.holding_frame()
             self.set_state("live", resumed=True)
 

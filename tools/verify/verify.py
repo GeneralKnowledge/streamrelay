@@ -135,8 +135,10 @@ def gap_timing(codes: list[int], offset: int, t0: float, windows: list[tuple[flo
             checks.append(Check(f"gap {i}: holding visible after uploads stopped", False, "never", hold_gate))
             continue
         appear = wall[hold[0]] - start
-        checks.append(Check(f"gap {i}: holding visible after uploads stopped", appear <= buffer_target + 2,
-                            f"{appear:.1f} s", hold_gate))
+        # the stored footage ahead plays out first: the buffer target, or more after an earlier outage
+        lead = max(buffer_target, ahead or 0.0)
+        checks.append(Check(f"gap {i}: holding visible after uploads stopped", appear <= lead + 2,
+                            f"{appear:.1f} s", f"<= {lead + 2:.0f} s"))
         if hold[1] + 1 >= len(codes):
             checks.append(Check(f"gap {i}: footage back after uploads resumed", False, "never", back_gate))
             continue
