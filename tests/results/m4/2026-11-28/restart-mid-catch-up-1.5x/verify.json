@@ -1,0 +1,90 @@
+{
+ "broadcast_id": "01a2241d-44cc-7ad4-9ad6-bc917c5a8d51",
+ "recordings": [
+  "rec0.flv",
+  "rec1.flv"
+ ],
+ "kills": [
+  1795902327.6876469
+ ],
+ "restored_from": [
+  {
+   "state": "catching_up",
+   "key": [
+    0,
+    35
+   ],
+   "offset": 26,
+   "output_frames": 2940
+  }
+ ],
+ "checks": [
+  {
+   "name": "one publish session per playout process",
+   "passed": true,
+   "value": "2 sessions, 1 kills",
+   "gate": "2"
+  },
+  {
+   "name": "restart 1: output back after the kill",
+   "passed": true,
+   "value": "1.7 s",
+   "gate": "< 5 s"
+  },
+  {
+   "name": "restart 1: frames repeated at the join",
+   "passed": true,
+   "value": 28,
+   "gate": "<= 30 (1 s)"
+  },
+  {
+   "name": "restart 1: nothing skipped at the join",
+   "passed": true,
+   "value": "next frame -32",
+   "gate": "<= +3 (catch-up frame drop)"
+  },
+  {
+   "name": "recording 0: footage frames in source order, none twice",
+   "passed": true,
+   "value": "1727 frames, 0 repeated, 0 out of order",
+   "gate": "0 repeated, 0 out of order"
+  },
+  {
+   "name": "recording 1: footage frames in source order, none twice",
+   "passed": true,
+   "value": "4337 frames, 0 repeated, 0 out of order",
+   "gate": "0 repeated, 0 out of order"
+  },
+  {
+   "name": "recording 0: video PTS strictly increasing",
+   "passed": true,
+   "value": "0 non-increasing of 2902",
+   "gate": "0"
+  },
+  {
+   "name": "recording 0: video gaps over 1.5 frames",
+   "passed": true,
+   "value": "0 (max 34.0 ms)",
+   "gate": "0"
+  },
+  {
+   "name": "recording 1: video PTS strictly increasing",
+   "passed": true,
+   "value": "0 non-increasing of 4668",
+   "gate": "0"
+  },
+  {
+   "name": "recording 1: video gaps over 1.5 frames",
+   "passed": true,
+   "value": "0 (max 34.0 ms)",
+   "gate": "0"
+  },
+  {
+   "name": "every source second shown (nothing skipped)",
+   "passed": true,
+   "value": "240 of 240",
+   "gate": "all"
+  }
+ ],
+ "verdict": "pass"
+}

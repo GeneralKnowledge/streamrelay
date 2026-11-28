@@ -104,7 +104,9 @@ class Forwarder:
                 break
             # the source ends when the broadcast does, or when the playout restarts: reconnect only in
             # the second case (the playout writes its final state as it closes the output)
-            if error == "source ended" and self.broadcast_over():
+            # the input side ended (MediaMTX ends its readers with an I/O error when the publisher goes)
+            source_side = error is not None and (error == "source ended" or error.startswith("[in#"))
+            if up_at is not None and source_side and self.broadcast_over():
                 break
             if up_at is not None and time.time() - up_at >= STEADY_S:
                 delay = 1.0
@@ -115,7 +117,7 @@ class Forwarder:
             delay = min(delay * 2, BACKOFF_MAX_S)
         self.record("stopped")
 
-    def broadcast_over(self, wait_s: float = 5.0) -> bool:
+    def broadcast_over(self, wait_s: float = 3.0) -> bool:
         """True once the broadcast has left the active states (checked for up to wait_s)."""
         end = time.time() + wait_s
         while True:

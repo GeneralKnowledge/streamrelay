@@ -1,0 +1,6 @@
+2026-11-28 21:36:55,577 INFO streamrelay.playout.supervisor 01a22416-f789-7633-be5e-025cf544f228: starting playout
+2026-11-28 21:37:02,858 INFO streamrelay.playout 01a22416-f789-7633-be5e-025cf544f228: starting -> live {'resumed_at': (0, 0)}
+2026-11-28 21:42:54,824 INFO streamrelay.playout 01a22416-f789-7633-be5e-025cf544f228: live -> finishing {}
+2026-11-28 21:43:02,858 INFO streamrelay.playout 01a22416-f789-7633-be5e-025cf544f228: finishing -> ended {}
+2026-11-28 21:43:12,892 INFO streamrelay.playout 01a22416-f789-7633-be5e-025cf544f228: ended -> finished {}
+2026-11-28 21:43:13,477 INFO streamrelay.playout.supervisor 01a22416-f789-7633-be5e-025cf544f228: playout finished

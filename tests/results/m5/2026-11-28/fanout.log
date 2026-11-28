@@ -1,0 +1,242 @@
+2026-11-28 21:36:57,711 INFO streamrelay.fanout destination 01a22416-f69a-74d0-8f5a-af770b7a53d7 of broadcast 01a22416-f789-7633-be5e-025cf544f228: starting
+2026-11-28 21:36:57,711 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530 of broadcast 01a22416-f789-7633-be5e-025cf544f228: starting
+2026-11-28 21:36:57,714 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2 of broadcast 01a22416-f789-7633-be5e-025cf544f228: starting
+2026-11-28 21:36:57,715 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602 of broadcast 01a22416-f789-7633-be5e-025cf544f228: starting
+2026-11-28 21:37:01,205 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [tls] Peer certificate failed verification
+2026-11-28 21:37:01,205 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [rtmps] Cannot open connection tls://localhost:19463
+2026-11-28 21:37:01,205 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [out#0/flv] Error opening output rtmps://localhost:19463/live/***: Input/output error
+2026-11-28 21:37:01,205 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output file rtmps://localhost:19463/live/***.
+2026-11-28 21:37:01,205 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output files: Input/output error
+2026-11-28 21:37:01,205 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:37:01,205 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [rtmps] Cannot open connection tls://localhost:19464
+2026-11-28 21:37:01,205 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [out#0/flv] Error opening output rtmps://localhost:19464/live/***: Input/output error
+2026-11-28 21:37:01,205 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output file rtmps://localhost:19464/live/***.
+2026-11-28 21:37:01,205 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output files: Input/output error
+2026-11-28 21:37:01,207 WARNING streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2 down, retry in 1 s: [tls] Peer certificate failed verification
+2026-11-28 21:37:01,208 WARNING streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602 down, retry in 1 s: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:37:01,393 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530 up
+2026-11-28 21:37:01,395 INFO streamrelay.fanout destination 01a22416-f69a-74d0-8f5a-af770b7a53d7 up
+2026-11-28 21:37:05,234 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:37:05,234 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [rtmps] Cannot open connection tls://localhost:19464
+2026-11-28 21:37:05,234 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [out#0/flv] Error opening output rtmps://localhost:19464/live/***: Input/output error
+2026-11-28 21:37:05,234 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output file rtmps://localhost:19464/live/***.
+2026-11-28 21:37:05,234 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output files: Input/output error
+2026-11-28 21:37:05,237 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [tls] Peer certificate failed verification
+2026-11-28 21:37:05,237 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [rtmps] Cannot open connection tls://localhost:19463
+2026-11-28 21:37:05,237 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [out#0/flv] Error opening output rtmps://localhost:19463/live/***: Input/output error
+2026-11-28 21:37:05,237 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output file rtmps://localhost:19463/live/***.
+2026-11-28 21:37:05,237 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output files: Input/output error
+2026-11-28 21:37:05,237 WARNING streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2 down, retry in 2 s: [tls] Peer certificate failed verification
+2026-11-28 21:37:05,237 WARNING streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602 down, retry in 2 s: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:37:09,198 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:37:09,198 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [rtmps] Cannot open connection tls://localhost:19464
+2026-11-28 21:37:09,198 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [out#0/flv] Error opening output rtmps://localhost:19464/live/***: Input/output error
+2026-11-28 21:37:09,198 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output file rtmps://localhost:19464/live/***.
+2026-11-28 21:37:09,198 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output files: Input/output error
+2026-11-28 21:37:09,198 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [tls] Peer certificate failed verification
+2026-11-28 21:37:09,199 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [rtmps] Cannot open connection tls://localhost:19463
+2026-11-28 21:37:09,199 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [out#0/flv] Error opening output rtmps://localhost:19463/live/***: Input/output error
+2026-11-28 21:37:09,199 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output file rtmps://localhost:19463/live/***.
+2026-11-28 21:37:09,199 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output files: Input/output error
+2026-11-28 21:37:09,200 WARNING streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602 down, retry in 4 s: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:37:09,201 WARNING streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2 down, retry in 4 s: [tls] Peer certificate failed verification
+2026-11-28 21:37:15,233 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:37:15,233 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [rtmps] Cannot open connection tls://localhost:19464
+2026-11-28 21:37:15,233 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [out#0/flv] Error opening output rtmps://localhost:19464/live/***: Input/output error
+2026-11-28 21:37:15,233 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output file rtmps://localhost:19464/live/***.
+2026-11-28 21:37:15,233 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output files: Input/output error
+2026-11-28 21:37:15,234 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [tls] Peer certificate failed verification
+2026-11-28 21:37:15,234 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [rtmps] Cannot open connection tls://localhost:19463
+2026-11-28 21:37:15,234 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [out#0/flv] Error opening output rtmps://localhost:19463/live/***: Input/output error
+2026-11-28 21:37:15,234 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output file rtmps://localhost:19463/live/***.
+2026-11-28 21:37:15,234 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output files: Input/output error
+2026-11-28 21:37:15,236 WARNING streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602 down, retry in 8 s: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:37:15,237 WARNING streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2 down, retry in 8 s: [tls] Peer certificate failed verification
+2026-11-28 21:37:25,199 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:37:25,200 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [rtmps] Cannot open connection tls://localhost:19464
+2026-11-28 21:37:25,200 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [out#0/flv] Error opening output rtmps://localhost:19464/live/***: Input/output error
+2026-11-28 21:37:25,200 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output file rtmps://localhost:19464/live/***.
+2026-11-28 21:37:25,200 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output files: Input/output error
+2026-11-28 21:37:25,200 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [tls] Peer certificate failed verification
+2026-11-28 21:37:25,200 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [rtmps] Cannot open connection tls://localhost:19463
+2026-11-28 21:37:25,200 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [out#0/flv] Error opening output rtmps://localhost:19463/live/***: Input/output error
+2026-11-28 21:37:25,200 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output file rtmps://localhost:19463/live/***.
+2026-11-28 21:37:25,200 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output files: Input/output error
+2026-11-28 21:37:25,203 WARNING streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602 down, retry in 16 s: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:37:25,204 WARNING streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2 down, retry in 16 s: [tls] Peer certificate failed verification
+2026-11-28 21:37:43,233 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [tls] Peer certificate failed verification
+2026-11-28 21:37:43,234 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [rtmps] Cannot open connection tls://localhost:19463
+2026-11-28 21:37:43,234 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [out#0/flv] Error opening output rtmps://localhost:19463/live/***: Input/output error
+2026-11-28 21:37:43,234 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output file rtmps://localhost:19463/live/***.
+2026-11-28 21:37:43,234 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output files: Input/output error
+2026-11-28 21:37:43,235 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:37:43,235 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [rtmps] Cannot open connection tls://localhost:19464
+2026-11-28 21:37:43,235 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [out#0/flv] Error opening output rtmps://localhost:19464/live/***: Input/output error
+2026-11-28 21:37:43,235 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output file rtmps://localhost:19464/live/***.
+2026-11-28 21:37:43,235 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output files: Input/output error
+2026-11-28 21:37:43,238 WARNING streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2 down, retry in 30 s: [tls] Peer certificate failed verification
+2026-11-28 21:37:43,240 WARNING streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602 down, retry in 30 s: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:38:15,232 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [tls] Peer certificate failed verification
+2026-11-28 21:38:15,233 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [rtmps] Cannot open connection tls://localhost:19463
+2026-11-28 21:38:15,233 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [out#0/flv] Error opening output rtmps://localhost:19463/live/***: Input/output error
+2026-11-28 21:38:15,233 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output file rtmps://localhost:19463/live/***.
+2026-11-28 21:38:15,233 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output files: Input/output error
+2026-11-28 21:38:15,233 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:38:15,233 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [rtmps] Cannot open connection tls://localhost:19464
+2026-11-28 21:38:15,233 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [out#0/flv] Error opening output rtmps://localhost:19464/live/***: Input/output error
+2026-11-28 21:38:15,233 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output file rtmps://localhost:19464/live/***.
+2026-11-28 21:38:15,233 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output files: Input/output error
+2026-11-28 21:38:15,235 WARNING streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2 down, retry in 30 s: [tls] Peer certificate failed verification
+2026-11-28 21:38:15,236 WARNING streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602 down, retry in 30 s: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:38:47,233 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [tls] Peer certificate failed verification
+2026-11-28 21:38:47,233 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [rtmps] Cannot open connection tls://localhost:19463
+2026-11-28 21:38:47,233 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [out#0/flv] Error opening output rtmps://localhost:19463/live/***: Input/output error
+2026-11-28 21:38:47,233 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output file rtmps://localhost:19463/live/***.
+2026-11-28 21:38:47,233 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output files: Input/output error
+2026-11-28 21:38:47,234 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:38:47,234 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [rtmps] Cannot open connection tls://localhost:19464
+2026-11-28 21:38:47,234 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [out#0/flv] Error opening output rtmps://localhost:19464/live/***: Input/output error
+2026-11-28 21:38:47,234 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output file rtmps://localhost:19464/live/***.
+2026-11-28 21:38:47,234 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output files: Input/output error
+2026-11-28 21:38:47,236 WARNING streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2 down, retry in 30 s: [tls] Peer certificate failed verification
+2026-11-28 21:38:47,238 WARNING streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602 down, retry in 30 s: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:39:09,779 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: [tls] Error in the push function.
+2026-11-28 21:39:09,779 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: [tls] IO error: Connection timed out
+2026-11-28 21:39:09,779 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: [aost#0:1/copy] Error submitting a packet to the muxer: Connection timed out
+2026-11-28 21:39:09,779 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: [out#0/flv] Error muxing a packet
+2026-11-28 21:39:09,781 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: [out#0/flv] Error writing trailer: Connection timed out
+2026-11-28 21:39:09,781 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: [tls] The specified session has been invalidated for some reason.
+2026-11-28 21:39:19,232 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [tls] Peer certificate failed verification
+2026-11-28 21:39:19,233 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [rtmps] Cannot open connection tls://localhost:19463
+2026-11-28 21:39:19,233 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [out#0/flv] Error opening output rtmps://localhost:19463/live/***: Input/output error
+2026-11-28 21:39:19,233 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output file rtmps://localhost:19463/live/***.
+2026-11-28 21:39:19,233 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output files: Input/output error
+2026-11-28 21:39:19,234 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:39:19,234 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [rtmps] Cannot open connection tls://localhost:19464
+2026-11-28 21:39:19,234 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [out#0/flv] Error opening output rtmps://localhost:19464/live/***: Input/output error
+2026-11-28 21:39:19,234 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output file rtmps://localhost:19464/live/***.
+2026-11-28 21:39:19,234 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output files: Input/output error
+2026-11-28 21:39:19,236 WARNING streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2 down, retry in 30 s: [tls] Peer certificate failed verification
+2026-11-28 21:39:19,238 WARNING streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602 down, retry in 30 s: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:39:19,899 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: Last message repeated 1 times
+2026-11-28 21:39:19,900 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: [out#0/flv] Error closing file: Input/output error
+2026-11-28 21:39:19,904 WARNING streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530 down, retry in 1 s: [tls] Error in the push function.
+2026-11-28 21:39:28,239 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: [tcp] Connection to tcp://localhost:19462 failed: Connection timed out
+2026-11-28 21:39:28,239 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: [rtmps] Cannot open connection tls://localhost:19462
+2026-11-28 21:39:28,239 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: [out#0/flv] Error opening output rtmps://localhost:19462/live/***: Connection timed out
+2026-11-28 21:39:28,239 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: Error opening output file rtmps://localhost:19462/live/***.
+2026-11-28 21:39:28,239 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: Error opening output files: Connection timed out
+2026-11-28 21:39:28,243 WARNING streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530 down, retry in 2 s: [tcp] Connection to tcp://localhost:19462 failed: Connection timed out
+2026-11-28 21:39:38,204 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: [tcp] Connection to tcp://localhost:19462 failed: Connection timed out
+2026-11-28 21:39:38,204 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: [rtmps] Cannot open connection tls://localhost:19462
+2026-11-28 21:39:38,204 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: [out#0/flv] Error opening output rtmps://localhost:19462/live/***: Connection timed out
+2026-11-28 21:39:38,204 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: Error opening output file rtmps://localhost:19462/live/***.
+2026-11-28 21:39:38,204 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: Error opening output files: Connection timed out
+2026-11-28 21:39:38,207 WARNING streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530 down, retry in 4 s: [tcp] Connection to tcp://localhost:19462 failed: Connection timed out
+2026-11-28 21:39:50,239 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: [tcp] Connection to tcp://localhost:19462 failed: Connection timed out
+2026-11-28 21:39:50,239 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: [rtmps] Cannot open connection tls://localhost:19462
+2026-11-28 21:39:50,239 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: [out#0/flv] Error opening output rtmps://localhost:19462/live/***: Connection timed out
+2026-11-28 21:39:50,239 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: Error opening output file rtmps://localhost:19462/live/***.
+2026-11-28 21:39:50,239 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: Error opening output files: Connection timed out
+2026-11-28 21:39:50,243 WARNING streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530 down, retry in 8 s: [tcp] Connection to tcp://localhost:19462 failed: Connection timed out
+2026-11-28 21:39:51,232 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [tls] Peer certificate failed verification
+2026-11-28 21:39:51,232 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [rtmps] Cannot open connection tls://localhost:19463
+2026-11-28 21:39:51,232 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [out#0/flv] Error opening output rtmps://localhost:19463/live/***: Input/output error
+2026-11-28 21:39:51,232 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output file rtmps://localhost:19463/live/***.
+2026-11-28 21:39:51,232 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output files: Input/output error
+2026-11-28 21:39:51,233 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:39:51,234 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [rtmps] Cannot open connection tls://localhost:19464
+2026-11-28 21:39:51,234 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [out#0/flv] Error opening output rtmps://localhost:19464/live/***: Input/output error
+2026-11-28 21:39:51,234 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output file rtmps://localhost:19464/live/***.
+2026-11-28 21:39:51,234 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output files: Input/output error
+2026-11-28 21:39:51,236 WARNING streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2 down, retry in 30 s: [tls] Peer certificate failed verification
+2026-11-28 21:39:51,238 WARNING streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602 down, retry in 30 s: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:40:06,238 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: [tcp] Connection to tcp://localhost:19462 failed: Connection timed out
+2026-11-28 21:40:06,238 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: [rtmps] Cannot open connection tls://localhost:19462
+2026-11-28 21:40:06,238 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: [out#0/flv] Error opening output rtmps://localhost:19462/live/***: Connection timed out
+2026-11-28 21:40:06,238 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: Error opening output file rtmps://localhost:19462/live/***.
+2026-11-28 21:40:06,238 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: Error opening output files: Connection timed out
+2026-11-28 21:40:06,243 WARNING streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530 down, retry in 16 s: [tcp] Connection to tcp://localhost:19462 failed: Connection timed out
+2026-11-28 21:40:23,233 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:40:23,233 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [tls] Peer certificate failed verification
+2026-11-28 21:40:23,233 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [rtmps] Cannot open connection tls://localhost:19464
+2026-11-28 21:40:23,233 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [rtmps] Cannot open connection tls://localhost:19463
+2026-11-28 21:40:23,233 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [out#0/flv] Error opening output rtmps://localhost:19464/live/***: Input/output error
+2026-11-28 21:40:23,234 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output file rtmps://localhost:19464/live/***.
+2026-11-28 21:40:23,233 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [out#0/flv] Error opening output rtmps://localhost:19463/live/***: Input/output error
+2026-11-28 21:40:23,234 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output file rtmps://localhost:19463/live/***.
+2026-11-28 21:40:23,234 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output files: Input/output error
+2026-11-28 21:40:23,234 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output files: Input/output error
+2026-11-28 21:40:23,236 WARNING streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602 down, retry in 30 s: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:40:23,236 WARNING streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2 down, retry in 30 s: [tls] Peer certificate failed verification
+2026-11-28 21:40:30,243 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: [tcp] Connection to tcp://localhost:19462 failed: Connection timed out
+2026-11-28 21:40:30,243 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: [rtmps] Cannot open connection tls://localhost:19462
+2026-11-28 21:40:30,243 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: [out#0/flv] Error opening output rtmps://localhost:19462/live/***: Connection timed out
+2026-11-28 21:40:30,243 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: Error opening output file rtmps://localhost:19462/live/***.
+2026-11-28 21:40:30,243 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: Error opening output files: Connection timed out
+2026-11-28 21:40:30,247 WARNING streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530 down, retry in 30 s: [tcp] Connection to tcp://localhost:19462 failed: Connection timed out
+2026-11-28 21:40:55,231 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [tls] Peer certificate failed verification
+2026-11-28 21:40:55,231 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [rtmps] Cannot open connection tls://localhost:19463
+2026-11-28 21:40:55,231 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [out#0/flv] Error opening output rtmps://localhost:19463/live/***: Input/output error
+2026-11-28 21:40:55,232 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output file rtmps://localhost:19463/live/***.
+2026-11-28 21:40:55,232 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output files: Input/output error
+2026-11-28 21:40:55,233 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:40:55,233 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [rtmps] Cannot open connection tls://localhost:19464
+2026-11-28 21:40:55,233 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [out#0/flv] Error opening output rtmps://localhost:19464/live/***: Input/output error
+2026-11-28 21:40:55,233 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output file rtmps://localhost:19464/live/***.
+2026-11-28 21:40:55,233 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output files: Input/output error
+2026-11-28 21:40:55,235 WARNING streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2 down, retry in 30 s: [tls] Peer certificate failed verification
+2026-11-28 21:40:55,236 WARNING streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602 down, retry in 30 s: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:41:03,421 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530 up
+2026-11-28 21:41:27,235 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [tls] Peer certificate failed verification
+2026-11-28 21:41:27,235 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [rtmps] Cannot open connection tls://localhost:19463
+2026-11-28 21:41:27,235 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [out#0/flv] Error opening output rtmps://localhost:19463/live/***: Input/output error
+2026-11-28 21:41:27,235 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output file rtmps://localhost:19463/live/***.
+2026-11-28 21:41:27,235 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output files: Input/output error
+2026-11-28 21:41:27,236 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:41:27,236 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [rtmps] Cannot open connection tls://localhost:19464
+2026-11-28 21:41:27,236 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [out#0/flv] Error opening output rtmps://localhost:19464/live/***: Input/output error
+2026-11-28 21:41:27,236 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output file rtmps://localhost:19464/live/***.
+2026-11-28 21:41:27,236 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output files: Input/output error
+2026-11-28 21:41:27,239 WARNING streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2 down, retry in 30 s: [tls] Peer certificate failed verification
+2026-11-28 21:41:27,240 WARNING streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602 down, retry in 30 s: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:41:59,239 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [tls] Peer certificate failed verification
+2026-11-28 21:41:59,239 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [rtmps] Cannot open connection tls://localhost:19463
+2026-11-28 21:41:59,239 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [out#0/flv] Error opening output rtmps://localhost:19463/live/***: Input/output error
+2026-11-28 21:41:59,239 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output file rtmps://localhost:19463/live/***.
+2026-11-28 21:41:59,240 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output files: Input/output error
+2026-11-28 21:41:59,240 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:41:59,240 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [rtmps] Cannot open connection tls://localhost:19464
+2026-11-28 21:41:59,240 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [out#0/flv] Error opening output rtmps://localhost:19464/live/***: Input/output error
+2026-11-28 21:41:59,240 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output file rtmps://localhost:19464/live/***.
+2026-11-28 21:41:59,240 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output files: Input/output error
+2026-11-28 21:41:59,243 WARNING streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2 down, retry in 30 s: [tls] Peer certificate failed verification
+2026-11-28 21:41:59,245 WARNING streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602 down, retry in 30 s: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:42:31,233 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:42:31,233 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [tls] Peer certificate failed verification
+2026-11-28 21:42:31,234 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [rtmps] Cannot open connection tls://localhost:19464
+2026-11-28 21:42:31,234 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [rtmps] Cannot open connection tls://localhost:19463
+2026-11-28 21:42:31,234 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [out#0/flv] Error opening output rtmps://localhost:19463/live/***: Input/output error
+2026-11-28 21:42:31,234 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output file rtmps://localhost:19463/live/***.
+2026-11-28 21:42:31,234 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output files: Input/output error
+2026-11-28 21:42:31,234 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [out#0/flv] Error opening output rtmps://localhost:19464/live/***: Input/output error
+2026-11-28 21:42:31,237 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output file rtmps://localhost:19464/live/***.
+2026-11-28 21:42:31,238 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output files: Input/output error
+2026-11-28 21:42:31,238 WARNING streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2 down, retry in 30 s: [tls] Peer certificate failed verification
+2026-11-28 21:42:31,240 WARNING streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602 down, retry in 30 s: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:43:03,232 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [tls] Peer certificate failed verification
+2026-11-28 21:43:03,233 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:43:03,233 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [rtmps] Cannot open connection tls://localhost:19463
+2026-11-28 21:43:03,233 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [rtmps] Cannot open connection tls://localhost:19464
+2026-11-28 21:43:03,233 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: [out#0/flv] Error opening output rtmps://localhost:19463/live/***: Input/output error
+2026-11-28 21:43:03,233 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: [out#0/flv] Error opening output rtmps://localhost:19464/live/***: Input/output error
+2026-11-28 21:43:03,233 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output file rtmps://localhost:19463/live/***.
+2026-11-28 21:43:03,233 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output file rtmps://localhost:19464/live/***.
+2026-11-28 21:43:03,234 INFO streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2: Error opening output files: Input/output error
+2026-11-28 21:43:03,234 INFO streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602: Error opening output files: Input/output error
+2026-11-28 21:43:03,236 WARNING streamrelay.fanout destination 01a22416-f6d9-781c-81b4-cc69aecbb602 down, retry in 30 s: [tls] The certificate's owner does not match hostname localhost
+2026-11-28 21:43:03,237 WARNING streamrelay.fanout destination 01a22416-f6c0-7985-8c48-20207c8023b2 down, retry in 30 s: [tls] Peer certificate failed verification
+2026-11-28 21:43:12,892 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: [in#0/flv] Error during demuxing: Input/output error
+2026-11-28 21:43:12,892 INFO streamrelay.fanout destination 01a22416-f6ab-797f-aa7d-7a0ee0d63530: [in#0/flv] Error retrieving a packet from demuxer: Input/output error
+2026-11-28 21:43:12,893 INFO streamrelay.fanout destination 01a22416-f69a-74d0-8f5a-af770b7a53d7: [in#0/flv] Error during demuxing: Input/output error
+2026-11-28 21:43:12,894 INFO streamrelay.fanout destination 01a22416-f69a-74d0-8f5a-af770b7a53d7: [in#0/flv] Error retrieving a packet from demuxer: Input/output error

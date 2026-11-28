@@ -1,0 +1,48 @@
+created|{}
+destination_down|{"error": "[tls] Peer certificate failed verification", "reconnects": 1, "destination_id": "01a22416-f6c0-7985-8c48-20207c8023b2"}
+destination_down|{"error": "[tls] The certificate's owner does not match hostname localhost", "reconnects": 1, "destination_id": "01a22416-f6d9-781c-81b4-cc69aecbb602"}
+destination_up|{"error": null, "reconnects": 0, "destination_id": "01a22416-f6ab-797f-aa7d-7a0ee0d63530"}
+destination_up|{"error": null, "reconnects": 0, "destination_id": "01a22416-f69a-74d0-8f5a-af770b7a53d7"}
+state_change|{"n": 211, "prev": "starting", "state": "live", "resumed_at": [0, 0]}
+destination_down|{"error": "[tls] The certificate's owner does not match hostname localhost", "reconnects": 2, "destination_id": "01a22416-f6d9-781c-81b4-cc69aecbb602"}
+destination_down|{"error": "[tls] Peer certificate failed verification", "reconnects": 2, "destination_id": "01a22416-f6c0-7985-8c48-20207c8023b2"}
+destination_down|{"error": "[tls] Peer certificate failed verification", "reconnects": 3, "destination_id": "01a22416-f6c0-7985-8c48-20207c8023b2"}
+destination_down|{"error": "[tls] The certificate's owner does not match hostname localhost", "reconnects": 3, "destination_id": "01a22416-f6d9-781c-81b4-cc69aecbb602"}
+destination_down|{"error": "[tls] The certificate's owner does not match hostname localhost", "reconnects": 4, "destination_id": "01a22416-f6d9-781c-81b4-cc69aecbb602"}
+destination_down|{"error": "[tls] Peer certificate failed verification", "reconnects": 4, "destination_id": "01a22416-f6c0-7985-8c48-20207c8023b2"}
+destination_down|{"error": "[tls] The certificate's owner does not match hostname localhost", "reconnects": 5, "destination_id": "01a22416-f6d9-781c-81b4-cc69aecbb602"}
+destination_down|{"error": "[tls] Peer certificate failed verification", "reconnects": 5, "destination_id": "01a22416-f6c0-7985-8c48-20207c8023b2"}
+destination_down|{"error": "[tls] Peer certificate failed verification", "reconnects": 6, "destination_id": "01a22416-f6c0-7985-8c48-20207c8023b2"}
+destination_down|{"error": "[tls] The certificate's owner does not match hostname localhost", "reconnects": 6, "destination_id": "01a22416-f6d9-781c-81b4-cc69aecbb602"}
+destination_down|{"error": "[tls] The certificate's owner does not match hostname localhost", "reconnects": 7, "destination_id": "01a22416-f6d9-781c-81b4-cc69aecbb602"}
+destination_down|{"error": "[tls] Peer certificate failed verification", "reconnects": 7, "destination_id": "01a22416-f6c0-7985-8c48-20207c8023b2"}
+destination_down|{"error": "[tls] Peer certificate failed verification", "reconnects": 8, "destination_id": "01a22416-f6c0-7985-8c48-20207c8023b2"}
+destination_down|{"error": "[tls] The certificate's owner does not match hostname localhost", "reconnects": 8, "destination_id": "01a22416-f6d9-781c-81b4-cc69aecbb602"}
+destination_down|{"error": "[tls] Peer certificate failed verification", "reconnects": 9, "destination_id": "01a22416-f6c0-7985-8c48-20207c8023b2"}
+destination_down|{"error": "[tls] The certificate's owner does not match hostname localhost", "reconnects": 9, "destination_id": "01a22416-f6d9-781c-81b4-cc69aecbb602"}
+destination_down|{"error": "[tls] Error in the push function.", "reconnects": 1, "destination_id": "01a22416-f6ab-797f-aa7d-7a0ee0d63530"}
+destination_down|{"error": "[tcp] Connection to tcp://localhost:19462 failed: Connection timed out", "reconnects": 2, "destination_id": "01a22416-f6ab-797f-aa7d-7a0ee0d63530"}
+destination_down|{"error": "[tcp] Connection to tcp://localhost:19462 failed: Connection timed out", "reconnects": 3, "destination_id": "01a22416-f6ab-797f-aa7d-7a0ee0d63530"}
+destination_down|{"error": "[tcp] Connection to tcp://localhost:19462 failed: Connection timed out", "reconnects": 4, "destination_id": "01a22416-f6ab-797f-aa7d-7a0ee0d63530"}
+destination_down|{"error": "[tls] Peer certificate failed verification", "reconnects": 10, "destination_id": "01a22416-f6c0-7985-8c48-20207c8023b2"}
+destination_down|{"error": "[tls] The certificate's owner does not match hostname localhost", "reconnects": 10, "destination_id": "01a22416-f6d9-781c-81b4-cc69aecbb602"}
+destination_down|{"error": "[tcp] Connection to tcp://localhost:19462 failed: Connection timed out", "reconnects": 5, "destination_id": "01a22416-f6ab-797f-aa7d-7a0ee0d63530"}
+destination_down|{"error": "[tls] Peer certificate failed verification", "reconnects": 11, "destination_id": "01a22416-f6c0-7985-8c48-20207c8023b2"}
+destination_down|{"error": "[tls] The certificate's owner does not match hostname localhost", "reconnects": 11, "destination_id": "01a22416-f6d9-781c-81b4-cc69aecbb602"}
+destination_down|{"error": "[tcp] Connection to tcp://localhost:19462 failed: Connection timed out", "reconnects": 6, "destination_id": "01a22416-f6ab-797f-aa7d-7a0ee0d63530"}
+destination_down|{"error": "[tls] Peer certificate failed verification", "reconnects": 12, "destination_id": "01a22416-f6c0-7985-8c48-20207c8023b2"}
+destination_down|{"error": "[tls] The certificate's owner does not match hostname localhost", "reconnects": 12, "destination_id": "01a22416-f6d9-781c-81b4-cc69aecbb602"}
+destination_up|{"error": null, "reconnects": 6, "destination_id": "01a22416-f6ab-797f-aa7d-7a0ee0d63530"}
+destination_down|{"error": "[tls] Peer certificate failed verification", "reconnects": 13, "destination_id": "01a22416-f6c0-7985-8c48-20207c8023b2"}
+destination_down|{"error": "[tls] The certificate's owner does not match hostname localhost", "reconnects": 13, "destination_id": "01a22416-f6d9-781c-81b4-cc69aecbb602"}
+destination_down|{"error": "[tls] Peer certificate failed verification", "reconnects": 14, "destination_id": "01a22416-f6c0-7985-8c48-20207c8023b2"}
+destination_down|{"error": "[tls] The certificate's owner does not match hostname localhost", "reconnects": 14, "destination_id": "01a22416-f6d9-781c-81b4-cc69aecbb602"}
+destination_down|{"error": "[tls] Peer certificate failed verification", "reconnects": 15, "destination_id": "01a22416-f6c0-7985-8c48-20207c8023b2"}
+destination_down|{"error": "[tls] The certificate's owner does not match hostname localhost", "reconnects": 15, "destination_id": "01a22416-f6d9-781c-81b4-cc69aecbb602"}
+epoch_end|{"epoch": 0, "reason": "stopped", "last_sequence": 179}
+finish|{"last_epoch": 0}
+state_change|{"n": 10770, "prev": "live", "state": "finishing"}
+state_change|{"n": 11011, "prev": "finishing", "state": "ended"}
+destination_down|{"error": "[tls] The certificate's owner does not match hostname localhost", "reconnects": 16, "destination_id": "01a22416-f6d9-781c-81b4-cc69aecbb602"}
+destination_down|{"error": "[tls] Peer certificate failed verification", "reconnects": 16, "destination_id": "01a22416-f6c0-7985-8c48-20207c8023b2"}
+state_change|{"n": 11312, "prev": "ended", "state": "finished"}
