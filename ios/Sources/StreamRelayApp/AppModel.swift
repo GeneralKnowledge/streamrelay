@@ -86,6 +86,8 @@ final class AppModel {
     private(set) var captured = 0
     private(set) var backlog = Manifest.Backlog()
     private(set) var uploadLine = "Idle"
+    /// What viewers see, from the server's status (Live / Holding / Catching up · N min behind live).
+    private(set) var liveLine: String?
     private(set) var hoursLeft: Double?
     private(set) var problem: String?
     /// The recording Start would continue (a new epoch in the same broadcast), if any.
@@ -213,6 +215,7 @@ final class AppModel {
                 uploads.append(m)
             }
             current = m
+            liveLine = nil
             resumable = m
             let origin = ((try? m.folder.resourceValues(forKeys: [.creationDateKey]))?.creationDate) ?? Date()
             let r = SegmentRecorder(manifest: m, origin: origin)
@@ -379,6 +382,8 @@ final class AppModel {
                                  thermal: DeviceConditions.thermalName,
                                  freeBytes: DeviceConditions.freeBytes(at: m.folder))
         _ = try? await c.heartbeat(broadcast: bid, body)
+        // the last answer stays on screen while the phone is offline
+        if let st = try? await c.status(broadcast: bid) { liveLine = st.liveLine }
     }
 }
 #endif

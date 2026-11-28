@@ -157,15 +157,49 @@ public struct BroadcastStatus: Decodable, Equatable, Sendable {
         }
     }
 
+    /// Where the server's playout is: how far behind live, at what speed, and (catching up) for how long.
+    public struct Playout: Decodable, Equatable, Sendable {
+        public var behindLiveMs: Int?
+        public var speed: Double
+        public var mode: String?
+        public var catchUpEtaS: Int?
+
+        public init(behindLiveMs: Int?, speed: Double = 1.0, mode: String? = nil, catchUpEtaS: Int? = nil) {
+            self.behindLiveMs = behindLiveMs
+            self.speed = speed
+            self.mode = mode
+            self.catchUpEtaS = catchUpEtaS
+        }
+
+        enum CodingKeys: String, CodingKey {
+            case speed, mode
+            case behindLiveMs = "behind_live_ms"
+            case catchUpEtaS = "catch_up_eta_s"
+        }
+
+        public init(from d: Decoder) throws {
+            let c = try d.container(keyedBy: CodingKeys.self)
+            behindLiveMs = try c.decodeIfPresent(Int.self, forKey: .behindLiveMs)
+            speed = try c.decodeIfPresent(Double.self, forKey: .speed) ?? 1.0
+            mode = try c.decodeIfPresent(String.self, forKey: .mode)
+            catchUpEtaS = try c.decodeIfPresent(Int.self, forKey: .catchUpEtaS)
+        }
+    }
+
     public var state: String
     public var epochs: [Epoch]
     public var inits: [Int]
+    public var playout: Playout?
 
-    public init(state: String, epochs: [Epoch], inits: [Int]) {
+    public init(state: String, epochs: [Epoch], inits: [Int], playout: Playout? = nil) {
         self.state = state
         self.epochs = epochs
         self.inits = inits
+        self.playout = playout
     }
+
+    /// The one line the broadcast screen shows about the viewers' side (milestones M4).
+    public var liveLine: String { LiveLine.text(state: state, playout: playout) }
 }
 
 public struct HeartbeatBody: Encodable, Sendable {

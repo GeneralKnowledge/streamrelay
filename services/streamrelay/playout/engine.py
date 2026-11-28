@@ -8,9 +8,18 @@ States (docs/architecture/playout.md):
              segments up to the drain wait, then the end card for 10 s
   finished   output closed
 
-M1 implements skip-to-live: leaving holding jumps to the newest contiguous
-footage minus buffer_target, once resume_threshold of it is stored. Catch-up
-and hold modes arrive in M4; until then they play as skip-to-live.
+  catching_up  footage at the catch-up speed (frame drop + atempo) until the
+             backlog is back to its target
+
+Modes (the broadcast's catch_up_mode):
+  skip_to_live  leaving holding jumps to the newest contiguous footage minus
+                buffer_target, once resume_threshold of it is stored
+  catch_up      nothing is skipped: playout continues where it stopped and
+                speeds up while the playable backlog is over buffer_target
+  hold          nothing is skipped and the delay is kept; with max_delay_s set,
+                speeds up only while the backlog is over that limit. Holding
+                shows the last frame, frozen, with a badge
+Speed changes ramp in steps over about two seconds.
 
 Output timestamps come only from the output frame counter, so nothing the
 input does reaches the encoder's clock or the RTMP session. Progress is
@@ -39,11 +48,14 @@ import numpy as np
 import psycopg
 
 from ..config import Settings
-from .media import FPS, SPF, SR, AudioFifo, Cards, Decoded, Decoder, H, Key, W
+from .media import FPS, SPF, SR, AudioFifo, Cards, Decoded, Decoder, H, Key, Tempo, W
 
 log = logging.getLogger("streamrelay.playout")
 END_CARD_S = 10
 INTERRUPTED_FRAMES = 2 * FPS
+CATCH_UP_HYSTERESIS_S = 4.0   # start catching up only this far over the target: no flapping at the edge
+RAMP_STEPS, RAMP_STEP_FRAMES = 4, FPS // 2   # a speed change takes 4 steps of 0.5 s
+HOLE_GIVE_UP_S = 30.0         # catch_up/hold: a missing segment with this much stored footage after it is lost
 
 
 class Index:
@@ -59,6 +71,8 @@ class Index:
         self.deleted = False
         self.buffer_target_ms = 8000
         self.mode = "skip_to_live"
+        self.max_delay_s: float | None = None
+        self.max_speed = 1.25
         self.low: Key = (0, 0)                                      # forget keys below this (already passed)
         self.loaded = threading.Event()
         self.stop = False
@@ -84,7 +98,8 @@ class Index:
         inits = conn.execute("SELECT init_id, storage_key FROM inits WHERE broadcast_id = %s", (self.bid,)).fetchall()
         eps = conn.execute("SELECT epoch, last_sequence FROM epochs WHERE broadcast_id = %s", (self.bid,)).fetchall()
         b = conn.execute("SELECT extract(epoch FROM finish_requested_at), deleted_at IS NOT NULL, buffer_target_ms,"
-                         " catch_up_mode FROM broadcasts WHERE id = %s", (self.bid,)).fetchone()
+                         " catch_up_mode, hold_max_delay_s, catch_up_max_speed FROM broadcasts WHERE id = %s",
+                         (self.bid,)).fetchone()
         with self.lock:
             self.segments = {(e, s): (k, i, st, d) for e, s, k, i, st, d in segs}
             self.inits = dict(inits)
@@ -92,6 +107,8 @@ class Index:
             if b:
                 self.finish_at = float(b[0]) if b[0] is not None else None
                 self.deleted, self.buffer_target_ms, self.mode = b[1], b[2], b[3]
+                self.max_delay_s = float(b[4]) if b[4] is not None else None
+                self.max_speed = float(b[5])
 
     # --- queries used by the playout and the decoder (all under the lock) ---
     def succ(self, key: Key) -> Key:
@@ -215,6 +232,17 @@ class Playout:
         self.hold_since = time.time()
         self.end_frames = 0
         self.n = 0
+        # speed stage
+        self.speed = 1.0                      # current playback speed
+        self.speed_goal = 1.0                 # where the ramp is heading
+        self.ramp_from = 1.0
+        self.ramp_step = 0                    # steps of the current ramp done
+        self.ramp_wait = 0                    # frames until the next ramp step
+        self.vpos = 0.0                       # fractional source frames owed at speed > 1
+        self.tempo: Tempo | None = None
+        self.tempo_out = AudioFifo()          # audio already through the speed stage, not yet played
+        self.last_frame: av.VideoFrame | None = None
+        self.backlog_cache = (-1, 0.0)        # (output frame, playable backlog s)
         self.logf = open(log_path, "a") if log_path else None
 
     # ---- logging -----------------------------------------------------------
@@ -233,7 +261,7 @@ class Playout:
             return
         log.info("%s: %s -> %s %s", self.bid, self.state, s, kw)
         self.ev("state", state=s, prev=self.state, key=self.next_key, **kw)
-        db_state = s if s in ("starting", "live", "holding", "finished") else "finishing"
+        db_state = s if s in ("starting", "live", "holding", "catching_up", "finished") else "finishing"
         if self.index.finish_at is not None and s != "finished":
             db_state = "finishing"
         self.writer.put("UPDATE broadcasts SET state = %s, finished_at = CASE WHEN %s = 'finished' THEN now() END"
@@ -252,8 +280,89 @@ class Playout:
             k = self.index.succ(k)
         return total
 
-    def ahead_s(self) -> float:
-        return len(self.cur) / FPS + self.contiguous_from(self.next_key, 60)
+    def ahead_s(self, limit_s: float = 60) -> float:
+        return len(self.cur) / FPS + self.contiguous_from(self.next_key, limit_s)
+
+    def backlog_s(self) -> float:
+        """Playable footage ahead of the play point (what catch-up can drain), refreshed every 5 frames."""
+        if self.n - self.backlog_cache[0] >= 5:
+            self.backlog_cache = (self.n, self.ahead_s(24 * 3600))
+        return self.backlog_cache[1]
+
+    def target_s(self) -> float | None:
+        """The backlog the mode aims for, or None when it never speeds up."""
+        idx = self.index
+        if idx.mode == "catch_up":
+            return idx.buffer_target_ms / 1000
+        if idx.mode == "hold" and idx.max_delay_s is not None:
+            return idx.max_delay_s
+        return None
+
+    def wanted_speed(self) -> float:
+        """Catch-up speed while the backlog is over the mode's target, else 1x (with hysteresis)."""
+        t = self.target_s()
+        if t is None:
+            return 1.0
+        b = self.backlog_s()
+        fast = self.speed_goal > 1.0
+        if (fast and b > t) or (not fast and b > t + CATCH_UP_HYSTERESIS_S):
+            return self.index.max_speed
+        return 1.0
+
+    def ramp_to(self, goal: float) -> None:
+        if abs(goal - self.speed_goal) < 1e-6:
+            return
+        self.ev("speed_goal", goal=goal, frm=self.speed, backlog_s=round(self.backlog_s(), 2))
+        self.speed_goal, self.ramp_from, self.ramp_step, self.ramp_wait = goal, self.speed, 0, 0
+
+    def ramp_tick(self) -> None:
+        """Move the speed one step towards its goal every RAMP_STEP_FRAMES frames."""
+        if abs(self.speed - self.speed_goal) < 1e-6:
+            return
+        if self.ramp_wait > 0:
+            self.ramp_wait -= 1
+            return
+        self.ramp_step += 1
+        frac = min(1.0, self.ramp_step / RAMP_STEPS)
+        self.set_speed(self.ramp_from + (self.speed_goal - self.ramp_from) * frac)
+        self.ramp_wait = RAMP_STEP_FRAMES - 1
+
+    def set_speed(self, v: float) -> None:
+        """Rebuild the audio speed stage; the old stage's tail is played first."""
+        if self.tempo is not None:
+            for c in self.tempo.flush():
+                self.tempo_out.push(c)
+        self.tempo = Tempo(v) if v > 1.0 + 1e-6 else None
+        self.speed = v
+        if v <= 1.0 + 1e-6:
+            self.vpos = 0.0
+
+    def reset_speed(self) -> None:
+        """Back to 1x at once (holding, a seek): unplayed tempo output belongs to the old position."""
+        self.tempo, self.speed, self.speed_goal, self.vpos = None, 1.0, 1.0, 0.0
+        self.tempo_out.clear()
+
+    def resume_point(self, threshold_s: float) -> Key | None:
+        """catch_up and hold: continue where playout stopped, once threshold_s is stored contiguously from there.
+
+        A segment that stays missing while HOLE_GIVE_UP_S of footage has been stored after it is treated as
+        lost (the phone uploads oldest first, so it is not coming soon): playout continues after it.
+        """
+        k = self.next_key
+        if self.index.has(k):
+            return k if self.ahead_s(threshold_s + 1) >= threshold_s or self.complete_tail(k) else None
+        nxt = self.next_stored_after(k)
+        if nxt is not None and self.contiguous_from(nxt, HOLE_GIVE_UP_S + 1) >= HOLE_GIVE_UP_S:
+            self.ev("hole_given_up", missing=k, next=nxt)
+            return nxt
+        return None
+
+    def complete_tail(self, key: Key) -> bool:
+        """True when everything from `key` to the end of a finished broadcast is stored (short tails play at once)."""
+        k = key
+        while self.index.has(k):
+            k = self.index.succ(k)
+        return self.index.complete_after(k)
 
     def jump_target(self, threshold_s: float) -> Key | None:
         """Skip to live: the key buffer_target behind the newest footage, once the
@@ -285,6 +394,7 @@ class Playout:
         self.decoder.seek(key)
         self.cur.clear()
         self.fifo.clear()
+        self.reset_speed()
 
     def next_ready(self) -> bool:
         with self.decoder.lock:
@@ -331,12 +441,36 @@ class Playout:
         return f
 
     def take_audio(self) -> np.ndarray:
-        au = self.fifo.pop(SPF)
-        while au.shape[1] < SPF and self.next_segment():   # this segment's audio ran short: the next one continues it
-            au = np.concatenate([au, self.fifo.pop(SPF - au.shape[1])], axis=1)
+        """One output frame of audio: source audio through the speed stage (none at 1x)."""
+        while self.tempo_out.n < SPF:
+            chunk = self.fifo.pop(1024 if self.tempo is not None else SPF - self.tempo_out.n)
+            if chunk.shape[1] == 0:
+                if not self.next_segment():     # this segment's audio ran short: the next one continues it
+                    break
+                continue
+            if self.tempo is not None:
+                for c in self.tempo.push(chunk):
+                    self.tempo_out.push(c)
+            else:
+                self.tempo_out.push(chunk)
+        au = self.tempo_out.pop(SPF)
         if au.shape[1] < SPF:
             au = np.concatenate([au, self.cards.audio(SPF - au.shape[1])], axis=1)
         return au
+
+    def take_footage(self) -> av.VideoFrame | None:
+        """The next output frame of footage: at speed s, s source frames advance per output frame
+        and the last of them is shown (frame drop)."""
+        self.vpos += self.speed
+        steps = max(1, int(self.vpos))
+        self.vpos -= steps
+        frame = None
+        for _ in range(steps):
+            f = self.take_frame()
+            if f is None:
+                break
+            frame = f
+        return frame
 
     # ---- checkpoint ----------------------------------------------------------
     def checkpoint(self) -> None:
@@ -350,14 +484,15 @@ class Playout:
         behind = None
         if newest is not None and pos is not None and self.index.has(newest):
             behind = (self.index.end_us(newest) - pos) // 1000
-        state = self.state if self.state in ("starting", "live", "holding", "finished") else "finishing"
+        state = self.state if self.state in ("starting", "live", "holding", "catching_up", "finished") else "finishing"
         self.writer.put(
             "INSERT INTO playout_checkpoints (broadcast_id, state, epoch, sequence, frame_offset, speed, output_frames,"
-            " position_us, behind_live_ms, updated_at) VALUES (%s, %s, %s, %s, %s, 1.0, %s, %s, %s, now())"
+            " position_us, behind_live_ms, updated_at) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, now())"
             " ON CONFLICT (broadcast_id) DO UPDATE SET state = EXCLUDED.state, epoch = EXCLUDED.epoch,"
-            " sequence = EXCLUDED.sequence, frame_offset = EXCLUDED.frame_offset, output_frames = EXCLUDED.output_frames,"
-            " position_us = EXCLUDED.position_us, behind_live_ms = EXCLUDED.behind_live_ms, updated_at = now()",
-            self.bid, state, key[0], key[1], frame, self.n, pos, behind)
+            " sequence = EXCLUDED.sequence, frame_offset = EXCLUDED.frame_offset, speed = EXCLUDED.speed,"
+            " output_frames = EXCLUDED.output_frames, position_us = EXCLUDED.position_us,"
+            " behind_live_ms = EXCLUDED.behind_live_ms, updated_at = now()",
+            self.bid, state, key[0], key[1], frame, round(self.speed, 2), self.n, pos, behind)
         # anything below the play point that is still unplayed arrived too late for live
         low = self.cur[0][0] if self.cur else self.next_key
         self.writer.put("UPDATE segments SET played_at = now(), play_result = 'skipped' WHERE broadcast_id = %s"
@@ -440,7 +575,8 @@ class Playout:
                 self.checkpoint()
                 cpu, wall = time.process_time(), time.time()
                 self.ev("second", state=self.state, showing=self.showing, cpu=round((cpu - cpu_mark) / (wall - wall_mark), 3),
-                        ahead_s=round(self.ahead_s(), 2), key=self.pos, late_max=round(late_max, 3), late_ticks=late_ticks)
+                        ahead_s=round(self.ahead_s(), 2), backlog_s=round(self.backlog_s(), 2),
+                        speed=round(self.speed, 3), key=self.pos, late_max=round(late_max, 3), late_ticks=late_ticks)
                 cpu_mark, wall_mark = cpu, wall
         for s in (vs, as_):
             for p in s.encode(None):
@@ -464,7 +600,7 @@ class Playout:
     def tick(self) -> tuple[av.VideoFrame | None, np.ndarray, str]:
         """Decide this output frame: (footage frame or None, audio, card kind for a generated frame)."""
         idx = self.index
-        if idx.finish_at is not None and self.state in ("starting", "live", "holding", "resuming"):
+        if idx.finish_at is not None and self.state in ("starting", "live", "holding", "resuming", "catching_up"):
             self.set_state("finishing")
 
         if self.state == "ended":
@@ -473,33 +609,39 @@ class Playout:
 
         if self.state in ("starting", "holding"):
             threshold = idx.buffer_target_ms / 1000 if self.state == "starting" else self.s.resume_threshold_ms / 1000
-            t = self.jump_target(threshold)
+            t = self.jump_target(threshold) if idx.mode == "skip_to_live" else self.resume_point(threshold)
             if t is not None and t != self.next_key:
                 self.seek(t)
             if t is None or not self.next_ready():      # wait for the decoder before switching
-                self.show(self.state)
-                return None, self.cards.audio(SPF), self.state
-            self.set_state("live", jumped_to=t)
+                return self.holding_frame()
+            self.set_state("live", **({"jumped_to": t} if idx.mode == "skip_to_live" else {"resumed_at": t}))
         elif self.state == "resuming":                  # after a restart: continue exactly where the checkpoint was
             if not self.next_ready():
-                self.show("holding")
-                return None, self.cards.audio(SPF), "holding"
+                return self.holding_frame()
             self.set_state("live", resumed=True)
 
-        # live or finishing: footage if there is any
+        # live, catching_up or finishing: speed follows the backlog
+        goal = self.wanted_speed()
+        self.ramp_to(goal)
+        if self.state in ("live", "catching_up"):
+            self.set_state("catching_up" if goal > 1.0 else "live", backlog_s=round(self.backlog_s(), 1))
+        self.ramp_tick()
+
         if self.interstitial:
             self.interstitial -= 1
             self.show("interrupted")
             return None, self.cards.audio(SPF), "interrupted"
-        frame = self.take_frame()
+        frame = self.take_footage()
         if frame is None and self.interstitial:
             self.interstitial -= 1
             self.show("interrupted")
             return None, self.cards.audio(SPF), "interrupted"
         if frame is not None:
+            self.last_frame = frame
             self.show("footage")
             return frame, self.take_audio(), "footage"
 
+        self.reset_speed()                              # an underrun: whatever comes next starts at 1x
         if self.state == "finishing":
             if idx.complete_after(self.next_key):
                 self.set_state("ended")
@@ -514,8 +656,15 @@ class Playout:
                 self.seek(nxt)
         else:
             self.set_state("holding")
-        self.show("holding")
-        return None, self.cards.audio(SPF), "holding"
+        return self.holding_frame()
+
+    def holding_frame(self) -> tuple[av.VideoFrame | None, np.ndarray, str]:
+        """The holding picture: the card, or in hold mode the last frame frozen with a badge."""
+        kind = "starting" if self.state == "starting" else "holding"
+        self.show(kind)
+        if kind == "holding" and self.index.mode == "hold" and self.last_frame is not None:
+            return self.cards.frozen(self.last_frame, self.n, self.card_line("holding")), self.cards.audio(SPF), "frozen"
+        return None, self.cards.audio(SPF), kind
 
     def next_stored_after(self, key: Key) -> Key | None:
         with self.index.lock:

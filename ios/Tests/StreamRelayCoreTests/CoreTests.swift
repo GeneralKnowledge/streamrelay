@@ -405,3 +405,32 @@ final class ManifestSafetyTests: XCTestCase {
         XCTAssertEqual(ServerURL.origin(URL(string: "HTTPS://Relay.Example.com/x")!), "https://relay.example.com:443")
     }
 }
+
+final class CatchUpTests: XCTestCase {
+    func testBacklogMathMatchesServer() {
+        XCTAssertEqual(BacklogMath.playbackSeconds(backlog: 300, speed: 1.25)!, 1200, accuracy: 0.001)
+        XCTAssertEqual(BacklogMath.playbackSeconds(backlog: 300, speed: 1.5)!, 600, accuracy: 0.001)
+        XCTAssertNil(BacklogMath.playbackSeconds(backlog: 300, speed: 1.0))
+        XCTAssertEqual(BacklogMath.uploadSeconds(outage: 300, recordingBps: 4e6, uplinkBps: 6e6)!, 600, accuracy: 0.001)
+        XCTAssertNil(BacklogMath.uploadSeconds(outage: 300, recordingBps: 4e6, uplinkBps: 4e6))
+        XCTAssertEqual(BacklogMath.backToLiveSeconds(outage: 300, speed: 1.25, recordingBps: 4e6, uplinkBps: 6e6,
+                                                     bufferTarget: 8)!, 1208, accuracy: 0.001)
+    }
+
+    func testStatusDecodesPlayout() throws {
+        let json = #"{"state":"catching_up","epochs":[],"inits":[0],"playout":{"position_us":1,"behind_live_ms":184000,"speed":1.5,"mode":"catch_up","catch_up_eta_s":352}}"#
+        let s = try JSONDecoder().decode(BroadcastStatus.self, from: Data(json.utf8))
+        XCTAssertEqual(s.playout, BroadcastStatus.Playout(behindLiveMs: 184000, speed: 1.5, mode: "catch_up", catchUpEtaS: 352))
+        XCTAssertEqual(s.liveLine, "Catching up · 3 min behind live · live in about 6 min")
+        let none = try JSONDecoder().decode(BroadcastStatus.self, from: Data(#"{"state":"starting","epochs":[],"inits":[],"playout":null}"#.utf8))
+        XCTAssertNil(none.playout)
+        XCTAssertEqual(none.liveLine, "Starting")
+    }
+
+    func testLiveLine() {
+        XCTAssertEqual(LiveLine.text(state: "live", playout: .init(behindLiveMs: 9000)), "Live")
+        XCTAssertEqual(LiveLine.text(state: "live", playout: .init(behindLiveMs: 600_000)), "Live · 10 min behind live")
+        XCTAssertEqual(LiveLine.text(state: "holding", playout: .init(behindLiveMs: 42_000)), "Holding · 42 s behind live")
+        XCTAssertEqual(LiveLine.duration(3900), "1 h 5 min")
+    }
+}

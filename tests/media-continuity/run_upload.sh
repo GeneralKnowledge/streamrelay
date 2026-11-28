@@ -5,6 +5,10 @@
 #
 #   run_upload.sh <segments dir> <work dir> [fake-phone options...]
 #
+# KILL_PLAYOUT_AT=100,200 kills the playout process (SIGKILL) that many seconds
+# after the broadcast starts; the supervisor restarts it from its checkpoint.
+# The viewer then reconnects too, writing rec0.flv, rec1.flv, ... instead of rec.flv.
+#
 # Needs: python package installed (pip install -e .), ffmpeg, mediamtx on PATH
 # (or MEDIAMTX=...), and either SR_DATABASE_URL pointing at an empty database
 # or PostgreSQL binaries (PG_BIN, default /usr/lib/postgresql/16/bin) to start
@@ -46,13 +50,32 @@ echo "broadcast $bid"
 
 # Independent viewer: starts as soon as the playout publishes
 until grep -q "is publishing to path 'live/$bid'" "$work/mediamtx.log"; do sleep 0.1; done
-ffmpeg -nostdin -v warning -i "rtmp://127.0.0.1:1935/live/$bid" -c copy -f flv "$work/rec.flv" 2> "$work/reader.log" & rec=$!
+if [[ -z "${KILL_PLAYOUT_AT:-}" ]]; then
+  ffmpeg -nostdin -v warning -i "rtmp://127.0.0.1:1935/live/$bid" -c copy -f flv "$work/rec.flv" 2> "$work/reader.log" & rec=$!
+else
+  # a viewer that reconnects, like a platform does: one recording per publish session
+  ( i=0; while [[ ! -f "$work/stop_viewer" ]]; do
+      if (( $(grep -c "is publishing to path 'live/$bid'" "$work/mediamtx.log") > i )); then
+        ffmpeg -nostdin -v warning -i "rtmp://127.0.0.1:1935/live/$bid" -c copy -f flv "$work/rec$i.flv" 2>> "$work/reader.log"
+        echo "$(date +%s.%N) viewer $i closed" >> "$work/viewer.log"; i=$((i + 1))
+      fi
+      sleep 0.05
+    done ) & rec=$!
+  t_start=$(python3 -c "import json;print(json.loads(open('$work/phone.jsonl').readline())['t0'])")
+  ( for at in ${KILL_PLAYOUT_AT//,/ }; do
+      python3 -c "import time; time.sleep(max(0, $t_start + $at - time.time()))"
+      pkill -9 -f "streamrelay.playout.engine --broadcast $bid" && echo "$(date +%s.%N) killed playout at $at s" >> "$work/kills.log"
+    done ) & pids+=($!)
+fi
 echo "viewer started; uploading in real time"
 
 wait $phone || { echo "fake phone failed"; tail "$work/phone.out"; exit 1; }
 echo "phone done; waiting for the playout to finish"
 until grep -q "$bid: playout finished" "$work/playout.log"; do sleep 1; done
 # the viewer ends by itself when the publisher closes; give it 15 s
+if [[ -n "${KILL_PLAYOUT_AT:-}" ]]; then
+  sleep 3; touch "$work/stop_viewer"; pkill -INT -f "ffmpeg .*live/$bid" 2>/dev/null || true
+fi
 for _ in $(seq 150); do kill -0 $rec 2>/dev/null || break; sleep 0.1; done
 kill -INT $rec 2>/dev/null || true; wait $rec 2>/dev/null || true
 cp "$work/playout/$bid.jsonl" "$work/playout.jsonl"

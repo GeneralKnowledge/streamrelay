@@ -135,6 +135,9 @@ struct StatusPanel: View {
         VStack(alignment: .leading, spacing: 4) {
             if model.recording { Label("Recording, epoch \(model.epoch ?? 0)", systemImage: "record.circle") }
             Text(model.uploadLine).accessibilityIdentifier("record.upload")
+            if let live = model.liveLine {
+                Text("Viewers: \(live)").accessibilityIdentifier("record.live")
+            }
             Text(String(format: "Waiting to upload: %d segments (%.0f s)", model.backlog.segments, model.backlog.seconds))
                 .accessibilityIdentifier("record.backlog")
             if model.backlog.damaged > 0 { Text("\(model.backlog.damaged) segments rejected by the server") }

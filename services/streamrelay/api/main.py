@@ -22,7 +22,7 @@ from psycopg.types.json import Jsonb
 from psycopg_pool import AsyncConnectionPool
 from pydantic import BaseModel, Field
 
-from .. import db, pairing, validate
+from .. import backlog, db, pairing, validate
 from ..config import Settings
 from ..ids import uuid7
 from ..limits import RateLimiter, StorageGuard
@@ -140,7 +140,12 @@ def create_app(settings: Settings) -> FastAPI:
             if settings.static_token:
                 db.ensure_static_device(conn, settings.static_token)
             log.info("startup scan: %s", store.scan(conn))
-        pool = AsyncConnectionPool(settings.database_url, min_size=2, max_size=10, open=False)
+        # autocommit: each `conn.transaction()` block commits when it ends, before the handler answers.
+        # Without it the first statement opened an implicit transaction, the blocks became savepoints,
+        # and the commit waited for the pool to take the connection back, which can be after the
+        # response: an ack (or an epoch end) the very next request could not yet see.
+        pool = AsyncConnectionPool(settings.database_url, min_size=2, max_size=10, open=False,
+                                   kwargs={"autocommit": True})
         await pool.open()
         app.state.pool = pool
         yield
@@ -439,9 +444,18 @@ def create_app(settings: Settings) -> FastAPI:
         cur = await conn.execute("SELECT position_us, speed, behind_live_ms FROM playout_checkpoints WHERE broadcast_id = %s",
                                  (bid,))
         p = await cur.fetchone()
+        cur = await conn.execute("SELECT catch_up_mode, catch_up_max_speed, hold_max_delay_s, buffer_target_ms"
+                                 " FROM broadcasts WHERE id = %s", (bid,))
+        mode, max_speed, max_delay, buffer_ms = await cur.fetchone() or ("catch_up", 1.25, None, 8000)
         playout = None
         if p:
-            playout = {"position_us": p[0], "behind_live_ms": p[2], "speed": float(p[1])}
+            # what the phone shows: Live / Holding / Catching up, and how far behind live
+            target_s = buffer_ms / 1000 if mode == "catch_up" else (max_delay if mode == "hold" else None)
+            behind_s = (p[2] or 0) / 1000
+            eta = (backlog.playback_s(behind_s - target_s, float(max_speed))
+                   if target_s is not None and behind_s > target_s else None)
+            playout = {"position_us": p[0], "behind_live_ms": p[2], "speed": float(p[1]), "mode": mode,
+                       "catch_up_eta_s": round(eta) if eta is not None else None}
         return {"state": state, "epochs": out, "inits": inits, "playout": playout,
                 "playout_delay_ms": p[2] if p else None}
 
