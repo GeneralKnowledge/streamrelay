@@ -1,0 +1,1853 @@
+{"wall": 1795902158.583, "event": "start", "broadcast_id": "01a2241c-36ef-76ad-9b90-50bc1e783246", "t0": 1795902158.5829856, "segments": 900, "mode": "catch_up", "offline": [[120.0, 420.0]], "duration_s": 1800.0}
+{"wall": 1795902158.647, "event": "init", "status": 201}
+{"wall": 1795902160.584, "event": "captured", "seq": 0}
+{"wall": 1795902160.655, "event": "put", "seq": 0, "kind": "live", "status": 201, "ms": 71, "bytes": 101042}
+{"wall": 1795902162.6, "event": "captured", "seq": 1}
+{"wall": 1795902162.663, "event": "put", "seq": 1, "kind": "live", "status": 201, "ms": 62, "bytes": 99085}
+{"wall": 1795902164.595, "event": "captured", "seq": 2}
+{"wall": 1795902164.669, "event": "put", "seq": 2, "kind": "live", "status": 201, "ms": 74, "bytes": 100883}
+{"wall": 1795902166.59, "event": "captured", "seq": 3}
+{"wall": 1795902166.684, "event": "put", "seq": 3, "kind": "live", "status": 201, "ms": 93, "bytes": 99429}
+{"wall": 1795902168.587, "event": "captured", "seq": 4}
+{"wall": 1795902168.668, "event": "put", "seq": 4, "kind": "live", "status": 201, "ms": 81, "bytes": 100953}
+{"wall": 1795902170.585, "event": "captured", "seq": 5}
+{"wall": 1795902172.599, "event": "captured", "seq": 6}
+{"wall": 1795902172.674, "event": "put", "seq": 5, "kind": "live", "status": 201, "ms": 74, "bytes": 98354}
+{"wall": 1795902172.681, "event": "put", "seq": 6, "kind": "live", "status": 201, "ms": 81, "bytes": 99699}
+{"wall": 1795902174.599, "event": "captured", "seq": 7}
+{"wall": 1795902174.683, "event": "put", "seq": 7, "kind": "live", "status": 201, "ms": 83, "bytes": 100459}
+{"wall": 1795902176.595, "event": "captured", "seq": 8}
+{"wall": 1795902176.668, "event": "put", "seq": 8, "kind": "live", "status": 201, "ms": 73, "bytes": 100063}
+{"wall": 1795902178.592, "event": "captured", "seq": 9}
+{"wall": 1795902180.586, "event": "captured", "seq": 10}
+{"wall": 1795902180.663, "event": "put", "seq": 10, "kind": "live", "status": 201, "ms": 76, "bytes": 98572}
+{"wall": 1795902180.674, "event": "put", "seq": 9, "kind": "live", "status": 201, "ms": 87, "bytes": 100817}
+{"wall": 1795902182.6, "event": "captured", "seq": 11}
+{"wall": 1795902182.669, "event": "put", "seq": 11, "kind": "live", "status": 201, "ms": 69, "bytes": 99203}
+{"wall": 1795902184.594, "event": "captured", "seq": 12}
+{"wall": 1795902184.664, "event": "put", "seq": 12, "kind": "live", "status": 201, "ms": 70, "bytes": 101329}
+{"wall": 1795902186.589, "event": "captured", "seq": 13}
+{"wall": 1795902186.675, "event": "put", "seq": 13, "kind": "live", "status": 201, "ms": 85, "bytes": 99961}
+{"wall": 1795902188.583, "event": "captured", "seq": 14}
+{"wall": 1795902188.645, "event": "put", "seq": 14, "kind": "live", "status": 201, "ms": 62, "bytes": 100828}
+{"wall": 1795902190.596, "event": "captured", "seq": 15}
+{"wall": 1795902190.665, "event": "put", "seq": 15, "kind": "live", "status": 201, "ms": 69, "bytes": 98404}
+{"wall": 1795902192.599, "event": "captured", "seq": 16}
+{"wall": 1795902192.661, "event": "put", "seq": 16, "kind": "live", "status": 201, "ms": 62, "bytes": 100388}
+{"wall": 1795902194.596, "event": "captured", "seq": 17}
+{"wall": 1795902194.659, "event": "put", "seq": 17, "kind": "live", "status": 201, "ms": 63, "bytes": 101034}
+{"wall": 1795902196.591, "event": "captured", "seq": 18}
+{"wall": 1795902196.655, "event": "put", "seq": 18, "kind": "live", "status": 201, "ms": 64, "bytes": 100444}
+{"wall": 1795902198.584, "event": "captured", "seq": 19}
+{"wall": 1795902198.661, "event": "put", "seq": 19, "kind": "live", "status": 201, "ms": 76, "bytes": 100881}
+{"wall": 1795902200.598, "event": "captured", "seq": 20}
+{"wall": 1795902200.665, "event": "put", "seq": 20, "kind": "live", "status": 201, "ms": 67, "bytes": 98818}
+{"wall": 1795902202.592, "event": "captured", "seq": 21}
+{"wall": 1795902202.672, "event": "put", "seq": 21, "kind": "live", "status": 201, "ms": 79, "bytes": 100030}
+{"wall": 1795902204.587, "event": "captured", "seq": 22}
+{"wall": 1795902204.665, "event": "put", "seq": 22, "kind": "live", "status": 201, "ms": 78, "bytes": 101111}
+{"wall": 1795902206.602, "event": "captured", "seq": 23}
+{"wall": 1795902206.667, "event": "put", "seq": 23, "kind": "live", "status": 201, "ms": 64, "bytes": 100247}
+{"wall": 1795902208.596, "event": "captured", "seq": 24}
+{"wall": 1795902208.655, "event": "put", "seq": 24, "kind": "live", "status": 201, "ms": 59, "bytes": 101070}
+{"wall": 1795902210.593, "event": "captured", "seq": 25}
+{"wall": 1795902210.67, "event": "put", "seq": 25, "kind": "live", "status": 201, "ms": 76, "bytes": 98827}
+{"wall": 1795902212.587, "event": "captured", "seq": 26}
+{"wall": 1795902212.669, "event": "put", "seq": 26, "kind": "live", "status": 201, "ms": 82, "bytes": 99781}
+{"wall": 1795902214.603, "event": "captured", "seq": 27}
+{"wall": 1795902214.683, "event": "put", "seq": 27, "kind": "live", "status": 201, "ms": 79, "bytes": 100945}
+{"wall": 1795902216.6, "event": "captured", "seq": 28}
+{"wall": 1795902216.665, "event": "put", "seq": 28, "kind": "live", "status": 201, "ms": 64, "bytes": 100401}
+{"wall": 1795902218.593, "event": "captured", "seq": 29}
+{"wall": 1795902218.671, "event": "put", "seq": 29, "kind": "live", "status": 201, "ms": 78, "bytes": 101045}
+{"wall": 1795902220.587, "event": "captured", "seq": 30}
+{"wall": 1795902220.658, "event": "put", "seq": 30, "kind": "live", "status": 201, "ms": 70, "bytes": 98713}
+{"wall": 1795902222.601, "event": "captured", "seq": 31}
+{"wall": 1795902222.671, "event": "put", "seq": 31, "kind": "live", "status": 201, "ms": 69, "bytes": 99392}
+{"wall": 1795902224.596, "event": "captured", "seq": 32}
+{"wall": 1795902224.657, "event": "put", "seq": 32, "kind": "live", "status": 201, "ms": 60, "bytes": 101136}
+{"wall": 1795902226.592, "event": "captured", "seq": 33}
+{"wall": 1795902226.704, "event": "put", "seq": 33, "kind": "live", "status": 201, "ms": 111, "bytes": 100307}
+{"wall": 1795902228.588, "event": "captured", "seq": 34}
+{"wall": 1795902228.666, "event": "put", "seq": 34, "kind": "live", "status": 201, "ms": 77, "bytes": 101259}
+{"wall": 1795902230.603, "event": "captured", "seq": 35}
+{"wall": 1795902230.693, "event": "put", "seq": 35, "kind": "live", "status": 201, "ms": 89, "bytes": 98045}
+{"wall": 1795902232.598, "event": "captured", "seq": 36}
+{"wall": 1795902232.668, "event": "put", "seq": 36, "kind": "live", "status": 201, "ms": 70, "bytes": 99896}
+{"wall": 1795902234.59, "event": "captured", "seq": 37}
+{"wall": 1795902234.655, "event": "put", "seq": 37, "kind": "live", "status": 201, "ms": 64, "bytes": 100654}
+{"wall": 1795902236.583, "event": "captured", "seq": 38}
+{"wall": 1795902236.645, "event": "put", "seq": 38, "kind": "live", "status": 201, "ms": 61, "bytes": 100059}
+{"wall": 1795902238.597, "event": "captured", "seq": 39}
+{"wall": 1795902238.657, "event": "put", "seq": 39, "kind": "live", "status": 201, "ms": 60, "bytes": 100611}
+{"wall": 1795902240.59, "event": "captured", "seq": 40}
+{"wall": 1795902240.67, "event": "put", "seq": 40, "kind": "live", "status": 201, "ms": 80, "bytes": 98789}
+{"wall": 1795902240.675, "event": "put", "seq": 40, "kind": "duplicate", "status": 200, "ms": 4, "bytes": 98789}
+{"wall": 1795902242.603, "event": "captured", "seq": 41}
+{"wall": 1795902242.679, "event": "put", "seq": 41, "kind": "live", "status": 201, "ms": 76, "bytes": 99765}
+{"wall": 1795902244.599, "event": "captured", "seq": 42}
+{"wall": 1795902244.664, "event": "put", "seq": 42, "kind": "live", "status": 201, "ms": 66, "bytes": 101351}
+{"wall": 1795902246.593, "event": "captured", "seq": 43}
+{"wall": 1795902246.658, "event": "put", "seq": 43, "kind": "live", "status": 201, "ms": 64, "bytes": 99866}
+{"wall": 1795902248.589, "event": "captured", "seq": 44}
+{"wall": 1795902248.655, "event": "put", "seq": 44, "kind": "live", "status": 201, "ms": 66, "bytes": 100945}
+{"wall": 1795902250.585, "event": "captured", "seq": 45}
+{"wall": 1795902250.668, "event": "put", "seq": 45, "kind": "live", "status": 201, "ms": 82, "bytes": 98743}
+{"wall": 1795902252.6, "event": "captured", "seq": 46}
+{"wall": 1795902252.681, "event": "put", "seq": 46, "kind": "live", "status": 201, "ms": 80, "bytes": 100275}
+{"wall": 1795902252.705, "event": "put", "seq": 46, "kind": "duplicate", "status": 200, "ms": 4, "bytes": 100275}
+{"wall": 1795902254.595, "event": "captured", "seq": 47}
+{"wall": 1795902254.657, "event": "put", "seq": 47, "kind": "live", "status": 201, "ms": 62, "bytes": 100861}
+{"wall": 1795902256.589, "event": "captured", "seq": 48}
+{"wall": 1795902256.663, "event": "put", "seq": 48, "kind": "live", "status": 201, "ms": 74, "bytes": 100222}
+{"wall": 1795902258.602, "event": "captured", "seq": 49}
+{"wall": 1795902258.687, "event": "put", "seq": 49, "kind": "live", "status": 201, "ms": 85, "bytes": 101053}
+{"wall": 1795902260.595, "event": "captured", "seq": 50}
+{"wall": 1795902260.671, "event": "put", "seq": 50, "kind": "live", "status": 201, "ms": 75, "bytes": 98894}
+{"wall": 1795902262.588, "event": "captured", "seq": 51}
+{"wall": 1795902262.657, "event": "put", "seq": 51, "kind": "live", "status": 201, "ms": 69, "bytes": 99543}
+{"wall": 1795902262.675, "event": "put", "seq": 51, "kind": "duplicate", "status": 200, "ms": 3, "bytes": 99543}
+{"wall": 1795902264.584, "event": "captured", "seq": 52}
+{"wall": 1795902266.599, "event": "captured", "seq": 53}
+{"wall": 1795902266.668, "event": "put", "seq": 53, "kind": "live", "status": 201, "ms": 68, "bytes": 100091}
+{"wall": 1795902266.679, "event": "put", "seq": 52, "kind": "live", "status": 201, "ms": 79, "bytes": 100907}
+{"wall": 1795902266.684, "event": "put", "seq": 53, "kind": "duplicate", "status": 200, "ms": 3, "bytes": 100091}
+{"wall": 1795902268.594, "event": "captured", "seq": 54}
+{"wall": 1795902268.659, "event": "put", "seq": 54, "kind": "live", "status": 201, "ms": 64, "bytes": 100987}
+{"wall": 1795902270.588, "event": "captured", "seq": 55}
+{"wall": 1795902270.65, "event": "put", "seq": 55, "kind": "live", "status": 201, "ms": 62, "bytes": 98534}
+{"wall": 1795902272.603, "event": "captured", "seq": 56}
+{"wall": 1795902272.672, "event": "put", "seq": 56, "kind": "live", "status": 201, "ms": 69, "bytes": 100595}
+{"wall": 1795902274.596, "event": "captured", "seq": 57}
+{"wall": 1795902274.667, "event": "put", "seq": 57, "kind": "live", "status": 201, "ms": 70, "bytes": 100754}
+{"wall": 1795902276.591, "event": "captured", "seq": 58}
+{"wall": 1795902276.667, "event": "put", "seq": 58, "kind": "live", "status": 201, "ms": 76, "bytes": 100202}
+{"wall": 1795902278.585, "event": "captured", "seq": 59}
+{"wall": 1795902278.585, "event": "offline_start", "rel": 120.002}
+{"wall": 1795902280.599, "event": "captured", "seq": 60}
+{"wall": 1795902282.593, "event": "captured", "seq": 61}
+{"wall": 1795902284.588, "event": "captured", "seq": 62}
+{"wall": 1795902286.602, "event": "captured", "seq": 63}
+{"wall": 1795902288.596, "event": "captured", "seq": 64}
+{"wall": 1795902290.59, "event": "captured", "seq": 65}
+{"wall": 1795902292.603, "event": "captured", "seq": 66}
+{"wall": 1795902294.596, "event": "captured", "seq": 67}
+{"wall": 1795902296.589, "event": "captured", "seq": 68}
+{"wall": 1795902298.602, "event": "captured", "seq": 69}
+{"wall": 1795902300.599, "event": "captured", "seq": 70}
+{"wall": 1795902302.593, "event": "captured", "seq": 71}
+{"wall": 1795902304.586, "event": "captured", "seq": 72}
+{"wall": 1795902306.602, "event": "captured", "seq": 73}
+{"wall": 1795902308.595, "event": "captured", "seq": 74}
+{"wall": 1795902310.588, "event": "captured", "seq": 75}
+{"wall": 1795902312.599, "event": "captured", "seq": 76}
+{"wall": 1795902314.592, "event": "captured", "seq": 77}
+{"wall": 1795902316.586, "event": "captured", "seq": 78}
+{"wall": 1795902318.599, "event": "captured", "seq": 79}
+{"wall": 1795902320.592, "event": "captured", "seq": 80}
+{"wall": 1795902322.589, "event": "captured", "seq": 81}
+{"wall": 1795902324.585, "event": "captured", "seq": 82}
+{"wall": 1795902326.598, "event": "captured", "seq": 83}
+{"wall": 1795902328.593, "event": "captured", "seq": 84}
+{"wall": 1795902330.587, "event": "captured", "seq": 85}
+{"wall": 1795902332.603, "event": "captured", "seq": 86}
+{"wall": 1795902334.598, "event": "captured", "seq": 87}
+{"wall": 1795902336.595, "event": "captured", "seq": 88}
+{"wall": 1795902338.59, "event": "captured", "seq": 89}
+{"wall": 1795902340.603, "event": "captured", "seq": 90}
+{"wall": 1795902342.597, "event": "captured", "seq": 91}
+{"wall": 1795902344.59, "event": "captured", "seq": 92}
+{"wall": 1795902346.586, "event": "captured", "seq": 93}
+{"wall": 1795902348.602, "event": "captured", "seq": 94}
+{"wall": 1795902350.596, "event": "captured", "seq": 95}
+{"wall": 1795902352.593, "event": "captured", "seq": 96}
+{"wall": 1795902354.588, "event": "captured", "seq": 97}
+{"wall": 1795902356.601, "event": "captured", "seq": 98}
+{"wall": 1795902358.598, "event": "captured", "seq": 99}
+{"wall": 1795902360.594, "event": "captured", "seq": 100}
+{"wall": 1795902362.587, "event": "captured", "seq": 101}
+{"wall": 1795902364.602, "event": "captured", "seq": 102}
+{"wall": 1795902366.596, "event": "captured", "seq": 103}
+{"wall": 1795902368.589, "event": "captured", "seq": 104}
+{"wall": 1795902370.602, "event": "captured", "seq": 105}
+{"wall": 1795902372.596, "event": "captured", "seq": 106}
+{"wall": 1795902374.588, "event": "captured", "seq": 107}
+{"wall": 1795902376.603, "event": "captured", "seq": 108}
+{"wall": 1795902378.598, "event": "captured", "seq": 109}
+{"wall": 1795902380.595, "event": "captured", "seq": 110}
+{"wall": 1795902382.592, "event": "captured", "seq": 111}
+{"wall": 1795902384.586, "event": "captured", "seq": 112}
+{"wall": 1795902386.6, "event": "captured", "seq": 113}
+{"wall": 1795902388.595, "event": "captured", "seq": 114}
+{"wall": 1795902390.588, "event": "captured", "seq": 115}
+{"wall": 1795902392.583, "event": "captured", "seq": 116}
+{"wall": 1795902394.598, "event": "captured", "seq": 117}
+{"wall": 1795902396.592, "event": "captured", "seq": 118}
+{"wall": 1795902398.587, "event": "captured", "seq": 119}
+{"wall": 1795902400.601, "event": "captured", "seq": 120}
+{"wall": 1795902402.597, "event": "captured", "seq": 121}
+{"wall": 1795902404.591, "event": "captured", "seq": 122}
+{"wall": 1795902406.586, "event": "captured", "seq": 123}
+{"wall": 1795902408.602, "event": "captured", "seq": 124}
+{"wall": 1795902410.597, "event": "captured", "seq": 125}
+{"wall": 1795902412.591, "event": "captured", "seq": 126}
+{"wall": 1795902414.588, "event": "captured", "seq": 127}
+{"wall": 1795902416.586, "event": "captured", "seq": 128}
+{"wall": 1795902418.599, "event": "captured", "seq": 129}
+{"wall": 1795902420.592, "event": "captured", "seq": 130}
+{"wall": 1795902422.587, "event": "captured", "seq": 131}
+{"wall": 1795902424.601, "event": "captured", "seq": 132}
+{"wall": 1795902426.594, "event": "captured", "seq": 133}
+{"wall": 1795902428.588, "event": "captured", "seq": 134}
+{"wall": 1795902430.601, "event": "captured", "seq": 135}
+{"wall": 1795902432.594, "event": "captured", "seq": 136}
+{"wall": 1795902434.588, "event": "captured", "seq": 137}
+{"wall": 1795902436.586, "event": "captured", "seq": 138}
+{"wall": 1795902438.598, "event": "captured", "seq": 139}
+{"wall": 1795902440.591, "event": "captured", "seq": 140}
+{"wall": 1795902442.602, "event": "captured", "seq": 141}
+{"wall": 1795902444.596, "event": "captured", "seq": 142}
+{"wall": 1795902446.588, "event": "captured", "seq": 143}
+{"wall": 1795902448.6, "event": "captured", "seq": 144}
+{"wall": 1795902450.593, "event": "captured", "seq": 145}
+{"wall": 1795902452.587, "event": "captured", "seq": 146}
+{"wall": 1795902454.603, "event": "captured", "seq": 147}
+{"wall": 1795902456.596, "event": "captured", "seq": 148}
+{"wall": 1795902458.593, "event": "captured", "seq": 149}
+{"wall": 1795902460.586, "event": "captured", "seq": 150}
+{"wall": 1795902462.6, "event": "captured", "seq": 151}
+{"wall": 1795902464.596, "event": "captured", "seq": 152}
+{"wall": 1795902466.589, "event": "captured", "seq": 153}
+{"wall": 1795902468.585, "event": "captured", "seq": 154}
+{"wall": 1795902470.599, "event": "captured", "seq": 155}
+{"wall": 1795902472.594, "event": "captured", "seq": 156}
+{"wall": 1795902474.587, "event": "captured", "seq": 157}
+{"wall": 1795902476.6, "event": "captured", "seq": 158}
+{"wall": 1795902478.596, "event": "captured", "seq": 159}
+{"wall": 1795902480.59, "event": "captured", "seq": 160}
+{"wall": 1795902482.603, "event": "captured", "seq": 161}
+{"wall": 1795902484.597, "event": "captured", "seq": 162}
+{"wall": 1795902486.59, "event": "captured", "seq": 163}
+{"wall": 1795902488.587, "event": "captured", "seq": 164}
+{"wall": 1795902490.6, "event": "captured", "seq": 165}
+{"wall": 1795902492.594, "event": "captured", "seq": 166}
+{"wall": 1795902494.589, "event": "captured", "seq": 167}
+{"wall": 1795902496.603, "event": "captured", "seq": 168}
+{"wall": 1795902498.598, "event": "captured", "seq": 169}
+{"wall": 1795902500.592, "event": "captured", "seq": 170}
+{"wall": 1795902502.587, "event": "captured", "seq": 171}
+{"wall": 1795902504.603, "event": "captured", "seq": 172}
+{"wall": 1795902506.595, "event": "captured", "seq": 173}
+{"wall": 1795902508.588, "event": "captured", "seq": 174}
+{"wall": 1795902510.601, "event": "captured", "seq": 175}
+{"wall": 1795902512.597, "event": "captured", "seq": 176}
+{"wall": 1795902514.591, "event": "captured", "seq": 177}
+{"wall": 1795902516.586, "event": "captured", "seq": 178}
+{"wall": 1795902518.602, "event": "captured", "seq": 179}
+{"wall": 1795902520.596, "event": "captured", "seq": 180}
+{"wall": 1795902522.592, "event": "captured", "seq": 181}
+{"wall": 1795902524.585, "event": "captured", "seq": 182}
+{"wall": 1795902526.599, "event": "captured", "seq": 183}
+{"wall": 1795902528.593, "event": "captured", "seq": 184}
+{"wall": 1795902530.586, "event": "captured", "seq": 185}
+{"wall": 1795902532.6, "event": "captured", "seq": 186}
+{"wall": 1795902534.592, "event": "captured", "seq": 187}
+{"wall": 1795902536.584, "event": "captured", "seq": 188}
+{"wall": 1795902538.598, "event": "captured", "seq": 189}
+{"wall": 1795902540.594, "event": "captured", "seq": 190}
+{"wall": 1795902542.588, "event": "captured", "seq": 191}
+{"wall": 1795902544.601, "event": "captured", "seq": 192}
+{"wall": 1795902546.594, "event": "captured", "seq": 193}
+{"wall": 1795902548.588, "event": "captured", "seq": 194}
+{"wall": 1795902550.585, "event": "captured", "seq": 195}
+{"wall": 1795902552.6, "event": "captured", "seq": 196}
+{"wall": 1795902554.593, "event": "captured", "seq": 197}
+{"wall": 1795902556.586, "event": "captured", "seq": 198}
+{"wall": 1795902558.6, "event": "captured", "seq": 199}
+{"wall": 1795902560.594, "event": "captured", "seq": 200}
+{"wall": 1795902562.586, "event": "captured", "seq": 201}
+{"wall": 1795902564.598, "event": "captured", "seq": 202}
+{"wall": 1795902566.592, "event": "captured", "seq": 203}
+{"wall": 1795902568.586, "event": "captured", "seq": 204}
+{"wall": 1795902570.6, "event": "captured", "seq": 205}
+{"wall": 1795902572.595, "event": "captured", "seq": 206}
+{"wall": 1795902574.589, "event": "captured", "seq": 207}
+{"wall": 1795902576.602, "event": "captured", "seq": 208}
+{"wall": 1795902578.595, "event": "captured", "seq": 209}
+{"wall": 1795902578.595, "event": "offline_end", "rel": 420.012}
+{"wall": 1795902578.659, "event": "put", "seq": 59, "kind": "live", "status": 201, "ms": 63, "bytes": 100639}
+{"wall": 1795902578.667, "event": "put", "seq": 61, "kind": "live", "status": 201, "ms": 71, "bytes": 99966}
+{"wall": 1795902578.67, "event": "put", "seq": 60, "kind": "live", "status": 201, "ms": 73, "bytes": 98981}
+{"wall": 1795902578.733, "event": "put", "seq": 62, "kind": "live", "status": 201, "ms": 56, "bytes": 101947}
+{"wall": 1795902578.74, "event": "put", "seq": 64, "kind": "live", "status": 201, "ms": 63, "bytes": 101455}
+{"wall": 1795902578.747, "event": "put", "seq": 63, "kind": "live", "status": 201, "ms": 70, "bytes": 100291}
+{"wall": 1795902578.795, "event": "put", "seq": 65, "kind": "live", "status": 201, "ms": 59, "bytes": 98465}
+{"wall": 1795902578.82, "event": "put", "seq": 67, "kind": "live", "status": 201, "ms": 64, "bytes": 100865}
+{"wall": 1795902578.822, "event": "put", "seq": 66, "kind": "live", "status": 201, "ms": 64, "bytes": 100680}
+{"wall": 1795902578.856, "event": "put", "seq": 68, "kind": "live", "status": 201, "ms": 59, "bytes": 100097}
+{"wall": 1795902578.904, "event": "put", "seq": 70, "kind": "live", "status": 201, "ms": 66, "bytes": 98990}
+{"wall": 1795902578.913, "event": "put", "seq": 69, "kind": "live", "status": 201, "ms": 76, "bytes": 100791}
+{"wall": 1795902578.917, "event": "put", "seq": 71, "kind": "live", "status": 201, "ms": 58, "bytes": 99707}
+{"wall": 1795902578.981, "event": "put", "seq": 73, "kind": "live", "status": 201, "ms": 62, "bytes": 100561}
+{"wall": 1795902578.982, "event": "put", "seq": 74, "kind": "live", "status": 201, "ms": 61, "bytes": 101064}
+{"wall": 1795902578.984, "event": "put", "seq": 72, "kind": "live", "status": 201, "ms": 63, "bytes": 101163}
+{"wall": 1795902579.064, "event": "put", "seq": 75, "kind": "live", "status": 201, "ms": 64, "bytes": 98544}
+{"wall": 1795902579.071, "event": "put", "seq": 77, "kind": "live", "status": 201, "ms": 71, "bytes": 101318}
+{"wall": 1795902579.072, "event": "put", "seq": 76, "kind": "live", "status": 201, "ms": 71, "bytes": 100378}
+{"wall": 1795902579.086, "event": "put", "seq": 77, "kind": "duplicate", "status": 200, "ms": 5, "bytes": 101318}
+{"wall": 1795902579.141, "event": "put", "seq": 78, "kind": "live", "status": 201, "ms": 60, "bytes": 100659}
+{"wall": 1795902579.144, "event": "put", "seq": 79, "kind": "live", "status": 201, "ms": 63, "bytes": 100791}
+{"wall": 1795902579.151, "event": "put", "seq": 80, "kind": "live", "status": 201, "ms": 66, "bytes": 98898}
+{"wall": 1795902579.226, "event": "put", "seq": 82, "kind": "live", "status": 201, "ms": 64, "bytes": 101325}
+{"wall": 1795902579.226, "event": "put", "seq": 81, "kind": "live", "status": 201, "ms": 64, "bytes": 99868}
+{"wall": 1795902579.228, "event": "put", "seq": 83, "kind": "live", "status": 201, "ms": 67, "bytes": 100221}
+{"wall": 1795902579.301, "event": "put", "seq": 84, "kind": "live", "status": 201, "ms": 58, "bytes": 100964}
+{"wall": 1795902579.303, "event": "put", "seq": 86, "kind": "live", "status": 201, "ms": 59, "bytes": 99561}
+{"wall": 1795902579.318, "event": "put", "seq": 85, "kind": "live", "status": 201, "ms": 73, "bytes": 98470}
+{"wall": 1795902579.361, "event": "put", "seq": 87, "kind": "live", "status": 201, "ms": 57, "bytes": 100783}
+{"wall": 1795902579.362, "event": "put", "seq": 88, "kind": "live", "status": 201, "ms": 58, "bytes": 100283}
+{"wall": 1795902579.381, "event": "put", "seq": 89, "kind": "live", "status": 201, "ms": 57, "bytes": 101023}
+{"wall": 1795902579.387, "event": "put", "seq": 89, "kind": "duplicate", "status": 200, "ms": 3, "bytes": 101023}
+{"wall": 1795902579.424, "event": "put", "seq": 90, "kind": "live", "status": 201, "ms": 59, "bytes": 99010}
+{"wall": 1795902579.425, "event": "put", "seq": 91, "kind": "live", "status": 201, "ms": 60, "bytes": 99777}
+{"wall": 1795902579.441, "event": "put", "seq": 92, "kind": "live", "status": 201, "ms": 54, "bytes": 101451}
+{"wall": 1795902579.484, "event": "put", "seq": 93, "kind": "live", "status": 201, "ms": 58, "bytes": 100395}
+{"wall": 1795902579.487, "event": "put", "seq": 94, "kind": "live", "status": 201, "ms": 62, "bytes": 101623}
+{"wall": 1795902579.502, "event": "put", "seq": 95, "kind": "live", "status": 201, "ms": 57, "bytes": 98269}
+{"wall": 1795902579.539, "event": "put", "seq": 96, "kind": "live", "status": 201, "ms": 54, "bytes": 100310}
+{"wall": 1795902579.574, "event": "put", "seq": 97, "kind": "live", "status": 201, "ms": 68, "bytes": 101224}
+{"wall": 1795902579.581, "event": "put", "seq": 98, "kind": "live", "status": 201, "ms": 75, "bytes": 100360}
+{"wall": 1795902579.602, "event": "put", "seq": 99, "kind": "live", "status": 201, "ms": 56, "bytes": 100902}
+{"wall": 1795902579.647, "event": "put", "seq": 100, "kind": "live", "status": 201, "ms": 62, "bytes": 99000}
+{"wall": 1795902579.661, "event": "put", "seq": 101, "kind": "live", "status": 201, "ms": 75, "bytes": 99691}
+{"wall": 1795902579.664, "event": "put", "seq": 102, "kind": "live", "status": 201, "ms": 58, "bytes": 101221}
+{"wall": 1795902579.71, "event": "put", "seq": 103, "kind": "live", "status": 201, "ms": 61, "bytes": 99978}
+{"wall": 1795902579.727, "event": "put", "seq": 105, "kind": "live", "status": 201, "ms": 57, "bytes": 98929}
+{"wall": 1795902579.729, "event": "put", "seq": 104, "kind": "live", "status": 201, "ms": 59, "bytes": 101185}
+{"wall": 1795902579.772, "event": "put", "seq": 106, "kind": "live", "status": 201, "ms": 61, "bytes": 100071}
+{"wall": 1795902579.785, "event": "put", "seq": 108, "kind": "live", "status": 201, "ms": 54, "bytes": 100300}
+{"wall": 1795902579.787, "event": "put", "seq": 107, "kind": "live", "status": 201, "ms": 56, "bytes": 100986}
+{"wall": 1795902579.826, "event": "put", "seq": 109, "kind": "live", "status": 201, "ms": 54, "bytes": 101300}
+{"wall": 1795902579.849, "event": "put", "seq": 110, "kind": "live", "status": 201, "ms": 57, "bytes": 98803}
+{"wall": 1795902579.85, "event": "put", "seq": 111, "kind": "live", "status": 201, "ms": 58, "bytes": 99859}
+{"wall": 1795902579.89, "event": "put", "seq": 112, "kind": "live", "status": 201, "ms": 57, "bytes": 102117}
+{"wall": 1795902579.911, "event": "put", "seq": 113, "kind": "live", "status": 201, "ms": 58, "bytes": 100329}
+{"wall": 1795902579.913, "event": "put", "seq": 114, "kind": "live", "status": 201, "ms": 59, "bytes": 101318}
+{"wall": 1795902579.953, "event": "put", "seq": 115, "kind": "live", "status": 201, "ms": 60, "bytes": 98648}
+{"wall": 1795902579.975, "event": "put", "seq": 116, "kind": "live", "status": 201, "ms": 62, "bytes": 100724}
+{"wall": 1795902579.993, "event": "put", "seq": 117, "kind": "live", "status": 201, "ms": 59, "bytes": 101243}
+{"wall": 1795902580.01, "event": "put", "seq": 118, "kind": "live", "status": 201, "ms": 57, "bytes": 100232}
+{"wall": 1795902580.049, "event": "put", "seq": 120, "kind": "live", "status": 201, "ms": 55, "bytes": 98771}
+{"wall": 1795902580.052, "event": "put", "seq": 119, "kind": "live", "status": 201, "ms": 58, "bytes": 100746}
+{"wall": 1795902580.058, "event": "put", "seq": 119, "kind": "duplicate", "status": 200, "ms": 3, "bytes": 100746}
+{"wall": 1795902580.073, "event": "put", "seq": 121, "kind": "live", "status": 201, "ms": 59, "bytes": 100074}
+{"wall": 1795902580.111, "event": "put", "seq": 122, "kind": "live", "status": 201, "ms": 57, "bytes": 101143}
+{"wall": 1795902580.127, "event": "put", "seq": 123, "kind": "live", "status": 201, "ms": 69, "bytes": 99994}
+{"wall": 1795902580.131, "event": "put", "seq": 124, "kind": "live", "status": 201, "ms": 57, "bytes": 101175}
+{"wall": 1795902580.138, "event": "put", "seq": 126, "kind": "live", "status": 429, "ms": 3, "bytes": 99531, "error": "{\"error\":\"rate limit\"}"}
+{"wall": 1795902580.138, "event": "put", "seq": 127, "kind": "live", "status": 429, "ms": 3, "bytes": 100437, "error": "{\"error\":\"rate limit\"}"}
+{"wall": 1795902580.179, "event": "put", "seq": 125, "kind": "live", "status": 201, "ms": 64, "bytes": 98359}
+{"wall": 1795902580.256, "event": "put", "seq": 128, "kind": "live", "status": 201, "ms": 60, "bytes": 99836}
+{"wall": 1795902580.332, "event": "put", "seq": 129, "kind": "live", "status": 201, "ms": 76, "bytes": 100657}
+{"wall": 1795902580.397, "event": "put", "seq": 130, "kind": "live", "status": 201, "ms": 60, "bytes": 98898}
+{"wall": 1795902580.4, "event": "put", "seq": 130, "kind": "duplicate", "status": 200, "ms": 3, "bytes": 98898}
+{"wall": 1795902580.461, "event": "put", "seq": 131, "kind": "live", "status": 201, "ms": 61, "bytes": 99291}
+{"wall": 1795902580.536, "event": "put", "seq": 132, "kind": "live", "status": 201, "ms": 58, "bytes": 100866}
+{"wall": 1795902580.599, "event": "captured", "seq": 210}
+{"wall": 1795902580.613, "event": "put", "seq": 133, "kind": "live", "status": 201, "ms": 75, "bytes": 100338}
+{"wall": 1795902580.702, "event": "put", "seq": 134, "kind": "live", "status": 201, "ms": 82, "bytes": 101241}
+{"wall": 1795902580.798, "event": "put", "seq": 135, "kind": "live", "status": 201, "ms": 76, "bytes": 98414}
+{"wall": 1795902580.86, "event": "put", "seq": 136, "kind": "live", "status": 201, "ms": 58, "bytes": 100480}
+{"wall": 1795902580.927, "event": "put", "seq": 137, "kind": "live", "status": 201, "ms": 64, "bytes": 101527}
+{"wall": 1795902581.021, "event": "put", "seq": 138, "kind": "live", "status": 201, "ms": 78, "bytes": 100626}
+{"wall": 1795902581.078, "event": "put", "seq": 139, "kind": "live", "status": 201, "ms": 55, "bytes": 100969}
+{"wall": 1795902581.142, "event": "put", "seq": 140, "kind": "live", "status": 201, "ms": 59, "bytes": 98790}
+{"wall": 1795902581.196, "event": "put", "seq": 126, "kind": "live", "status": 201, "ms": 58, "bytes": 99531}
+{"wall": 1795902581.216, "event": "put", "seq": 127, "kind": "live", "status": 201, "ms": 78, "bytes": 100437}
+{"wall": 1795902581.219, "event": "put", "seq": 141, "kind": "live", "status": 201, "ms": 75, "bytes": 99731}
+{"wall": 1795902581.275, "event": "put", "seq": 142, "kind": "live", "status": 201, "ms": 70, "bytes": 101006}
+{"wall": 1795902581.284, "event": "put", "seq": 144, "kind": "live", "status": 201, "ms": 58, "bytes": 101141}
+{"wall": 1795902581.302, "event": "put", "seq": 143, "kind": "live", "status": 201, "ms": 75, "bytes": 100116}
+{"wall": 1795902581.348, "event": "put", "seq": 145, "kind": "live", "status": 201, "ms": 61, "bytes": 98906}
+{"wall": 1795902581.358, "event": "put", "seq": 146, "kind": "live", "status": 201, "ms": 72, "bytes": 100433}
+{"wall": 1795902581.384, "event": "put", "seq": 147, "kind": "live", "status": 201, "ms": 78, "bytes": 101141}
+{"wall": 1795902581.39, "event": "put", "seq": 150, "kind": "live", "status": 429, "ms": 3, "bytes": 98911, "error": "{\"error\":\"rate limit\"}"}
+{"wall": 1795902581.428, "event": "put", "seq": 148, "kind": "live", "status": 201, "ms": 61, "bytes": 100550}
+{"wall": 1795902581.436, "event": "put", "seq": 149, "kind": "live", "status": 201, "ms": 69, "bytes": 101084}
+{"wall": 1795902581.451, "event": "put", "seq": 151, "kind": "live", "status": 429, "ms": 3, "bytes": 99519, "error": "{\"error\":\"rate limit\"}"}
+{"wall": 1795902581.508, "event": "put", "seq": 152, "kind": "live", "status": 201, "ms": 61, "bytes": 101272}
+{"wall": 1795902581.585, "event": "put", "seq": 153, "kind": "live", "status": 201, "ms": 58, "bytes": 100094}
+{"wall": 1795902581.644, "event": "put", "seq": 154, "kind": "live", "status": 201, "ms": 55, "bytes": 101137}
+{"wall": 1795902581.709, "event": "put", "seq": 155, "kind": "live", "status": 201, "ms": 61, "bytes": 98458}
+{"wall": 1795902581.795, "event": "put", "seq": 156, "kind": "live", "status": 201, "ms": 66, "bytes": 100586}
+{"wall": 1795902581.878, "event": "put", "seq": 157, "kind": "live", "status": 201, "ms": 68, "bytes": 100807}
+{"wall": 1795902581.949, "event": "put", "seq": 158, "kind": "live", "status": 201, "ms": 58, "bytes": 100064}
+{"wall": 1795902582.024, "event": "put", "seq": 159, "kind": "live", "status": 201, "ms": 74, "bytes": 100839}
+{"wall": 1795902582.089, "event": "put", "seq": 160, "kind": "live", "status": 201, "ms": 57, "bytes": 99085}
+{"wall": 1795902582.147, "event": "put", "seq": 161, "kind": "live", "status": 201, "ms": 55, "bytes": 99981}
+{"wall": 1795902582.211, "event": "put", "seq": 162, "kind": "live", "status": 201, "ms": 59, "bytes": 101966}
+{"wall": 1795902582.272, "event": "put", "seq": 163, "kind": "live", "status": 201, "ms": 59, "bytes": 100146}
+{"wall": 1795902582.329, "event": "put", "seq": 164, "kind": "live", "status": 201, "ms": 56, "bytes": 101482}
+{"wall": 1795902582.388, "event": "put", "seq": 165, "kind": "live", "status": 201, "ms": 55, "bytes": 98857}
+{"wall": 1795902582.445, "event": "put", "seq": 150, "kind": "live", "status": 201, "ms": 54, "bytes": 98911}
+{"wall": 1795902582.454, "event": "put", "seq": 166, "kind": "live", "status": 201, "ms": 60, "bytes": 100447}
+{"wall": 1795902582.461, "event": "put", "seq": 150, "kind": "duplicate", "status": 200, "ms": 7, "bytes": 98911}
+{"wall": 1795902582.509, "event": "put", "seq": 151, "kind": "live", "status": 201, "ms": 58, "bytes": 99519}
+{"wall": 1795902582.512, "event": "put", "seq": 167, "kind": "live", "status": 201, "ms": 57, "bytes": 101284}
+{"wall": 1795902582.53, "event": "put", "seq": 168, "kind": "live", "status": 201, "ms": 56, "bytes": 100796}
+{"wall": 1795902582.571, "event": "put", "seq": 169, "kind": "live", "status": 201, "ms": 57, "bytes": 101492}
+{"wall": 1795902582.574, "event": "put", "seq": 170, "kind": "live", "status": 201, "ms": 59, "bytes": 99189}
+{"wall": 1795902582.578, "event": "put", "seq": 172, "kind": "live", "status": 429, "ms": 3, "bytes": 101773, "error": "{\"error\":\"rate limit\"}"}
+{"wall": 1795902582.59, "event": "put", "seq": 171, "kind": "live", "status": 201, "ms": 56, "bytes": 99926}
+{"wall": 1795902582.595, "event": "captured", "seq": 211}
+{"wall": 1795902582.598, "event": "put", "seq": 174, "kind": "live", "status": 429, "ms": 3, "bytes": 101567, "error": "{\"error\":\"rate limit\"}"}
+{"wall": 1795902582.636, "event": "put", "seq": 173, "kind": "live", "status": 201, "ms": 61, "bytes": 100535}
+{"wall": 1795902582.658, "event": "put", "seq": 173, "kind": "duplicate", "status": 200, "ms": 2, "bytes": 100535}
+{"wall": 1795902582.723, "event": "put", "seq": 175, "kind": "live", "status": 201, "ms": 65, "bytes": 98970}
+{"wall": 1795902582.74, "event": "put", "seq": 175, "kind": "duplicate", "status": 200, "ms": 3, "bytes": 98970}
+{"wall": 1795902582.742, "event": "put", "seq": 176, "kind": "live", "status": 429, "ms": 3, "bytes": 100742, "error": "{\"error\":\"rate limit\"}"}
+{"wall": 1795902583.635, "event": "put", "seq": 172, "kind": "live", "status": 201, "ms": 57, "bytes": 101773}
+{"wall": 1795902583.654, "event": "put", "seq": 174, "kind": "live", "status": 201, "ms": 56, "bytes": 101567}
+{"wall": 1795902583.697, "event": "put", "seq": 177, "kind": "live", "status": 201, "ms": 54, "bytes": 101423}
+{"wall": 1795902583.721, "event": "put", "seq": 178, "kind": "live", "status": 201, "ms": 59, "bytes": 100918}
+{"wall": 1795902583.757, "event": "put", "seq": 179, "kind": "live", "status": 201, "ms": 54, "bytes": 100928}
+{"wall": 1795902583.777, "event": "put", "seq": 180, "kind": "live", "status": 201, "ms": 54, "bytes": 99578}
+{"wall": 1795902583.799, "event": "put", "seq": 176, "kind": "live", "status": 201, "ms": 56, "bytes": 100742}
+{"wall": 1795902583.816, "event": "put", "seq": 181, "kind": "live", "status": 201, "ms": 53, "bytes": 100631}
+{"wall": 1795902583.838, "event": "put", "seq": 182, "kind": "live", "status": 201, "ms": 55, "bytes": 101693}
+{"wall": 1795902583.858, "event": "put", "seq": 183, "kind": "live", "status": 201, "ms": 54, "bytes": 100783}
+{"wall": 1795902583.881, "event": "put", "seq": 184, "kind": "live", "status": 201, "ms": 58, "bytes": 101725}
+{"wall": 1795902583.898, "event": "put", "seq": 185, "kind": "live", "status": 201, "ms": 55, "bytes": 98483}
+{"wall": 1795902583.925, "event": "put", "seq": 186, "kind": "live", "status": 201, "ms": 61, "bytes": 99862}
+{"wall": 1795902583.938, "event": "put", "seq": 187, "kind": "live", "status": 201, "ms": 54, "bytes": 101076}
+{"wall": 1795902583.959, "event": "put", "seq": 188, "kind": "live", "status": 201, "ms": 55, "bytes": 100575}
+{"wall": 1795902584.0, "event": "put", "seq": 190, "kind": "live", "status": 201, "ms": 55, "bytes": 99061}
+{"wall": 1795902584.003, "event": "put", "seq": 189, "kind": "live", "status": 201, "ms": 58, "bytes": 101430}
+{"wall": 1795902584.021, "event": "put", "seq": 191, "kind": "live", "status": 201, "ms": 56, "bytes": 99533}
+{"wall": 1795902584.057, "event": "put", "seq": 193, "kind": "live", "status": 201, "ms": 52, "bytes": 100793}
+{"wall": 1795902584.06, "event": "put", "seq": 192, "kind": "live", "status": 201, "ms": 54, "bytes": 101460}
+{"wall": 1795902584.084, "event": "put", "seq": 194, "kind": "live", "status": 201, "ms": 58, "bytes": 101492}
+{"wall": 1795902584.122, "event": "put", "seq": 195, "kind": "live", "status": 201, "ms": 53, "bytes": 98710}
+{"wall": 1795902584.124, "event": "put", "seq": 196, "kind": "live", "status": 201, "ms": 54, "bytes": 100883}
+{"wall": 1795902584.145, "event": "put", "seq": 197, "kind": "live", "status": 201, "ms": 55, "bytes": 101197}
+{"wall": 1795902584.189, "event": "put", "seq": 199, "kind": "live", "status": 201, "ms": 60, "bytes": 101357}
+{"wall": 1795902584.191, "event": "put", "seq": 198, "kind": "live", "status": 201, "ms": 61, "bytes": 100747}
+{"wall": 1795902584.203, "event": "put", "seq": 200, "kind": "live", "status": 201, "ms": 53, "bytes": 99207}
+{"wall": 1795902584.251, "event": "put", "seq": 201, "kind": "live", "status": 201, "ms": 61, "bytes": 99872}
+{"wall": 1795902584.255, "event": "put", "seq": 201, "kind": "duplicate", "status": 200, "ms": 2, "bytes": 99872}
+{"wall": 1795902584.257, "event": "put", "seq": 204, "kind": "live", "status": 429, "ms": 2, "bytes": 101431, "error": "{\"error\":\"rate limit\"}"}
+{"wall": 1795902584.265, "event": "put", "seq": 203, "kind": "live", "status": 201, "ms": 55, "bytes": 100311}
+{"wall": 1795902584.275, "event": "put", "seq": 205, "kind": "live", "status": 429, "ms": 3, "bytes": 98869, "error": "{\"error\":\"rate limit\"}"}
+{"wall": 1795902584.278, "event": "put", "seq": 202, "kind": "live", "status": 201, "ms": 67, "bytes": 101038}
+{"wall": 1795902584.295, "event": "put", "seq": 206, "kind": "live", "status": 429, "ms": 3, "bytes": 100139, "error": "{\"error\":\"rate limit\"}"}
+{"wall": 1795902584.595, "event": "captured", "seq": 212}
+{"wall": 1795902585.321, "event": "put", "seq": 204, "kind": "live", "status": 201, "ms": 64, "bytes": 101431}
+{"wall": 1795902585.353, "event": "put", "seq": 205, "kind": "live", "status": 201, "ms": 77, "bytes": 98869}
+{"wall": 1795902585.373, "event": "put", "seq": 206, "kind": "live", "status": 201, "ms": 77, "bytes": 100139}
+{"wall": 1795902585.411, "event": "put", "seq": 207, "kind": "live", "status": 201, "ms": 70, "bytes": 101259}
+{"wall": 1795902585.415, "event": "put", "seq": 208, "kind": "live", "status": 201, "ms": 54, "bytes": 100528}
+{"wall": 1795902585.438, "event": "put", "seq": 209, "kind": "live", "status": 201, "ms": 57, "bytes": 101678}
+{"wall": 1795902585.476, "event": "put", "seq": 211, "kind": "live", "status": 201, "ms": 55, "bytes": 99911}
+{"wall": 1795902585.479, "event": "put", "seq": 210, "kind": "live", "status": 201, "ms": 57, "bytes": 99088}
+{"wall": 1795902585.492, "event": "put", "seq": 212, "kind": "live", "status": 201, "ms": 51, "bytes": 102002}
+{"wall": 1795902586.589, "event": "captured", "seq": 213}
+{"wall": 1795902586.651, "event": "put", "seq": 213, "kind": "live", "status": 201, "ms": 61, "bytes": 100690}
+{"wall": 1795902588.583, "event": "captured", "seq": 214}
+{"wall": 1795902588.649, "event": "put", "seq": 214, "kind": "live", "status": 201, "ms": 65, "bytes": 101445}
+{"wall": 1795902590.598, "event": "captured", "seq": 215}
+{"wall": 1795902590.671, "event": "put", "seq": 215, "kind": "live", "status": 201, "ms": 73, "bytes": 98569}
+{"wall": 1795902592.591, "event": "captured", "seq": 216}
+{"wall": 1795902592.652, "event": "put", "seq": 216, "kind": "live", "status": 201, "ms": 60, "bytes": 100577}
+{"wall": 1795902594.586, "event": "captured", "seq": 217}
+{"wall": 1795902594.648, "event": "put", "seq": 217, "kind": "live", "status": 201, "ms": 61, "bytes": 101072}
+{"wall": 1795902596.6, "event": "captured", "seq": 218}
+{"wall": 1795902596.684, "event": "put", "seq": 218, "kind": "live", "status": 201, "ms": 83, "bytes": 100422}
+{"wall": 1795902598.596, "event": "captured", "seq": 219}
+{"wall": 1795902598.665, "event": "put", "seq": 219, "kind": "live", "status": 201, "ms": 68, "bytes": 100526}
+{"wall": 1795902600.596, "event": "captured", "seq": 220}
+{"wall": 1795902600.677, "event": "put", "seq": 220, "kind": "live", "status": 201, "ms": 81, "bytes": 99124}
+{"wall": 1795902602.592, "event": "captured", "seq": 221}
+{"wall": 1795902602.656, "event": "put", "seq": 221, "kind": "live", "status": 201, "ms": 65, "bytes": 99850}
+{"wall": 1795902604.586, "event": "captured", "seq": 222}
+{"wall": 1795902604.651, "event": "put", "seq": 222, "kind": "live", "status": 201, "ms": 65, "bytes": 101295}
+{"wall": 1795902606.6, "event": "captured", "seq": 223}
+{"wall": 1795902606.675, "event": "put", "seq": 223, "kind": "live", "status": 201, "ms": 74, "bytes": 100356}
+{"wall": 1795902608.595, "event": "captured", "seq": 224}
+{"wall": 1795902608.663, "event": "put", "seq": 224, "kind": "live", "status": 201, "ms": 67, "bytes": 101322}
+{"wall": 1795902610.591, "event": "captured", "seq": 225}
+{"wall": 1795902610.665, "event": "put", "seq": 225, "kind": "live", "status": 201, "ms": 74, "bytes": 99346}
+{"wall": 1795902612.588, "event": "captured", "seq": 226}
+{"wall": 1795902612.652, "event": "put", "seq": 226, "kind": "live", "status": 201, "ms": 63, "bytes": 100574}
+{"wall": 1795902614.602, "event": "captured", "seq": 227}
+{"wall": 1795902614.663, "event": "put", "seq": 227, "kind": "live", "status": 201, "ms": 60, "bytes": 101401}
+{"wall": 1795902616.598, "event": "captured", "seq": 228}
+{"wall": 1795902616.682, "event": "put", "seq": 228, "kind": "live", "status": 201, "ms": 84, "bytes": 100746}
+{"wall": 1795902618.599, "event": "captured", "seq": 229}
+{"wall": 1795902618.678, "event": "put", "seq": 229, "kind": "live", "status": 201, "ms": 79, "bytes": 101496}
+{"wall": 1795902620.594, "event": "captured", "seq": 230}
+{"wall": 1795902620.664, "event": "put", "seq": 230, "kind": "live", "status": 201, "ms": 69, "bytes": 99047}
+{"wall": 1795902622.592, "event": "captured", "seq": 231}
+{"wall": 1795902622.652, "event": "put", "seq": 231, "kind": "live", "status": 201, "ms": 59, "bytes": 99873}
+{"wall": 1795902624.587, "event": "captured", "seq": 232}
+{"wall": 1795902624.647, "event": "put", "seq": 232, "kind": "live", "status": 201, "ms": 59, "bytes": 101350}
+{"wall": 1795902626.584, "event": "captured", "seq": 233}
+{"wall": 1795902626.646, "event": "put", "seq": 233, "kind": "live", "status": 201, "ms": 62, "bytes": 101072}
+{"wall": 1795902628.598, "event": "captured", "seq": 234}
+{"wall": 1795902628.66, "event": "put", "seq": 234, "kind": "live", "status": 201, "ms": 62, "bytes": 101285}
+{"wall": 1795902630.594, "event": "captured", "seq": 235}
+{"wall": 1795902630.674, "event": "put", "seq": 235, "kind": "live", "status": 201, "ms": 79, "bytes": 98601}
+{"wall": 1795902632.589, "event": "captured", "seq": 236}
+{"wall": 1795902632.669, "event": "put", "seq": 236, "kind": "live", "status": 201, "ms": 80, "bytes": 100277}
+{"wall": 1795902634.603, "event": "captured", "seq": 237}
+{"wall": 1795902634.69, "event": "put", "seq": 237, "kind": "live", "status": 201, "ms": 87, "bytes": 101376}
+{"wall": 1795902636.597, "event": "captured", "seq": 238}
+{"wall": 1795902636.658, "event": "put", "seq": 238, "kind": "live", "status": 201, "ms": 60, "bytes": 100266}
+{"wall": 1795902638.591, "event": "captured", "seq": 239}
+{"wall": 1795902638.655, "event": "put", "seq": 239, "kind": "live", "status": 201, "ms": 64, "bytes": 100805}
+{"wall": 1795902640.586, "event": "captured", "seq": 240}
+{"wall": 1795902640.656, "event": "put", "seq": 240, "kind": "live", "status": 201, "ms": 69, "bytes": 99016}
+{"wall": 1795902642.6, "event": "captured", "seq": 241}
+{"wall": 1795902642.683, "event": "put", "seq": 241, "kind": "live", "status": 201, "ms": 83, "bytes": 100356}
+{"wall": 1795902644.595, "event": "captured", "seq": 242}
+{"wall": 1795902644.677, "event": "put", "seq": 242, "kind": "live", "status": 201, "ms": 82, "bytes": 101568}
+{"wall": 1795902646.589, "event": "captured", "seq": 243}
+{"wall": 1795902646.672, "event": "put", "seq": 243, "kind": "live", "status": 201, "ms": 83, "bytes": 100429}
+{"wall": 1795902648.583, "event": "captured", "seq": 244}
+{"wall": 1795902648.641, "event": "put", "seq": 244, "kind": "live", "status": 201, "ms": 57, "bytes": 101750}
+{"wall": 1795902650.598, "event": "captured", "seq": 245}
+{"wall": 1795902650.663, "event": "put", "seq": 245, "kind": "live", "status": 201, "ms": 66, "bytes": 98893}
+{"wall": 1795902652.594, "event": "captured", "seq": 246}
+{"wall": 1795902652.67, "event": "put", "seq": 246, "kind": "live", "status": 201, "ms": 76, "bytes": 100697}
+{"wall": 1795902654.589, "event": "captured", "seq": 247}
+{"wall": 1795902654.647, "event": "put", "seq": 247, "kind": "live", "status": 201, "ms": 59, "bytes": 101270}
+{"wall": 1795902656.583, "event": "captured", "seq": 248}
+{"wall": 1795902656.657, "event": "put", "seq": 248, "kind": "live", "status": 201, "ms": 73, "bytes": 100840}
+{"wall": 1795902658.596, "event": "captured", "seq": 249}
+{"wall": 1795902658.659, "event": "put", "seq": 249, "kind": "live", "status": 201, "ms": 62, "bytes": 101441}
+{"wall": 1795902660.59, "event": "captured", "seq": 250}
+{"wall": 1795902660.656, "event": "put", "seq": 250, "kind": "live", "status": 201, "ms": 65, "bytes": 99390}
+{"wall": 1795902662.586, "event": "captured", "seq": 251}
+{"wall": 1795902662.661, "event": "put", "seq": 251, "kind": "live", "status": 201, "ms": 75, "bytes": 99941}
+{"wall": 1795902664.599, "event": "captured", "seq": 252}
+{"wall": 1795902664.677, "event": "put", "seq": 252, "kind": "live", "status": 201, "ms": 77, "bytes": 101471}
+{"wall": 1795902666.594, "event": "captured", "seq": 253}
+{"wall": 1795902666.655, "event": "put", "seq": 253, "kind": "live", "status": 201, "ms": 61, "bytes": 100403}
+{"wall": 1795902668.588, "event": "captured", "seq": 254}
+{"wall": 1795902668.648, "event": "put", "seq": 254, "kind": "live", "status": 201, "ms": 60, "bytes": 101566}
+{"wall": 1795902670.601, "event": "captured", "seq": 255}
+{"wall": 1795902670.664, "event": "put", "seq": 255, "kind": "live", "status": 201, "ms": 62, "bytes": 98979}
+{"wall": 1795902672.596, "event": "captured", "seq": 256}
+{"wall": 1795902672.66, "event": "put", "seq": 256, "kind": "live", "status": 201, "ms": 64, "bytes": 100923}
+{"wall": 1795902674.591, "event": "captured", "seq": 257}
+{"wall": 1795902674.668, "event": "put", "seq": 257, "kind": "live", "status": 201, "ms": 77, "bytes": 101542}
+{"wall": 1795902676.585, "event": "captured", "seq": 258}
+{"wall": 1795902676.646, "event": "put", "seq": 258, "kind": "live", "status": 201, "ms": 61, "bytes": 100677}
+{"wall": 1795902678.601, "event": "captured", "seq": 259}
+{"wall": 1795902678.663, "event": "put", "seq": 259, "kind": "live", "status": 201, "ms": 62, "bytes": 101327}
+{"wall": 1795902680.594, "event": "captured", "seq": 260}
+{"wall": 1795902680.674, "event": "put", "seq": 260, "kind": "live", "status": 201, "ms": 80, "bytes": 99091}
+{"wall": 1795902682.588, "event": "captured", "seq": 261}
+{"wall": 1795902682.655, "event": "put", "seq": 261, "kind": "live", "status": 201, "ms": 66, "bytes": 100453}
+{"wall": 1795902684.603, "event": "captured", "seq": 262}
+{"wall": 1795902684.671, "event": "put", "seq": 262, "kind": "live", "status": 201, "ms": 68, "bytes": 102155}
+{"wall": 1795902686.597, "event": "captured", "seq": 263}
+{"wall": 1795902686.677, "event": "put", "seq": 263, "kind": "live", "status": 201, "ms": 79, "bytes": 100558}
+{"wall": 1795902688.592, "event": "captured", "seq": 264}
+{"wall": 1795902688.672, "event": "put", "seq": 264, "kind": "live", "status": 201, "ms": 80, "bytes": 101704}
+{"wall": 1795902690.592, "event": "captured", "seq": 265}
+{"wall": 1795902690.673, "event": "put", "seq": 265, "kind": "live", "status": 201, "ms": 81, "bytes": 98857}
+{"wall": 1795902692.589, "event": "captured", "seq": 266}
+{"wall": 1795902692.67, "event": "put", "seq": 266, "kind": "live", "status": 201, "ms": 81, "bytes": 100896}
+{"wall": 1795902692.694, "event": "put", "seq": 266, "kind": "duplicate", "status": 200, "ms": 3, "bytes": 100896}
+{"wall": 1795902694.584, "event": "captured", "seq": 267}
+{"wall": 1795902694.647, "event": "put", "seq": 267, "kind": "live", "status": 201, "ms": 63, "bytes": 101425}
+{"wall": 1795902696.598, "event": "captured", "seq": 268}
+{"wall": 1795902696.678, "event": "put", "seq": 268, "kind": "live", "status": 201, "ms": 80, "bytes": 100590}
+{"wall": 1795902698.592, "event": "captured", "seq": 269}
+{"wall": 1795902698.668, "event": "put", "seq": 269, "kind": "live", "status": 201, "ms": 76, "bytes": 101298}
+{"wall": 1795902700.586, "event": "captured", "seq": 270}
+{"wall": 1795902700.648, "event": "put", "seq": 270, "kind": "live", "status": 201, "ms": 62, "bytes": 99237}
+{"wall": 1795902702.602, "event": "captured", "seq": 271}
+{"wall": 1795902702.674, "event": "put", "seq": 271, "kind": "live", "status": 201, "ms": 71, "bytes": 100249}
+{"wall": 1795902704.597, "event": "captured", "seq": 272}
+{"wall": 1795902704.679, "event": "put", "seq": 272, "kind": "live", "status": 201, "ms": 82, "bytes": 101702}
+{"wall": 1795902704.702, "event": "put", "seq": 272, "kind": "duplicate", "status": 200, "ms": 3, "bytes": 101702}
+{"wall": 1795902706.593, "event": "captured", "seq": 273}
+{"wall": 1795902706.666, "event": "put", "seq": 273, "kind": "live", "status": 201, "ms": 72, "bytes": 101239}
+{"wall": 1795902708.589, "event": "captured", "seq": 274}
+{"wall": 1795902708.663, "event": "put", "seq": 274, "kind": "live", "status": 201, "ms": 72, "bytes": 101465}
+{"wall": 1795902710.587, "event": "captured", "seq": 275}
+{"wall": 1795902710.658, "event": "put", "seq": 275, "kind": "live", "status": 201, "ms": 70, "bytes": 99014}
+{"wall": 1795902712.587, "event": "captured", "seq": 276}
+{"wall": 1795902712.651, "event": "put", "seq": 276, "kind": "live", "status": 201, "ms": 64, "bytes": 100665}
+{"wall": 1795902714.601, "event": "captured", "seq": 277}
+{"wall": 1795902714.672, "event": "put", "seq": 277, "kind": "live", "status": 201, "ms": 70, "bytes": 101545}
+{"wall": 1795902716.594, "event": "captured", "seq": 278}
+{"wall": 1795902716.657, "event": "put", "seq": 278, "kind": "live", "status": 201, "ms": 62, "bytes": 100742}
+{"wall": 1795902718.589, "event": "captured", "seq": 279}
+{"wall": 1795902718.653, "event": "put", "seq": 279, "kind": "live", "status": 201, "ms": 64, "bytes": 101042}
+{"wall": 1795902720.585, "event": "captured", "seq": 280}
+{"wall": 1795902720.672, "event": "put", "seq": 280, "kind": "live", "status": 201, "ms": 86, "bytes": 99582}
+{"wall": 1795902722.603, "event": "captured", "seq": 281}
+{"wall": 1795902722.673, "event": "put", "seq": 281, "kind": "live", "status": 201, "ms": 69, "bytes": 100291}
+{"wall": 1795902724.6, "event": "captured", "seq": 282}
+{"wall": 1795902724.674, "event": "put", "seq": 282, "kind": "live", "status": 201, "ms": 74, "bytes": 101607}
+{"wall": 1795902726.594, "event": "captured", "seq": 283}
+{"wall": 1795902726.656, "event": "put", "seq": 283, "kind": "live", "status": 201, "ms": 62, "bytes": 100541}
+{"wall": 1795902728.589, "event": "captured", "seq": 284}
+{"wall": 1795902728.651, "event": "put", "seq": 284, "kind": "live", "status": 201, "ms": 62, "bytes": 101511}
+{"wall": 1795902730.585, "event": "captured", "seq": 285}
+{"wall": 1795902730.653, "event": "put", "seq": 285, "kind": "live", "status": 201, "ms": 68, "bytes": 99077}
+{"wall": 1795902732.601, "event": "captured", "seq": 286}
+{"wall": 1795902732.68, "event": "put", "seq": 286, "kind": "live", "status": 201, "ms": 79, "bytes": 100218}
+{"wall": 1795902734.596, "event": "captured", "seq": 287}
+{"wall": 1795902734.659, "event": "put", "seq": 287, "kind": "live", "status": 201, "ms": 62, "bytes": 101156}
+{"wall": 1795902736.589, "event": "captured", "seq": 288}
+{"wall": 1795902736.663, "event": "put", "seq": 288, "kind": "live", "status": 201, "ms": 74, "bytes": 100925}
+{"wall": 1795902738.583, "event": "captured", "seq": 289}
+{"wall": 1795902738.663, "event": "put", "seq": 289, "kind": "live", "status": 201, "ms": 79, "bytes": 101330}
+{"wall": 1795902740.598, "event": "captured", "seq": 290}
+{"wall": 1795902740.68, "event": "put", "seq": 290, "kind": "live", "status": 201, "ms": 81, "bytes": 99088}
+{"wall": 1795902742.593, "event": "captured", "seq": 291}
+{"wall": 1795902742.66, "event": "put", "seq": 291, "kind": "live", "status": 201, "ms": 67, "bytes": 99667}
+{"wall": 1795902744.586, "event": "captured", "seq": 292}
+{"wall": 1795902744.65, "event": "put", "seq": 292, "kind": "live", "status": 201, "ms": 64, "bytes": 101207}
+{"wall": 1795902746.6, "event": "captured", "seq": 293}
+{"wall": 1795902746.681, "event": "put", "seq": 293, "kind": "live", "status": 201, "ms": 80, "bytes": 100263}
+{"wall": 1795902748.595, "event": "captured", "seq": 294}
+{"wall": 1795902748.658, "event": "put", "seq": 294, "kind": "live", "status": 201, "ms": 63, "bytes": 101541}
+{"wall": 1795902750.591, "event": "captured", "seq": 295}
+{"wall": 1795902750.674, "event": "put", "seq": 295, "kind": "live", "status": 201, "ms": 83, "bytes": 98820}
+{"wall": 1795902752.586, "event": "captured", "seq": 296}
+{"wall": 1795902752.646, "event": "put", "seq": 296, "kind": "live", "status": 201, "ms": 59, "bytes": 100783}
+{"wall": 1795902754.6, "event": "captured", "seq": 297}
+{"wall": 1795902754.659, "event": "put", "seq": 297, "kind": "live", "status": 201, "ms": 59, "bytes": 101548}
+{"wall": 1795902756.595, "event": "captured", "seq": 298}
+{"wall": 1795902756.658, "event": "put", "seq": 298, "kind": "live", "status": 201, "ms": 62, "bytes": 100638}
+{"wall": 1795902758.59, "event": "captured", "seq": 299}
+{"wall": 1795902758.65, "event": "put", "seq": 299, "kind": "live", "status": 201, "ms": 59, "bytes": 101239}
+{"wall": 1795902760.586, "event": "captured", "seq": 300}
+{"wall": 1795902760.68, "event": "put", "seq": 300, "kind": "live", "status": 201, "ms": 94, "bytes": 99117}
+{"wall": 1795902762.6, "event": "captured", "seq": 301}
+{"wall": 1795902762.684, "event": "put", "seq": 301, "kind": "live", "status": 201, "ms": 84, "bytes": 100346}
+{"wall": 1795902764.595, "event": "captured", "seq": 302}
+{"wall": 1795902764.662, "event": "put", "seq": 302, "kind": "live", "status": 201, "ms": 67, "bytes": 101230}
+{"wall": 1795902766.589, "event": "captured", "seq": 303}
+{"wall": 1795902766.662, "event": "put", "seq": 303, "kind": "live", "status": 201, "ms": 73, "bytes": 100175}
+{"wall": 1795902768.584, "event": "captured", "seq": 304}
+{"wall": 1795902768.668, "event": "put", "seq": 304, "kind": "live", "status": 201, "ms": 83, "bytes": 101515}
+{"wall": 1795902768.688, "event": "put", "seq": 304, "kind": "duplicate", "status": 200, "ms": 3, "bytes": 101515}
+{"wall": 1795902770.584, "event": "captured", "seq": 305}
+{"wall": 1795902770.649, "event": "put", "seq": 305, "kind": "live", "status": 201, "ms": 64, "bytes": 98605}
+{"wall": 1795902772.598, "event": "captured", "seq": 306}
+{"wall": 1795902772.669, "event": "put", "seq": 306, "kind": "live", "status": 201, "ms": 70, "bytes": 100640}
+{"wall": 1795902774.594, "event": "captured", "seq": 307}
+{"wall": 1795902774.677, "event": "put", "seq": 307, "kind": "live", "status": 201, "ms": 82, "bytes": 100876}
+{"wall": 1795902776.589, "event": "captured", "seq": 308}
+{"wall": 1795902776.666, "event": "put", "seq": 308, "kind": "live", "status": 201, "ms": 76, "bytes": 100052}
+{"wall": 1795902778.583, "event": "captured", "seq": 309}
+{"wall": 1795902778.651, "event": "put", "seq": 309, "kind": "live", "status": 201, "ms": 67, "bytes": 101063}
+{"wall": 1795902780.598, "event": "captured", "seq": 310}
+{"wall": 1795902780.677, "event": "put", "seq": 310, "kind": "live", "status": 201, "ms": 79, "bytes": 98968}
+{"wall": 1795902782.591, "event": "captured", "seq": 311}
+{"wall": 1795902782.653, "event": "put", "seq": 311, "kind": "live", "status": 201, "ms": 61, "bytes": 99947}
+{"wall": 1795902784.585, "event": "captured", "seq": 312}
+{"wall": 1795902784.648, "event": "put", "seq": 312, "kind": "live", "status": 201, "ms": 61, "bytes": 102104}
+{"wall": 1795902786.6, "event": "captured", "seq": 313}
+{"wall": 1795902786.657, "event": "put", "seq": 313, "kind": "live", "status": 201, "ms": 57, "bytes": 100425}
+{"wall": 1795902788.594, "event": "captured", "seq": 314}
+{"wall": 1795902788.674, "event": "put", "seq": 314, "kind": "live", "status": 201, "ms": 79, "bytes": 101568}
+{"wall": 1795902790.59, "event": "captured", "seq": 315}
+{"wall": 1795902790.665, "event": "put", "seq": 315, "kind": "live", "status": 201, "ms": 75, "bytes": 98783}
+{"wall": 1795902792.587, "event": "captured", "seq": 316}
+{"wall": 1795902792.655, "event": "put", "seq": 316, "kind": "live", "status": 201, "ms": 68, "bytes": 101058}
+{"wall": 1795902794.6, "event": "captured", "seq": 317}
+{"wall": 1795902794.663, "event": "put", "seq": 317, "kind": "live", "status": 201, "ms": 62, "bytes": 101629}
+{"wall": 1795902796.595, "event": "captured", "seq": 318}
+{"wall": 1795902796.664, "event": "put", "seq": 318, "kind": "live", "status": 201, "ms": 68, "bytes": 100498}
+{"wall": 1795902798.592, "event": "captured", "seq": 319}
+{"wall": 1795902798.66, "event": "put", "seq": 319, "kind": "live", "status": 201, "ms": 68, "bytes": 100882}
+{"wall": 1795902800.588, "event": "captured", "seq": 320}
+{"wall": 1795902800.654, "event": "put", "seq": 320, "kind": "live", "status": 201, "ms": 66, "bytes": 98898}
+{"wall": 1795902802.603, "event": "captured", "seq": 321}
+{"wall": 1795902802.669, "event": "put", "seq": 321, "kind": "live", "status": 201, "ms": 65, "bytes": 100127}
+{"wall": 1795902804.597, "event": "captured", "seq": 322}
+{"wall": 1795902804.671, "event": "put", "seq": 322, "kind": "live", "status": 201, "ms": 74, "bytes": 101457}
+{"wall": 1795902806.593, "event": "captured", "seq": 323}
+{"wall": 1795902806.685, "event": "put", "seq": 323, "kind": "live", "status": 201, "ms": 91, "bytes": 100338}
+{"wall": 1795902808.592, "event": "captured", "seq": 324}
+{"wall": 1795902808.653, "event": "put", "seq": 324, "kind": "live", "status": 201, "ms": 61, "bytes": 101321}
+{"wall": 1795902810.589, "event": "captured", "seq": 325}
+{"wall": 1795902810.666, "event": "put", "seq": 325, "kind": "live", "status": 201, "ms": 78, "bytes": 99082}
+{"wall": 1795902812.603, "event": "captured", "seq": 326}
+{"wall": 1795902812.661, "event": "put", "seq": 326, "kind": "live", "status": 201, "ms": 58, "bytes": 99975}
+{"wall": 1795902814.597, "event": "captured", "seq": 327}
+{"wall": 1795902816.59, "event": "captured", "seq": 328}
+{"wall": 1795902816.657, "event": "put", "seq": 327, "kind": "live", "status": 201, "ms": 67, "bytes": 101141}
+{"wall": 1795902816.661, "event": "put", "seq": 328, "kind": "live", "status": 201, "ms": 70, "bytes": 100548}
+{"wall": 1795902818.585, "event": "captured", "seq": 329}
+{"wall": 1795902818.656, "event": "put", "seq": 329, "kind": "live", "status": 201, "ms": 70, "bytes": 101391}
+{"wall": 1795902820.6, "event": "captured", "seq": 330}
+{"wall": 1795902820.675, "event": "put", "seq": 330, "kind": "live", "status": 201, "ms": 75, "bytes": 98814}
+{"wall": 1795902822.599, "event": "captured", "seq": 331}
+{"wall": 1795902822.667, "event": "put", "seq": 331, "kind": "live", "status": 201, "ms": 67, "bytes": 99691}
+{"wall": 1795902824.592, "event": "captured", "seq": 332}
+{"wall": 1795902824.654, "event": "put", "seq": 332, "kind": "live", "status": 201, "ms": 61, "bytes": 101167}
+{"wall": 1795902826.589, "event": "captured", "seq": 333}
+{"wall": 1795902826.659, "event": "put", "seq": 333, "kind": "live", "status": 201, "ms": 70, "bytes": 100611}
+{"wall": 1795902828.584, "event": "captured", "seq": 334}
+{"wall": 1795902828.668, "event": "put", "seq": 334, "kind": "live", "status": 201, "ms": 83, "bytes": 101422}
+{"wall": 1795902830.599, "event": "captured", "seq": 335}
+{"wall": 1795902830.663, "event": "put", "seq": 335, "kind": "live", "status": 201, "ms": 64, "bytes": 98196}
+{"wall": 1795902832.594, "event": "captured", "seq": 336}
+{"wall": 1795902832.658, "event": "put", "seq": 336, "kind": "live", "status": 201, "ms": 64, "bytes": 100034}
+{"wall": 1795902834.588, "event": "captured", "seq": 337}
+{"wall": 1795902834.673, "event": "put", "seq": 337, "kind": "live", "status": 201, "ms": 84, "bytes": 101282}
+{"wall": 1795902836.583, "event": "captured", "seq": 338}
+{"wall": 1795902836.647, "event": "put", "seq": 338, "kind": "live", "status": 201, "ms": 63, "bytes": 100256}
+{"wall": 1795902838.599, "event": "captured", "seq": 339}
+{"wall": 1795902838.658, "event": "put", "seq": 339, "kind": "live", "status": 201, "ms": 59, "bytes": 100873}
+{"wall": 1795902840.593, "event": "captured", "seq": 340}
+{"wall": 1795902840.655, "event": "put", "seq": 340, "kind": "live", "status": 201, "ms": 62, "bytes": 98946}
+{"wall": 1795902842.587, "event": "captured", "seq": 341}
+{"wall": 1795902842.65, "event": "put", "seq": 341, "kind": "live", "status": 201, "ms": 63, "bytes": 99827}
+{"wall": 1795902844.602, "event": "captured", "seq": 342}
+{"wall": 1795902844.677, "event": "put", "seq": 342, "kind": "live", "status": 201, "ms": 74, "bytes": 101132}
+{"wall": 1795902846.599, "event": "captured", "seq": 343}
+{"wall": 1795902846.679, "event": "put", "seq": 343, "kind": "live", "status": 201, "ms": 80, "bytes": 99969}
+{"wall": 1795902848.593, "event": "captured", "seq": 344}
+{"wall": 1795902848.66, "event": "put", "seq": 344, "kind": "live", "status": 201, "ms": 67, "bytes": 101462}
+{"wall": 1795902850.587, "event": "captured", "seq": 345}
+{"wall": 1795902850.652, "event": "put", "seq": 345, "kind": "live", "status": 201, "ms": 65, "bytes": 98322}
+{"wall": 1795902852.601, "event": "captured", "seq": 346}
+{"wall": 1795902852.664, "event": "put", "seq": 346, "kind": "live", "status": 201, "ms": 63, "bytes": 101025}
+{"wall": 1795902854.596, "event": "captured", "seq": 347}
+{"wall": 1795902854.661, "event": "put", "seq": 347, "kind": "live", "status": 201, "ms": 65, "bytes": 101074}
+{"wall": 1795902856.593, "event": "captured", "seq": 348}
+{"wall": 1795902856.672, "event": "put", "seq": 348, "kind": "live", "status": 201, "ms": 80, "bytes": 100518}
+{"wall": 1795902858.586, "event": "captured", "seq": 349}
+{"wall": 1795902858.67, "event": "put", "seq": 349, "kind": "live", "status": 201, "ms": 83, "bytes": 101229}
+{"wall": 1795902860.601, "event": "captured", "seq": 350}
+{"wall": 1795902860.683, "event": "put", "seq": 350, "kind": "live", "status": 201, "ms": 81, "bytes": 98524}
+{"wall": 1795902862.595, "event": "captured", "seq": 351}
+{"wall": 1795902862.676, "event": "put", "seq": 351, "kind": "live", "status": 201, "ms": 81, "bytes": 99433}
+{"wall": 1795902864.591, "event": "captured", "seq": 352}
+{"wall": 1795902864.674, "event": "put", "seq": 352, "kind": "live", "status": 201, "ms": 83, "bytes": 100793}
+{"wall": 1795902866.588, "event": "captured", "seq": 353}
+{"wall": 1795902866.659, "event": "put", "seq": 353, "kind": "live", "status": 201, "ms": 70, "bytes": 100254}
+{"wall": 1795902868.584, "event": "captured", "seq": 354}
+{"wall": 1795902868.678, "event": "put", "seq": 354, "kind": "live", "status": 201, "ms": 94, "bytes": 100831}
+{"wall": 1795902868.689, "event": "put", "seq": 354, "kind": "duplicate", "status": 200, "ms": 4, "bytes": 100831}
+{"wall": 1795902870.6, "event": "captured", "seq": 355}
+{"wall": 1795902872.594, "event": "captured", "seq": 356}
+{"wall": 1795902872.671, "event": "put", "seq": 356, "kind": "live", "status": 201, "ms": 76, "bytes": 100428}
+{"wall": 1795902872.693, "event": "put", "seq": 355, "kind": "live", "status": 201, "ms": 99, "bytes": 98303}
+{"wall": 1795902874.59, "event": "captured", "seq": 357}
+{"wall": 1795902874.655, "event": "put", "seq": 357, "kind": "live", "status": 201, "ms": 64, "bytes": 100963}
+{"wall": 1795902876.586, "event": "captured", "seq": 358}
+{"wall": 1795902876.662, "event": "put", "seq": 358, "kind": "live", "status": 201, "ms": 76, "bytes": 99962}
+{"wall": 1795902878.603, "event": "captured", "seq": 359}
+{"wall": 1795902878.679, "event": "put", "seq": 359, "kind": "live", "status": 201, "ms": 76, "bytes": 100658}
+{"wall": 1795902880.597, "event": "captured", "seq": 360}
+{"wall": 1795902880.677, "event": "put", "seq": 360, "kind": "live", "status": 201, "ms": 79, "bytes": 99003}
+{"wall": 1795902882.592, "event": "captured", "seq": 361}
+{"wall": 1795902882.652, "event": "put", "seq": 361, "kind": "live", "status": 201, "ms": 59, "bytes": 100307}
+{"wall": 1795902884.588, "event": "captured", "seq": 362}
+{"wall": 1795902884.665, "event": "put", "seq": 362, "kind": "live", "status": 201, "ms": 77, "bytes": 101720}
+{"wall": 1795902886.603, "event": "captured", "seq": 363}
+{"wall": 1795902886.661, "event": "put", "seq": 363, "kind": "live", "status": 201, "ms": 57, "bytes": 100266}
+{"wall": 1795902888.597, "event": "captured", "seq": 364}
+{"wall": 1795902888.66, "event": "put", "seq": 364, "kind": "live", "status": 201, "ms": 63, "bytes": 101367}
+{"wall": 1795902890.593, "event": "captured", "seq": 365}
+{"wall": 1795902890.679, "event": "put", "seq": 365, "kind": "live", "status": 201, "ms": 86, "bytes": 98451}
+{"wall": 1795902892.592, "event": "captured", "seq": 366}
+{"wall": 1795902892.656, "event": "put", "seq": 366, "kind": "live", "status": 201, "ms": 63, "bytes": 100148}
+{"wall": 1795902894.589, "event": "captured", "seq": 367}
+{"wall": 1795902894.649, "event": "put", "seq": 367, "kind": "live", "status": 201, "ms": 60, "bytes": 100892}
+{"wall": 1795902896.584, "event": "captured", "seq": 368}
+{"wall": 1795902896.663, "event": "put", "seq": 368, "kind": "live", "status": 201, "ms": 79, "bytes": 100225}
+{"wall": 1795902898.599, "event": "captured", "seq": 369}
+{"wall": 1795902898.66, "event": "put", "seq": 369, "kind": "live", "status": 201, "ms": 61, "bytes": 101501}
+{"wall": 1795902900.593, "event": "captured", "seq": 370}
+{"wall": 1795902900.665, "event": "put", "seq": 370, "kind": "live", "status": 201, "ms": 72, "bytes": 98926}
+{"wall": 1795902902.589, "event": "captured", "seq": 371}
+{"wall": 1795902902.672, "event": "put", "seq": 371, "kind": "live", "status": 201, "ms": 82, "bytes": 99882}
+{"wall": 1795902904.584, "event": "captured", "seq": 372}
+{"wall": 1795902904.658, "event": "put", "seq": 372, "kind": "live", "status": 201, "ms": 73, "bytes": 101461}
+{"wall": 1795902906.598, "event": "captured", "seq": 373}
+{"wall": 1795902906.67, "event": "put", "seq": 373, "kind": "live", "status": 201, "ms": 70, "bytes": 100207}
+{"wall": 1795902908.593, "event": "captured", "seq": 374}
+{"wall": 1795902908.658, "event": "put", "seq": 374, "kind": "live", "status": 201, "ms": 64, "bytes": 101286}
+{"wall": 1795902910.589, "event": "captured", "seq": 375}
+{"wall": 1795902910.668, "event": "put", "seq": 375, "kind": "live", "status": 201, "ms": 78, "bytes": 98616}
+{"wall": 1795902912.586, "event": "captured", "seq": 376}
+{"wall": 1795902912.671, "event": "put", "seq": 376, "kind": "live", "status": 201, "ms": 83, "bytes": 100593}
+{"wall": 1795902914.586, "event": "captured", "seq": 377}
+{"wall": 1795902914.66, "event": "put", "seq": 377, "kind": "live", "status": 201, "ms": 74, "bytes": 101198}
+{"wall": 1795902916.602, "event": "captured", "seq": 378}
+{"wall": 1795902916.688, "event": "put", "seq": 378, "kind": "live", "status": 201, "ms": 86, "bytes": 100465}
+{"wall": 1795902918.597, "event": "captured", "seq": 379}
+{"wall": 1795902920.592, "event": "captured", "seq": 380}
+{"wall": 1795902920.667, "event": "put", "seq": 379, "kind": "live", "status": 201, "ms": 73, "bytes": 100986}
+{"wall": 1795902920.696, "event": "put", "seq": 380, "kind": "live", "status": 201, "ms": 103, "bytes": 99073}
+{"wall": 1795902922.588, "event": "captured", "seq": 381}
+{"wall": 1795902922.654, "event": "put", "seq": 381, "kind": "live", "status": 201, "ms": 65, "bytes": 99909}
+{"wall": 1795902924.584, "event": "captured", "seq": 382}
+{"wall": 1795902924.651, "event": "put", "seq": 382, "kind": "live", "status": 201, "ms": 67, "bytes": 101224}
+{"wall": 1795902926.599, "event": "captured", "seq": 383}
+{"wall": 1795902926.683, "event": "put", "seq": 383, "kind": "live", "status": 201, "ms": 83, "bytes": 100118}
+{"wall": 1795902928.595, "event": "captured", "seq": 384}
+{"wall": 1795902928.665, "event": "put", "seq": 384, "kind": "live", "status": 201, "ms": 70, "bytes": 101395}
+{"wall": 1795902930.59, "event": "captured", "seq": 385}
+{"wall": 1795902930.666, "event": "put", "seq": 385, "kind": "live", "status": 201, "ms": 75, "bytes": 98735}
+{"wall": 1795902932.586, "event": "captured", "seq": 386}
+{"wall": 1795902932.668, "event": "put", "seq": 386, "kind": "live", "status": 201, "ms": 82, "bytes": 100414}
+{"wall": 1795902934.601, "event": "captured", "seq": 387}
+{"wall": 1795902934.661, "event": "put", "seq": 387, "kind": "live", "status": 201, "ms": 60, "bytes": 101282}
+{"wall": 1795902936.595, "event": "captured", "seq": 388}
+{"wall": 1795902936.66, "event": "put", "seq": 388, "kind": "live", "status": 201, "ms": 64, "bytes": 100825}
+{"wall": 1795902938.59, "event": "captured", "seq": 389}
+{"wall": 1795902938.655, "event": "put", "seq": 389, "kind": "live", "status": 201, "ms": 64, "bytes": 101453}
+{"wall": 1795902940.586, "event": "captured", "seq": 390}
+{"wall": 1795902942.601, "event": "captured", "seq": 391}
+{"wall": 1795902942.666, "event": "put", "seq": 390, "kind": "live", "status": 201, "ms": 65, "bytes": 99103}
+{"wall": 1795902942.675, "event": "put", "seq": 391, "kind": "live", "status": 201, "ms": 73, "bytes": 99986}
+{"wall": 1795902944.595, "event": "captured", "seq": 392}
+{"wall": 1795902944.658, "event": "put", "seq": 392, "kind": "live", "status": 201, "ms": 63, "bytes": 101610}
+{"wall": 1795902944.681, "event": "put", "seq": 392, "kind": "duplicate", "status": 200, "ms": 5, "bytes": 101610}
+{"wall": 1795902946.59, "event": "captured", "seq": 393}
+{"wall": 1795902946.656, "event": "put", "seq": 393, "kind": "live", "status": 201, "ms": 66, "bytes": 100239}
+{"wall": 1795902948.586, "event": "captured", "seq": 394}
+{"wall": 1795902948.651, "event": "put", "seq": 394, "kind": "live", "status": 201, "ms": 64, "bytes": 101611}
+{"wall": 1795902950.603, "event": "captured", "seq": 395}
+{"wall": 1795902950.685, "event": "put", "seq": 395, "kind": "live", "status": 201, "ms": 82, "bytes": 98348}
+{"wall": 1795902952.6, "event": "captured", "seq": 396}
+{"wall": 1795902952.662, "event": "put", "seq": 396, "kind": "live", "status": 201, "ms": 61, "bytes": 100118}
+{"wall": 1795902954.595, "event": "captured", "seq": 397}
+{"wall": 1795902954.661, "event": "put", "seq": 397, "kind": "live", "status": 201, "ms": 65, "bytes": 101208}
+{"wall": 1795902956.591, "event": "captured", "seq": 398}
+{"wall": 1795902956.66, "event": "put", "seq": 398, "kind": "live", "status": 201, "ms": 69, "bytes": 100308}
+{"wall": 1795902958.584, "event": "captured", "seq": 399}
+{"wall": 1795902958.644, "event": "put", "seq": 399, "kind": "live", "status": 201, "ms": 59, "bytes": 101037}
+{"wall": 1795902960.598, "event": "captured", "seq": 400}
+{"wall": 1795902960.673, "event": "put", "seq": 400, "kind": "live", "status": 201, "ms": 74, "bytes": 99014}
+{"wall": 1795902962.595, "event": "captured", "seq": 401}
+{"wall": 1795902962.659, "event": "put", "seq": 401, "kind": "live", "status": 201, "ms": 63, "bytes": 100065}
+{"wall": 1795902964.592, "event": "captured", "seq": 402}
+{"wall": 1795902964.659, "event": "put", "seq": 402, "kind": "live", "status": 201, "ms": 66, "bytes": 101087}
+{"wall": 1795902966.587, "event": "captured", "seq": 403}
+{"wall": 1795902966.648, "event": "put", "seq": 403, "kind": "live", "status": 201, "ms": 61, "bytes": 100046}
+{"wall": 1795902966.671, "event": "put", "seq": 403, "kind": "duplicate", "status": 200, "ms": 3, "bytes": 100046}
+{"wall": 1795902968.602, "event": "captured", "seq": 404}
+{"wall": 1795902968.667, "event": "put", "seq": 404, "kind": "live", "status": 201, "ms": 64, "bytes": 101560}
+{"wall": 1795902970.596, "event": "captured", "seq": 405}
+{"wall": 1795902970.662, "event": "put", "seq": 405, "kind": "live", "status": 201, "ms": 65, "bytes": 98841}
+{"wall": 1795902972.591, "event": "captured", "seq": 406}
+{"wall": 1795902974.587, "event": "captured", "seq": 407}
+{"wall": 1795902974.654, "event": "put", "seq": 406, "kind": "live", "status": 201, "ms": 67, "bytes": 100270}
+{"wall": 1795902974.68, "event": "put", "seq": 407, "kind": "live", "status": 201, "ms": 92, "bytes": 101033}
+{"wall": 1795902976.601, "event": "captured", "seq": 408}
+{"wall": 1795902976.668, "event": "put", "seq": 408, "kind": "live", "status": 201, "ms": 67, "bytes": 100354}
+{"wall": 1795902978.594, "event": "captured", "seq": 409}
+{"wall": 1795902980.589, "event": "captured", "seq": 410}
+{"wall": 1795902980.669, "event": "put", "seq": 410, "kind": "live", "status": 201, "ms": 79, "bytes": 98862}
+{"wall": 1795902980.675, "event": "put", "seq": 409, "kind": "live", "status": 201, "ms": 85, "bytes": 101565}
+{"wall": 1795902982.585, "event": "captured", "seq": 411}
+{"wall": 1795902982.647, "event": "put", "seq": 411, "kind": "live", "status": 201, "ms": 62, "bytes": 99752}
+{"wall": 1795902984.599, "event": "captured", "seq": 412}
+{"wall": 1795902984.671, "event": "put", "seq": 412, "kind": "live", "status": 201, "ms": 71, "bytes": 101837}
+{"wall": 1795902986.593, "event": "captured", "seq": 413}
+{"wall": 1795902986.659, "event": "put", "seq": 413, "kind": "live", "status": 201, "ms": 65, "bytes": 100580}
+{"wall": 1795902988.587, "event": "captured", "seq": 414}
+{"wall": 1795902990.584, "event": "captured", "seq": 415}
+{"wall": 1795902990.67, "event": "put", "seq": 415, "kind": "live", "status": 201, "ms": 86, "bytes": 98662}
+{"wall": 1795902990.672, "event": "put", "seq": 414, "kind": "live", "status": 201, "ms": 88, "bytes": 101466}
+{"wall": 1795902992.599, "event": "captured", "seq": 416}
+{"wall": 1795902992.677, "event": "put", "seq": 416, "kind": "live", "status": 201, "ms": 78, "bytes": 100773}
+{"wall": 1795902994.594, "event": "captured", "seq": 417}
+{"wall": 1795902994.655, "event": "put", "seq": 417, "kind": "live", "status": 201, "ms": 61, "bytes": 101498}
+{"wall": 1795902996.59, "event": "captured", "seq": 418}
+{"wall": 1795902996.653, "event": "put", "seq": 418, "kind": "live", "status": 201, "ms": 63, "bytes": 100221}
+{"wall": 1795902998.59, "event": "captured", "seq": 419}
+{"wall": 1795902998.657, "event": "put", "seq": 419, "kind": "live", "status": 201, "ms": 66, "bytes": 100748}
+{"wall": 1795903000.586, "event": "captured", "seq": 420}
+{"wall": 1795903000.654, "event": "put", "seq": 420, "kind": "live", "status": 201, "ms": 67, "bytes": 99151}
+{"wall": 1795903002.602, "event": "captured", "seq": 421}
+{"wall": 1795903002.663, "event": "put", "seq": 421, "kind": "live", "status": 201, "ms": 61, "bytes": 99881}
+{"wall": 1795903004.6, "event": "captured", "seq": 422}
+{"wall": 1795903004.681, "event": "put", "seq": 422, "kind": "live", "status": 201, "ms": 80, "bytes": 101414}
+{"wall": 1795903006.596, "event": "captured", "seq": 423}
+{"wall": 1795903006.661, "event": "put", "seq": 423, "kind": "live", "status": 201, "ms": 64, "bytes": 100280}
+{"wall": 1795903008.59, "event": "captured", "seq": 424}
+{"wall": 1795903008.652, "event": "put", "seq": 424, "kind": "live", "status": 201, "ms": 62, "bytes": 101415}
+{"wall": 1795903010.585, "event": "captured", "seq": 425}
+{"wall": 1795903010.667, "event": "put", "seq": 425, "kind": "live", "status": 201, "ms": 81, "bytes": 98647}
+{"wall": 1795903012.602, "event": "captured", "seq": 426}
+{"wall": 1795903012.685, "event": "put", "seq": 426, "kind": "live", "status": 201, "ms": 83, "bytes": 99655}
+{"wall": 1795903014.599, "event": "captured", "seq": 427}
+{"wall": 1795903014.66, "event": "put", "seq": 427, "kind": "live", "status": 201, "ms": 61, "bytes": 100687}
+{"wall": 1795903016.595, "event": "captured", "seq": 428}
+{"wall": 1795903016.676, "event": "put", "seq": 428, "kind": "live", "status": 201, "ms": 81, "bytes": 99965}
+{"wall": 1795903018.593, "event": "captured", "seq": 429}
+{"wall": 1795903018.678, "event": "put", "seq": 429, "kind": "live", "status": 201, "ms": 84, "bytes": 100755}
+{"wall": 1795903020.589, "event": "captured", "seq": 430}
+{"wall": 1795903022.592, "event": "captured", "seq": 431}
+{"wall": 1795903022.676, "event": "put", "seq": 431, "kind": "live", "status": 201, "ms": 84, "bytes": 99756}
+{"wall": 1795903022.676, "event": "put", "seq": 430, "kind": "live", "status": 201, "ms": 84, "bytes": 98820}
+{"wall": 1795903024.589, "event": "captured", "seq": 432}
+{"wall": 1795903024.652, "event": "put", "seq": 432, "kind": "live", "status": 201, "ms": 62, "bytes": 101373}
+{"wall": 1795903026.588, "event": "captured", "seq": 433}
+{"wall": 1795903026.661, "event": "put", "seq": 433, "kind": "live", "status": 201, "ms": 72, "bytes": 100565}
+{"wall": 1795903028.584, "event": "captured", "seq": 434}
+{"wall": 1795903030.601, "event": "captured", "seq": 435}
+{"wall": 1795903030.677, "event": "put", "seq": 435, "kind": "live", "status": 201, "ms": 75, "bytes": 98500}
+{"wall": 1795903030.682, "event": "put", "seq": 434, "kind": "live", "status": 201, "ms": 80, "bytes": 101507}
+{"wall": 1795903030.685, "event": "put", "seq": 435, "kind": "duplicate", "status": 200, "ms": 3, "bytes": 98500}
+{"wall": 1795903032.6, "event": "captured", "seq": 436}
+{"wall": 1795903032.691, "event": "put", "seq": 436, "kind": "live", "status": 201, "ms": 91, "bytes": 100562}
+{"wall": 1795903034.596, "event": "captured", "seq": 437}
+{"wall": 1795903034.67, "event": "put", "seq": 437, "kind": "live", "status": 201, "ms": 73, "bytes": 101387}
+{"wall": 1795903036.593, "event": "captured", "seq": 438}
+{"wall": 1795903036.661, "event": "put", "seq": 438, "kind": "live", "status": 201, "ms": 68, "bytes": 100561}
+{"wall": 1795903038.59, "event": "captured", "seq": 439}
+{"wall": 1795903038.657, "event": "put", "seq": 439, "kind": "live", "status": 201, "ms": 67, "bytes": 101074}
+{"wall": 1795903040.585, "event": "captured", "seq": 440}
+{"wall": 1795903040.663, "event": "put", "seq": 440, "kind": "live", "status": 201, "ms": 77, "bytes": 98888}
+{"wall": 1795903042.602, "event": "captured", "seq": 441}
+{"wall": 1795903042.663, "event": "put", "seq": 441, "kind": "live", "status": 201, "ms": 61, "bytes": 100180}
+{"wall": 1795903044.597, "event": "captured", "seq": 442}
+{"wall": 1795903046.592, "event": "captured", "seq": 443}
+{"wall": 1795903046.661, "event": "put", "seq": 442, "kind": "live", "status": 201, "ms": 69, "bytes": 101276}
+{"wall": 1795903046.666, "event": "put", "seq": 443, "kind": "live", "status": 201, "ms": 74, "bytes": 100082}
+{"wall": 1795903048.587, "event": "captured", "seq": 444}
+{"wall": 1795903048.666, "event": "put", "seq": 444, "kind": "live", "status": 201, "ms": 79, "bytes": 101478}
+{"wall": 1795903050.584, "event": "captured", "seq": 445}
+{"wall": 1795903050.648, "event": "put", "seq": 445, "kind": "live", "status": 201, "ms": 63, "bytes": 98634}
+{"wall": 1795903052.602, "event": "captured", "seq": 446}
+{"wall": 1795903052.666, "event": "put", "seq": 446, "kind": "live", "status": 201, "ms": 64, "bytes": 100633}
+{"wall": 1795903054.599, "event": "captured", "seq": 447}
+{"wall": 1795903054.68, "event": "put", "seq": 447, "kind": "live", "status": 201, "ms": 80, "bytes": 101141}
+{"wall": 1795903056.596, "event": "captured", "seq": 448}
+{"wall": 1795903056.665, "event": "put", "seq": 448, "kind": "live", "status": 201, "ms": 68, "bytes": 100479}
+{"wall": 1795903058.594, "event": "captured", "seq": 449}
+{"wall": 1795903058.658, "event": "put", "seq": 449, "kind": "live", "status": 201, "ms": 64, "bytes": 101243}
+{"wall": 1795903060.593, "event": "captured", "seq": 450}
+{"wall": 1795903060.669, "event": "put", "seq": 450, "kind": "live", "status": 201, "ms": 75, "bytes": 98790}
+{"wall": 1795903062.588, "event": "captured", "seq": 451}
+{"wall": 1795903062.671, "event": "put", "seq": 451, "kind": "live", "status": 201, "ms": 82, "bytes": 99687}
+{"wall": 1795903064.584, "event": "captured", "seq": 452}
+{"wall": 1795903064.665, "event": "put", "seq": 452, "kind": "live", "status": 201, "ms": 80, "bytes": 101298}
+{"wall": 1795903066.6, "event": "captured", "seq": 453}
+{"wall": 1795903066.666, "event": "put", "seq": 453, "kind": "live", "status": 201, "ms": 65, "bytes": 100012}
+{"wall": 1795903068.599, "event": "captured", "seq": 454}
+{"wall": 1795903068.68, "event": "put", "seq": 454, "kind": "live", "status": 201, "ms": 80, "bytes": 101421}
+{"wall": 1795903070.595, "event": "captured", "seq": 455}
+{"wall": 1795903072.595, "event": "captured", "seq": 456}
+{"wall": 1795903072.687, "event": "put", "seq": 456, "kind": "live", "status": 201, "ms": 91, "bytes": 100749}
+{"wall": 1795903072.689, "event": "put", "seq": 455, "kind": "live", "status": 201, "ms": 93, "bytes": 98523}
+{"wall": 1795903074.592, "event": "captured", "seq": 457}
+{"wall": 1795903074.657, "event": "put", "seq": 457, "kind": "live", "status": 201, "ms": 64, "bytes": 100726}
+{"wall": 1795903076.589, "event": "captured", "seq": 458}
+{"wall": 1795903076.662, "event": "put", "seq": 458, "kind": "live", "status": 201, "ms": 72, "bytes": 100006}
+{"wall": 1795903078.588, "event": "captured", "seq": 459}
+{"wall": 1795903080.586, "event": "captured", "seq": 460}
+{"wall": 1795903080.667, "event": "put", "seq": 460, "kind": "live", "status": 201, "ms": 79, "bytes": 98864}
+{"wall": 1795903080.672, "event": "put", "seq": 459, "kind": "live", "status": 201, "ms": 85, "bytes": 100562}
+{"wall": 1795903082.584, "event": "captured", "seq": 461}
+{"wall": 1795903082.65, "event": "put", "seq": 461, "kind": "live", "status": 201, "ms": 66, "bytes": 99868}
+{"wall": 1795903084.601, "event": "captured", "seq": 462}
+{"wall": 1795903084.666, "event": "put", "seq": 462, "kind": "live", "status": 201, "ms": 64, "bytes": 102059}
+{"wall": 1795903086.596, "event": "captured", "seq": 463}
+{"wall": 1795903086.666, "event": "put", "seq": 463, "kind": "live", "status": 201, "ms": 70, "bytes": 100061}
+{"wall": 1795903088.593, "event": "captured", "seq": 464}
+{"wall": 1795903088.68, "event": "put", "seq": 464, "kind": "live", "status": 201, "ms": 87, "bytes": 101309}
+{"wall": 1795903090.59, "event": "captured", "seq": 465}
+{"wall": 1795903090.662, "event": "put", "seq": 465, "kind": "live", "status": 201, "ms": 71, "bytes": 99011}
+{"wall": 1795903092.589, "event": "captured", "seq": 466}
+{"wall": 1795903092.671, "event": "put", "seq": 466, "kind": "live", "status": 201, "ms": 82, "bytes": 100844}
+{"wall": 1795903094.585, "event": "captured", "seq": 467}
+{"wall": 1795903096.603, "event": "captured", "seq": 468}
+{"wall": 1795903096.676, "event": "put", "seq": 467, "kind": "live", "status": 201, "ms": 71, "bytes": 101355}
+{"wall": 1795903096.68, "event": "put", "seq": 468, "kind": "live", "status": 201, "ms": 77, "bytes": 100488}
+{"wall": 1795903098.6, "event": "captured", "seq": 469}
+{"wall": 1795903098.671, "event": "put", "seq": 469, "kind": "live", "status": 201, "ms": 71, "bytes": 101185}
+{"wall": 1795903100.595, "event": "captured", "seq": 470}
+{"wall": 1795903100.684, "event": "put", "seq": 470, "kind": "live", "status": 201, "ms": 88, "bytes": 98700}
+{"wall": 1795903102.589, "event": "captured", "seq": 471}
+{"wall": 1795903104.584, "event": "captured", "seq": 472}
+{"wall": 1795903104.652, "event": "put", "seq": 472, "kind": "live", "status": 201, "ms": 66, "bytes": 101480}
+{"wall": 1795903104.666, "event": "put", "seq": 471, "kind": "live", "status": 201, "ms": 82, "bytes": 99848}
+{"wall": 1795903106.6, "event": "captured", "seq": 473}
+{"wall": 1795903106.682, "event": "put", "seq": 473, "kind": "live", "status": 201, "ms": 82, "bytes": 100503}
+{"wall": 1795903108.594, "event": "captured", "seq": 474}
+{"wall": 1795903108.656, "event": "put", "seq": 474, "kind": "live", "status": 201, "ms": 61, "bytes": 101591}
+{"wall": 1795903110.59, "event": "captured", "seq": 475}
+{"wall": 1795903110.674, "event": "put", "seq": 475, "kind": "live", "status": 201, "ms": 83, "bytes": 98567}
+{"wall": 1795903112.587, "event": "captured", "seq": 476}
+{"wall": 1795903112.649, "event": "put", "seq": 476, "kind": "live", "status": 201, "ms": 62, "bytes": 100268}
+{"wall": 1795903114.603, "event": "captured", "seq": 477}
+{"wall": 1795903114.67, "event": "put", "seq": 477, "kind": "live", "status": 201, "ms": 67, "bytes": 101269}
+{"wall": 1795903116.599, "event": "captured", "seq": 478}
+{"wall": 1795903116.684, "event": "put", "seq": 478, "kind": "live", "status": 201, "ms": 84, "bytes": 100379}
+{"wall": 1795903118.594, "event": "captured", "seq": 479}
+{"wall": 1795903118.683, "event": "put", "seq": 479, "kind": "live", "status": 201, "ms": 88, "bytes": 100832}
+{"wall": 1795903120.589, "event": "captured", "seq": 480}
+{"wall": 1795903120.663, "event": "put", "seq": 480, "kind": "live", "status": 201, "ms": 74, "bytes": 99407}
+{"wall": 1795903122.586, "event": "captured", "seq": 481}
+{"wall": 1795903122.655, "event": "put", "seq": 481, "kind": "live", "status": 201, "ms": 68, "bytes": 100269}
+{"wall": 1795903124.603, "event": "captured", "seq": 482}
+{"wall": 1795903124.688, "event": "put", "seq": 482, "kind": "live", "status": 201, "ms": 85, "bytes": 101734}
+{"wall": 1795903126.598, "event": "captured", "seq": 483}
+{"wall": 1795903126.66, "event": "put", "seq": 483, "kind": "live", "status": 201, "ms": 62, "bytes": 100668}
+{"wall": 1795903128.593, "event": "captured", "seq": 484}
+{"wall": 1795903128.678, "event": "put", "seq": 484, "kind": "live", "status": 201, "ms": 85, "bytes": 101625}
+{"wall": 1795903130.587, "event": "captured", "seq": 485}
+{"wall": 1795903130.667, "event": "put", "seq": 485, "kind": "live", "status": 201, "ms": 80, "bytes": 98345}
+{"wall": 1795903132.603, "event": "captured", "seq": 486}
+{"wall": 1795903132.676, "event": "put", "seq": 486, "kind": "live", "status": 201, "ms": 73, "bytes": 99826}
+{"wall": 1795903134.598, "event": "captured", "seq": 487}
+{"wall": 1795903134.674, "event": "put", "seq": 487, "kind": "live", "status": 201, "ms": 75, "bytes": 101047}
+{"wall": 1795903136.593, "event": "captured", "seq": 488}
+{"wall": 1795903136.659, "event": "put", "seq": 488, "kind": "live", "status": 201, "ms": 66, "bytes": 100736}
+{"wall": 1795903138.594, "event": "captured", "seq": 489}
+{"wall": 1795903138.68, "event": "put", "seq": 489, "kind": "live", "status": 201, "ms": 86, "bytes": 101573}
+{"wall": 1795903140.589, "event": "captured", "seq": 490}
+{"wall": 1795903140.65, "event": "put", "seq": 490, "kind": "live", "status": 201, "ms": 61, "bytes": 99024}
+{"wall": 1795903142.585, "event": "captured", "seq": 491}
+{"wall": 1795903142.662, "event": "put", "seq": 491, "kind": "live", "status": 201, "ms": 77, "bytes": 99886}
+{"wall": 1795903144.599, "event": "captured", "seq": 492}
+{"wall": 1795903144.716, "event": "put", "seq": 492, "kind": "live", "status": 201, "ms": 116, "bytes": 101493}
+{"wall": 1795903146.583, "event": "captured", "seq": 493}
+{"wall": 1795903146.652, "event": "put", "seq": 493, "kind": "live", "status": 201, "ms": 68, "bytes": 100316}
+{"wall": 1795903148.6, "event": "captured", "seq": 494}
+{"wall": 1795903148.695, "event": "put", "seq": 494, "kind": "live", "status": 201, "ms": 95, "bytes": 101616}
+{"wall": 1795903150.597, "event": "captured", "seq": 495}
+{"wall": 1795903150.665, "event": "put", "seq": 495, "kind": "live", "status": 201, "ms": 67, "bytes": 98785}
+{"wall": 1795903152.591, "event": "captured", "seq": 496}
+{"wall": 1795903152.661, "event": "put", "seq": 496, "kind": "live", "status": 201, "ms": 69, "bytes": 100809}
+{"wall": 1795903154.586, "event": "captured", "seq": 497}
+{"wall": 1795903154.653, "event": "put", "seq": 497, "kind": "live", "status": 201, "ms": 66, "bytes": 101834}
+{"wall": 1795903156.602, "event": "captured", "seq": 498}
+{"wall": 1795903158.598, "event": "captured", "seq": 499}
+{"wall": 1795903158.661, "event": "put", "seq": 499, "kind": "live", "status": 201, "ms": 62, "bytes": 101311}
+{"wall": 1795903158.673, "event": "put", "seq": 498, "kind": "live", "status": 201, "ms": 74, "bytes": 100608}
+{"wall": 1795903158.684, "event": "put", "seq": 498, "kind": "duplicate", "status": 200, "ms": 4, "bytes": 100608}
+{"wall": 1795903160.594, "event": "captured", "seq": 500}
+{"wall": 1795903160.672, "event": "put", "seq": 500, "kind": "live", "status": 201, "ms": 78, "bytes": 99295}
+{"wall": 1795903162.591, "event": "captured", "seq": 501}
+{"wall": 1795903162.662, "event": "put", "seq": 501, "kind": "live", "status": 201, "ms": 70, "bytes": 100076}
+{"wall": 1795903164.587, "event": "captured", "seq": 502}
+{"wall": 1795903164.651, "event": "put", "seq": 502, "kind": "live", "status": 201, "ms": 64, "bytes": 101327}
+{"wall": 1795903166.585, "event": "captured", "seq": 503}
+{"wall": 1795903166.667, "event": "put", "seq": 503, "kind": "live", "status": 201, "ms": 82, "bytes": 100282}
+{"wall": 1795903168.584, "event": "captured", "seq": 504}
+{"wall": 1795903168.659, "event": "put", "seq": 504, "kind": "live", "status": 201, "ms": 75, "bytes": 101573}
+{"wall": 1795903170.602, "event": "captured", "seq": 505}
+{"wall": 1795903170.677, "event": "put", "seq": 505, "kind": "live", "status": 201, "ms": 75, "bytes": 99111}
+{"wall": 1795903172.599, "event": "captured", "seq": 506}
+{"wall": 1795903172.664, "event": "put", "seq": 506, "kind": "live", "status": 201, "ms": 64, "bytes": 100569}
+{"wall": 1795903174.596, "event": "captured", "seq": 507}
+{"wall": 1795903174.667, "event": "put", "seq": 507, "kind": "live", "status": 201, "ms": 70, "bytes": 101310}
+{"wall": 1795903176.592, "event": "captured", "seq": 508}
+{"wall": 1795903176.677, "event": "put", "seq": 508, "kind": "live", "status": 201, "ms": 85, "bytes": 100727}
+{"wall": 1795903178.59, "event": "captured", "seq": 509}
+{"wall": 1795903178.658, "event": "put", "seq": 509, "kind": "live", "status": 201, "ms": 67, "bytes": 101274}
+{"wall": 1795903180.588, "event": "captured", "seq": 510}
+{"wall": 1795903180.674, "event": "put", "seq": 510, "kind": "live", "status": 201, "ms": 86, "bytes": 98893}
+{"wall": 1795903182.585, "event": "captured", "seq": 511}
+{"wall": 1795903182.671, "event": "put", "seq": 511, "kind": "live", "status": 201, "ms": 86, "bytes": 99895}
+{"wall": 1795903184.602, "event": "captured", "seq": 512}
+{"wall": 1795903184.683, "event": "put", "seq": 512, "kind": "live", "status": 201, "ms": 81, "bytes": 102010}
+{"wall": 1795903186.598, "event": "captured", "seq": 513}
+{"wall": 1795903186.689, "event": "put", "seq": 513, "kind": "live", "status": 201, "ms": 90, "bytes": 100433}
+{"wall": 1795903188.597, "event": "captured", "seq": 514}
+{"wall": 1795903188.656, "event": "put", "seq": 514, "kind": "live", "status": 201, "ms": 59, "bytes": 101723}
+{"wall": 1795903190.592, "event": "captured", "seq": 515}
+{"wall": 1795903190.672, "event": "put", "seq": 515, "kind": "live", "status": 201, "ms": 80, "bytes": 98551}
+{"wall": 1795903192.586, "event": "captured", "seq": 516}
+{"wall": 1795903192.667, "event": "put", "seq": 516, "kind": "live", "status": 201, "ms": 80, "bytes": 100619}
+{"wall": 1795903194.603, "event": "captured", "seq": 517}
+{"wall": 1795903194.669, "event": "put", "seq": 517, "kind": "live", "status": 201, "ms": 65, "bytes": 100992}
+{"wall": 1795903196.602, "event": "captured", "seq": 518}
+{"wall": 1795903196.69, "event": "put", "seq": 518, "kind": "live", "status": 201, "ms": 88, "bytes": 100362}
+{"wall": 1795903198.597, "event": "captured", "seq": 519}
+{"wall": 1795903198.683, "event": "put", "seq": 519, "kind": "live", "status": 201, "ms": 85, "bytes": 100649}
+{"wall": 1795903200.593, "event": "captured", "seq": 520}
+{"wall": 1795903200.664, "event": "put", "seq": 520, "kind": "live", "status": 201, "ms": 70, "bytes": 98917}
+{"wall": 1795903202.593, "event": "captured", "seq": 521}
+{"wall": 1795903204.589, "event": "captured", "seq": 522}
+{"wall": 1795903204.654, "event": "put", "seq": 521, "kind": "live", "status": 201, "ms": 63, "bytes": 99897}
+{"wall": 1795903204.674, "event": "put", "seq": 522, "kind": "live", "status": 201, "ms": 85, "bytes": 101362}
+{"wall": 1795903206.586, "event": "captured", "seq": 523}
+{"wall": 1795903206.659, "event": "put", "seq": 523, "kind": "live", "status": 201, "ms": 72, "bytes": 100338}
+{"wall": 1795903208.584, "event": "captured", "seq": 524}
+{"wall": 1795903210.601, "event": "captured", "seq": 525}
+{"wall": 1795903210.678, "event": "put", "seq": 525, "kind": "live", "status": 201, "ms": 76, "bytes": 98988}
+{"wall": 1795903210.685, "event": "put", "seq": 525, "kind": "duplicate", "status": 200, "ms": 4, "bytes": 98988}
+{"wall": 1795903210.693, "event": "put", "seq": 524, "kind": "live", "status": 201, "ms": 92, "bytes": 101129}
+{"wall": 1795903212.596, "event": "captured", "seq": 526}
+{"wall": 1795903212.663, "event": "put", "seq": 526, "kind": "live", "status": 201, "ms": 67, "bytes": 99707}
+{"wall": 1795903214.593, "event": "captured", "seq": 527}
+{"wall": 1795903214.673, "event": "put", "seq": 527, "kind": "live", "status": 201, "ms": 79, "bytes": 100747}
+{"wall": 1795903216.59, "event": "captured", "seq": 528}
+{"wall": 1795903216.659, "event": "put", "seq": 528, "kind": "live", "status": 201, "ms": 69, "bytes": 100262}
+{"wall": 1795903218.586, "event": "captured", "seq": 529}
+{"wall": 1795903218.669, "event": "put", "seq": 529, "kind": "live", "status": 201, "ms": 82, "bytes": 101238}
+{"wall": 1795903220.603, "event": "captured", "seq": 530}
+{"wall": 1795903220.682, "event": "put", "seq": 530, "kind": "live", "status": 201, "ms": 79, "bytes": 98703}
+{"wall": 1795903220.689, "event": "put", "seq": 530, "kind": "duplicate", "status": 200, "ms": 5, "bytes": 98703}
+{"wall": 1795903222.598, "event": "captured", "seq": 531}
+{"wall": 1795903222.669, "event": "put", "seq": 531, "kind": "live", "status": 201, "ms": 70, "bytes": 99770}
+{"wall": 1795903224.594, "event": "captured", "seq": 532}
+{"wall": 1795903224.675, "event": "put", "seq": 532, "kind": "live", "status": 201, "ms": 81, "bytes": 101041}
+{"wall": 1795903226.589, "event": "captured", "seq": 533}
+{"wall": 1795903226.679, "event": "put", "seq": 533, "kind": "live", "status": 201, "ms": 90, "bytes": 100152}
+{"wall": 1795903228.585, "event": "captured", "seq": 534}
+{"wall": 1795903228.662, "event": "put", "seq": 534, "kind": "live", "status": 201, "ms": 76, "bytes": 101449}
+{"wall": 1795903230.583, "event": "captured", "seq": 535}
+{"wall": 1795903230.675, "event": "put", "seq": 535, "kind": "live", "status": 201, "ms": 92, "bytes": 98210}
+{"wall": 1795903232.6, "event": "captured", "seq": 536}
+{"wall": 1795903232.682, "event": "put", "seq": 536, "kind": "live", "status": 201, "ms": 82, "bytes": 100021}
+{"wall": 1795903234.597, "event": "captured", "seq": 537}
+{"wall": 1795903234.677, "event": "put", "seq": 537, "kind": "live", "status": 201, "ms": 80, "bytes": 101078}
+{"wall": 1795903236.592, "event": "captured", "seq": 538}
+{"wall": 1795903236.655, "event": "put", "seq": 538, "kind": "live", "status": 201, "ms": 63, "bytes": 100393}
+{"wall": 1795903238.587, "event": "captured", "seq": 539}
+{"wall": 1795903240.583, "event": "captured", "seq": 540}
+{"wall": 1795903240.651, "event": "put", "seq": 539, "kind": "live", "status": 201, "ms": 67, "bytes": 100648}
+{"wall": 1795903240.669, "event": "put", "seq": 540, "kind": "live", "status": 201, "ms": 85, "bytes": 98939}
+{"wall": 1795903242.599, "event": "captured", "seq": 541}
+{"wall": 1795903242.673, "event": "put", "seq": 541, "kind": "live", "status": 201, "ms": 74, "bytes": 99789}
+{"wall": 1795903244.596, "event": "captured", "seq": 542}
+{"wall": 1795903244.68, "event": "put", "seq": 542, "kind": "live", "status": 201, "ms": 84, "bytes": 101338}
+{"wall": 1795903246.592, "event": "captured", "seq": 543}
+{"wall": 1795903246.66, "event": "put", "seq": 543, "kind": "live", "status": 201, "ms": 68, "bytes": 100165}
+{"wall": 1795903248.59, "event": "captured", "seq": 544}
+{"wall": 1795903248.655, "event": "put", "seq": 544, "kind": "live", "status": 201, "ms": 65, "bytes": 101775}
+{"wall": 1795903250.586, "event": "captured", "seq": 545}
+{"wall": 1795903250.67, "event": "put", "seq": 545, "kind": "live", "status": 201, "ms": 84, "bytes": 98578}
+{"wall": 1795903252.586, "event": "captured", "seq": 546}
+{"wall": 1795903252.669, "event": "put", "seq": 546, "kind": "live", "status": 201, "ms": 82, "bytes": 100575}
+{"wall": 1795903254.583, "event": "captured", "seq": 547}
+{"wall": 1795903254.651, "event": "put", "seq": 547, "kind": "live", "status": 201, "ms": 67, "bytes": 101010}
+{"wall": 1795903256.599, "event": "captured", "seq": 548}
+{"wall": 1795903256.683, "event": "put", "seq": 548, "kind": "live", "status": 201, "ms": 83, "bytes": 100468}
+{"wall": 1795903258.597, "event": "captured", "seq": 549}
+{"wall": 1795903258.674, "event": "put", "seq": 549, "kind": "live", "status": 201, "ms": 77, "bytes": 101474}
+{"wall": 1795903260.594, "event": "captured", "seq": 550}
+{"wall": 1795903260.676, "event": "put", "seq": 550, "kind": "live", "status": 201, "ms": 82, "bytes": 99257}
+{"wall": 1795903262.592, "event": "captured", "seq": 551}
+{"wall": 1795903262.678, "event": "put", "seq": 551, "kind": "live", "status": 201, "ms": 86, "bytes": 100051}
+{"wall": 1795903264.588, "event": "captured", "seq": 552}
+{"wall": 1795903264.668, "event": "put", "seq": 552, "kind": "live", "status": 201, "ms": 80, "bytes": 101277}
+{"wall": 1795903266.586, "event": "captured", "seq": 553}
+{"wall": 1795903266.653, "event": "put", "seq": 553, "kind": "live", "status": 201, "ms": 66, "bytes": 100395}
+{"wall": 1795903268.602, "event": "captured", "seq": 554}
+{"wall": 1795903268.691, "event": "put", "seq": 554, "kind": "live", "status": 201, "ms": 88, "bytes": 101303}
+{"wall": 1795903270.6, "event": "captured", "seq": 555}
+{"wall": 1795903272.596, "event": "captured", "seq": 556}
+{"wall": 1795903272.666, "event": "put", "seq": 556, "kind": "live", "status": 201, "ms": 69, "bytes": 100999}
+{"wall": 1795903272.683, "event": "put", "seq": 555, "kind": "live", "status": 201, "ms": 86, "bytes": 99147}
+{"wall": 1795903274.594, "event": "captured", "seq": 557}
+{"wall": 1795903274.674, "event": "put", "seq": 557, "kind": "live", "status": 201, "ms": 80, "bytes": 101403}
+{"wall": 1795903276.59, "event": "captured", "seq": 558}
+{"wall": 1795903276.673, "event": "put", "seq": 558, "kind": "live", "status": 201, "ms": 82, "bytes": 100577}
+{"wall": 1795903278.588, "event": "captured", "seq": 559}
+{"wall": 1795903278.673, "event": "put", "seq": 559, "kind": "live", "status": 201, "ms": 84, "bytes": 101382}
+{"wall": 1795903280.585, "event": "captured", "seq": 560}
+{"wall": 1795903280.667, "event": "put", "seq": 560, "kind": "live", "status": 201, "ms": 82, "bytes": 99118}
+{"wall": 1795903282.601, "event": "captured", "seq": 561}
+{"wall": 1795903282.671, "event": "put", "seq": 561, "kind": "live", "status": 201, "ms": 70, "bytes": 100118}
+{"wall": 1795903284.599, "event": "captured", "seq": 562}
+{"wall": 1795903284.664, "event": "put", "seq": 562, "kind": "live", "status": 201, "ms": 64, "bytes": 102428}
+{"wall": 1795903286.594, "event": "captured", "seq": 563}
+{"wall": 1795903286.677, "event": "put", "seq": 563, "kind": "live", "status": 201, "ms": 82, "bytes": 100244}
+{"wall": 1795903288.59, "event": "captured", "seq": 564}
+{"wall": 1795903288.651, "event": "put", "seq": 564, "kind": "live", "status": 201, "ms": 61, "bytes": 101599}
+{"wall": 1795903290.586, "event": "captured", "seq": 565}
+{"wall": 1795903290.65, "event": "put", "seq": 565, "kind": "live", "status": 201, "ms": 64, "bytes": 99169}
+{"wall": 1795903292.583, "event": "captured", "seq": 566}
+{"wall": 1795903292.65, "event": "put", "seq": 566, "kind": "live", "status": 201, "ms": 66, "bytes": 100924}
+{"wall": 1795903294.6, "event": "captured", "seq": 567}
+{"wall": 1795903294.68, "event": "put", "seq": 567, "kind": "live", "status": 201, "ms": 80, "bytes": 101100}
+{"wall": 1795903296.595, "event": "captured", "seq": 568}
+{"wall": 1795903296.671, "event": "put", "seq": 568, "kind": "live", "status": 201, "ms": 76, "bytes": 100674}
+{"wall": 1795903298.591, "event": "captured", "seq": 569}
+{"wall": 1795903298.659, "event": "put", "seq": 569, "kind": "live", "status": 201, "ms": 68, "bytes": 101000}
+{"wall": 1795903300.586, "event": "captured", "seq": 570}
+{"wall": 1795903300.661, "event": "put", "seq": 570, "kind": "live", "status": 201, "ms": 73, "bytes": 99017}
+{"wall": 1795903302.584, "event": "captured", "seq": 571}
+{"wall": 1795903302.661, "event": "put", "seq": 571, "kind": "live", "status": 201, "ms": 76, "bytes": 99823}
+{"wall": 1795903304.6, "event": "captured", "seq": 572}
+{"wall": 1795903304.678, "event": "put", "seq": 572, "kind": "live", "status": 201, "ms": 77, "bytes": 101407}
+{"wall": 1795903306.597, "event": "captured", "seq": 573}
+{"wall": 1795903306.67, "event": "put", "seq": 573, "kind": "live", "status": 201, "ms": 72, "bytes": 100756}
+{"wall": 1795903308.594, "event": "captured", "seq": 574}
+{"wall": 1795903308.672, "event": "put", "seq": 574, "kind": "live", "status": 201, "ms": 78, "bytes": 101772}
+{"wall": 1795903310.589, "event": "captured", "seq": 575}
+{"wall": 1795903310.655, "event": "put", "seq": 575, "kind": "live", "status": 201, "ms": 65, "bytes": 98501}
+{"wall": 1795903312.586, "event": "captured", "seq": 576}
+{"wall": 1795903312.645, "event": "put", "seq": 576, "kind": "live", "status": 201, "ms": 59, "bytes": 100467}
+{"wall": 1795903314.6, "event": "captured", "seq": 577}
+{"wall": 1795903314.676, "event": "put", "seq": 577, "kind": "live", "status": 201, "ms": 75, "bytes": 101601}
+{"wall": 1795903316.597, "event": "captured", "seq": 578}
+{"wall": 1795903316.661, "event": "put", "seq": 578, "kind": "live", "status": 201, "ms": 64, "bytes": 100410}
+{"wall": 1795903316.681, "event": "put", "seq": 578, "kind": "duplicate", "status": 200, "ms": 4, "bytes": 100410}
+{"wall": 1795903318.591, "event": "captured", "seq": 579}
+{"wall": 1795903318.656, "event": "put", "seq": 579, "kind": "live", "status": 201, "ms": 65, "bytes": 100722}
+{"wall": 1795903320.586, "event": "captured", "seq": 580}
+{"wall": 1795903320.676, "event": "put", "seq": 580, "kind": "live", "status": 201, "ms": 88, "bytes": 99235}
+{"wall": 1795903322.585, "event": "captured", "seq": 581}
+{"wall": 1795903322.663, "event": "put", "seq": 581, "kind": "live", "status": 201, "ms": 77, "bytes": 100103}
+{"wall": 1795903324.586, "event": "captured", "seq": 582}
+{"wall": 1795903324.666, "event": "put", "seq": 582, "kind": "live", "status": 201, "ms": 79, "bytes": 101458}
+{"wall": 1795903326.584, "event": "captured", "seq": 583}
+{"wall": 1795903326.658, "event": "put", "seq": 583, "kind": "live", "status": 201, "ms": 74, "bytes": 100508}
+{"wall": 1795903328.601, "event": "captured", "seq": 584}
+{"wall": 1795903328.677, "event": "put", "seq": 584, "kind": "live", "status": 201, "ms": 76, "bytes": 101548}
+{"wall": 1795903330.599, "event": "captured", "seq": 585}
+{"wall": 1795903330.67, "event": "put", "seq": 585, "kind": "live", "status": 201, "ms": 71, "bytes": 98709}
+{"wall": 1795903332.594, "event": "captured", "seq": 586}
+{"wall": 1795903332.672, "event": "put", "seq": 586, "kind": "live", "status": 201, "ms": 78, "bytes": 100672}
+{"wall": 1795903334.59, "event": "captured", "seq": 587}
+{"wall": 1795903334.678, "event": "put", "seq": 587, "kind": "live", "status": 201, "ms": 88, "bytes": 101635}
+{"wall": 1795903336.586, "event": "captured", "seq": 588}
+{"wall": 1795903336.659, "event": "put", "seq": 588, "kind": "live", "status": 201, "ms": 72, "bytes": 100767}
+{"wall": 1795903338.602, "event": "captured", "seq": 589}
+{"wall": 1795903338.679, "event": "put", "seq": 589, "kind": "live", "status": 201, "ms": 77, "bytes": 101873}
+{"wall": 1795903340.597, "event": "captured", "seq": 590}
+{"wall": 1795903340.675, "event": "put", "seq": 590, "kind": "live", "status": 201, "ms": 77, "bytes": 98985}
+{"wall": 1795903342.593, "event": "captured", "seq": 591}
+{"wall": 1795903342.658, "event": "put", "seq": 591, "kind": "live", "status": 201, "ms": 64, "bytes": 99963}
+{"wall": 1795903344.589, "event": "captured", "seq": 592}
+{"wall": 1795903344.671, "event": "put", "seq": 592, "kind": "live", "status": 201, "ms": 82, "bytes": 101393}
+{"wall": 1795903346.585, "event": "captured", "seq": 593}
+{"wall": 1795903346.661, "event": "put", "seq": 593, "kind": "live", "status": 201, "ms": 76, "bytes": 100140}
+{"wall": 1795903348.599, "event": "captured", "seq": 594}
+{"wall": 1795903348.685, "event": "put", "seq": 594, "kind": "live", "status": 201, "ms": 86, "bytes": 101448}
+{"wall": 1795903350.596, "event": "captured", "seq": 595}
+{"wall": 1795903350.677, "event": "put", "seq": 595, "kind": "live", "status": 201, "ms": 81, "bytes": 98781}
+{"wall": 1795903352.593, "event": "captured", "seq": 596}
+{"wall": 1795903352.669, "event": "put", "seq": 596, "kind": "live", "status": 201, "ms": 75, "bytes": 100703}
+{"wall": 1795903354.589, "event": "captured", "seq": 597}
+{"wall": 1795903354.666, "event": "put", "seq": 597, "kind": "live", "status": 201, "ms": 77, "bytes": 101482}
+{"wall": 1795903356.585, "event": "captured", "seq": 598}
+{"wall": 1795903356.667, "event": "put", "seq": 598, "kind": "live", "status": 201, "ms": 82, "bytes": 100729}
+{"wall": 1795903358.602, "event": "captured", "seq": 599}
+{"wall": 1795903358.682, "event": "put", "seq": 599, "kind": "live", "status": 201, "ms": 80, "bytes": 101318}
+{"wall": 1795903360.599, "event": "captured", "seq": 600}
+{"wall": 1795903360.669, "event": "put", "seq": 600, "kind": "live", "status": 201, "ms": 69, "bytes": 99664}
+{"wall": 1795903362.596, "event": "captured", "seq": 601}
+{"wall": 1795903362.658, "event": "put", "seq": 601, "kind": "live", "status": 201, "ms": 61, "bytes": 100604}
+{"wall": 1795903364.593, "event": "captured", "seq": 602}
+{"wall": 1795903364.678, "event": "put", "seq": 602, "kind": "live", "status": 201, "ms": 85, "bytes": 101775}
+{"wall": 1795903366.59, "event": "captured", "seq": 603}
+{"wall": 1795903366.657, "event": "put", "seq": 603, "kind": "live", "status": 201, "ms": 66, "bytes": 100375}
+{"wall": 1795903366.676, "event": "put", "seq": 603, "kind": "duplicate", "status": 200, "ms": 4, "bytes": 100375}
+{"wall": 1795903368.587, "event": "captured", "seq": 604}
+{"wall": 1795903368.651, "event": "put", "seq": 604, "kind": "live", "status": 201, "ms": 63, "bytes": 101842}
+{"wall": 1795903370.585, "event": "captured", "seq": 605}
+{"wall": 1795903370.661, "event": "put", "seq": 605, "kind": "live", "status": 201, "ms": 75, "bytes": 99078}
+{"wall": 1795903372.585, "event": "captured", "seq": 606}
+{"wall": 1795903372.65, "event": "put", "seq": 606, "kind": "live", "status": 201, "ms": 65, "bytes": 100434}
+{"wall": 1795903374.602, "event": "captured", "seq": 607}
+{"wall": 1795903374.666, "event": "put", "seq": 607, "kind": "live", "status": 201, "ms": 64, "bytes": 101368}
+{"wall": 1795903376.599, "event": "captured", "seq": 608}
+{"wall": 1795903376.663, "event": "put", "seq": 608, "kind": "live", "status": 201, "ms": 63, "bytes": 100710}
+{"wall": 1795903378.595, "event": "captured", "seq": 609}
+{"wall": 1795903378.67, "event": "put", "seq": 609, "kind": "live", "status": 201, "ms": 75, "bytes": 101843}
+{"wall": 1795903380.591, "event": "captured", "seq": 610}
+{"wall": 1795903380.674, "event": "put", "seq": 610, "kind": "live", "status": 201, "ms": 83, "bytes": 99340}
+{"wall": 1795903382.587, "event": "captured", "seq": 611}
+{"wall": 1795903382.666, "event": "put", "seq": 611, "kind": "live", "status": 201, "ms": 78, "bytes": 100282}
+{"wall": 1795903384.603, "event": "captured", "seq": 612}
+{"wall": 1795903384.681, "event": "put", "seq": 612, "kind": "live", "status": 201, "ms": 78, "bytes": 102445}
+{"wall": 1795903386.602, "event": "captured", "seq": 613}
+{"wall": 1795903386.665, "event": "put", "seq": 613, "kind": "live", "status": 201, "ms": 63, "bytes": 100788}
+{"wall": 1795903388.598, "event": "captured", "seq": 614}
+{"wall": 1795903388.667, "event": "put", "seq": 614, "kind": "live", "status": 201, "ms": 69, "bytes": 101809}
+{"wall": 1795903390.594, "event": "captured", "seq": 615}
+{"wall": 1795903390.659, "event": "put", "seq": 615, "kind": "live", "status": 201, "ms": 65, "bytes": 99242}
+{"wall": 1795903392.591, "event": "captured", "seq": 616}
+{"wall": 1795903392.676, "event": "put", "seq": 616, "kind": "live", "status": 201, "ms": 85, "bytes": 101424}
+{"wall": 1795903394.588, "event": "captured", "seq": 617}
+{"wall": 1795903394.659, "event": "put", "seq": 617, "kind": "live", "status": 201, "ms": 70, "bytes": 101658}
+{"wall": 1795903394.673, "event": "put", "seq": 617, "kind": "duplicate", "status": 200, "ms": 4, "bytes": 101658}
+{"wall": 1795903396.583, "event": "captured", "seq": 618}
+{"wall": 1795903396.645, "event": "put", "seq": 618, "kind": "live", "status": 201, "ms": 61, "bytes": 100564}
+{"wall": 1795903398.599, "event": "captured", "seq": 619}
+{"wall": 1795903398.683, "event": "put", "seq": 619, "kind": "live", "status": 201, "ms": 84, "bytes": 101117}
+{"wall": 1795903400.596, "event": "captured", "seq": 620}
+{"wall": 1795903400.677, "event": "put", "seq": 620, "kind": "live", "status": 201, "ms": 82, "bytes": 99308}
+{"wall": 1795903402.591, "event": "captured", "seq": 621}
+{"wall": 1795903402.656, "event": "put", "seq": 621, "kind": "live", "status": 201, "ms": 65, "bytes": 100189}
+{"wall": 1795903404.587, "event": "captured", "seq": 622}
+{"wall": 1795903404.656, "event": "put", "seq": 622, "kind": "live", "status": 201, "ms": 69, "bytes": 101448}
+{"wall": 1795903406.587, "event": "captured", "seq": 623}
+{"wall": 1795903406.661, "event": "put", "seq": 623, "kind": "live", "status": 201, "ms": 73, "bytes": 100466}
+{"wall": 1795903408.593, "event": "captured", "seq": 624}
+{"wall": 1795903408.669, "event": "put", "seq": 624, "kind": "live", "status": 201, "ms": 76, "bytes": 101658}
+{"wall": 1795903410.589, "event": "captured", "seq": 625}
+{"wall": 1795903410.66, "event": "put", "seq": 625, "kind": "live", "status": 201, "ms": 71, "bytes": 99014}
+{"wall": 1795903412.585, "event": "captured", "seq": 626}
+{"wall": 1795903412.649, "event": "put", "seq": 626, "kind": "live", "status": 201, "ms": 64, "bytes": 100653}
+{"wall": 1795903414.6, "event": "captured", "seq": 627}
+{"wall": 1795903414.663, "event": "put", "seq": 627, "kind": "live", "status": 201, "ms": 62, "bytes": 101546}
+{"wall": 1795903416.596, "event": "captured", "seq": 628}
+{"wall": 1795903416.659, "event": "put", "seq": 628, "kind": "live", "status": 201, "ms": 63, "bytes": 100847}
+{"wall": 1795903416.681, "event": "put", "seq": 628, "kind": "duplicate", "status": 200, "ms": 4, "bytes": 100847}
+{"wall": 1795903418.593, "event": "captured", "seq": 629}
+{"wall": 1795903418.663, "event": "put", "seq": 629, "kind": "live", "status": 201, "ms": 70, "bytes": 101687}
+{"wall": 1795903420.59, "event": "captured", "seq": 630}
+{"wall": 1795903420.673, "event": "put", "seq": 630, "kind": "live", "status": 201, "ms": 83, "bytes": 99214}
+{"wall": 1795903422.586, "event": "captured", "seq": 631}
+{"wall": 1795903424.601, "event": "captured", "seq": 632}
+{"wall": 1795903424.668, "event": "put", "seq": 632, "kind": "live", "status": 201, "ms": 66, "bytes": 101632}
+{"wall": 1795903424.679, "event": "put", "seq": 631, "kind": "live", "status": 201, "ms": 77, "bytes": 100051}
+{"wall": 1795903426.597, "event": "captured", "seq": 633}
+{"wall": 1795903426.676, "event": "put", "seq": 633, "kind": "live", "status": 201, "ms": 78, "bytes": 100797}
+{"wall": 1795903428.591, "event": "captured", "seq": 634}
+{"wall": 1795903428.655, "event": "put", "seq": 634, "kind": "live", "status": 201, "ms": 63, "bytes": 101827}
+{"wall": 1795903430.587, "event": "captured", "seq": 635}
+{"wall": 1795903430.658, "event": "put", "seq": 635, "kind": "live", "status": 201, "ms": 71, "bytes": 98605}
+{"wall": 1795903432.6, "event": "captured", "seq": 636}
+{"wall": 1795903432.664, "event": "put", "seq": 636, "kind": "live", "status": 201, "ms": 63, "bytes": 100532}
+{"wall": 1795903434.595, "event": "captured", "seq": 637}
+{"wall": 1795903434.665, "event": "put", "seq": 637, "kind": "live", "status": 201, "ms": 69, "bytes": 101519}
+{"wall": 1795903436.592, "event": "captured", "seq": 638}
+{"wall": 1795903436.668, "event": "put", "seq": 638, "kind": "live", "status": 201, "ms": 75, "bytes": 100584}
+{"wall": 1795903438.587, "event": "captured", "seq": 639}
+{"wall": 1795903438.65, "event": "put", "seq": 639, "kind": "live", "status": 201, "ms": 63, "bytes": 101151}
+{"wall": 1795903440.584, "event": "captured", "seq": 640}
+{"wall": 1795903440.646, "event": "put", "seq": 640, "kind": "live", "status": 201, "ms": 61, "bytes": 99350}
+{"wall": 1795903442.599, "event": "captured", "seq": 641}
+{"wall": 1795903442.68, "event": "put", "seq": 641, "kind": "live", "status": 201, "ms": 81, "bytes": 100057}
+{"wall": 1795903444.597, "event": "captured", "seq": 642}
+{"wall": 1795903444.679, "event": "put", "seq": 642, "kind": "live", "status": 201, "ms": 81, "bytes": 101437}
+{"wall": 1795903446.593, "event": "captured", "seq": 643}
+{"wall": 1795903446.657, "event": "put", "seq": 643, "kind": "live", "status": 201, "ms": 64, "bytes": 100284}
+{"wall": 1795903448.59, "event": "captured", "seq": 644}
+{"wall": 1795903448.66, "event": "put", "seq": 644, "kind": "live", "status": 201, "ms": 69, "bytes": 101697}
+{"wall": 1795903450.584, "event": "captured", "seq": 645}
+{"wall": 1795903450.672, "event": "put", "seq": 645, "kind": "live", "status": 201, "ms": 87, "bytes": 99104}
+{"wall": 1795903452.602, "event": "captured", "seq": 646}
+{"wall": 1795903454.6, "event": "captured", "seq": 647}
+{"wall": 1795903454.669, "event": "put", "seq": 647, "kind": "live", "status": 201, "ms": 69, "bytes": 101357}
+{"wall": 1795903454.672, "event": "put", "seq": 646, "kind": "live", "status": 201, "ms": 71, "bytes": 100767}
+{"wall": 1795903454.685, "event": "put", "seq": 646, "kind": "duplicate", "status": 200, "ms": 3, "bytes": 100767}
+{"wall": 1795903456.597, "event": "captured", "seq": 648}
+{"wall": 1795903456.678, "event": "put", "seq": 648, "kind": "live", "status": 201, "ms": 80, "bytes": 100859}
+{"wall": 1795903458.595, "event": "captured", "seq": 649}
+{"wall": 1795903458.68, "event": "put", "seq": 649, "kind": "live", "status": 201, "ms": 85, "bytes": 101531}
+{"wall": 1795903460.591, "event": "captured", "seq": 650}
+{"wall": 1795903460.672, "event": "put", "seq": 650, "kind": "live", "status": 201, "ms": 80, "bytes": 99085}
+{"wall": 1795903462.589, "event": "captured", "seq": 651}
+{"wall": 1795903462.654, "event": "put", "seq": 651, "kind": "live", "status": 201, "ms": 64, "bytes": 99860}
+{"wall": 1795903464.586, "event": "captured", "seq": 652}
+{"wall": 1795903464.658, "event": "put", "seq": 652, "kind": "live", "status": 201, "ms": 72, "bytes": 101219}
+{"wall": 1795903466.602, "event": "captured", "seq": 653}
+{"wall": 1795903466.687, "event": "put", "seq": 653, "kind": "live", "status": 201, "ms": 85, "bytes": 100681}
+{"wall": 1795903468.601, "event": "captured", "seq": 654}
+{"wall": 1795903468.662, "event": "put", "seq": 654, "kind": "live", "status": 201, "ms": 62, "bytes": 101382}
+{"wall": 1795903470.598, "event": "captured", "seq": 655}
+{"wall": 1795903470.667, "event": "put", "seq": 655, "kind": "live", "status": 201, "ms": 69, "bytes": 99185}
+{"wall": 1795903472.596, "event": "captured", "seq": 656}
+{"wall": 1795903472.678, "event": "put", "seq": 656, "kind": "live", "status": 201, "ms": 81, "bytes": 100881}
+{"wall": 1795903474.593, "event": "captured", "seq": 657}
+{"wall": 1795903474.658, "event": "put", "seq": 657, "kind": "live", "status": 201, "ms": 64, "bytes": 101327}
+{"wall": 1795903476.589, "event": "captured", "seq": 658}
+{"wall": 1795903476.672, "event": "put", "seq": 658, "kind": "live", "status": 201, "ms": 82, "bytes": 100543}
+{"wall": 1795903478.585, "event": "captured", "seq": 659}
+{"wall": 1795903478.648, "event": "put", "seq": 659, "kind": "live", "status": 201, "ms": 63, "bytes": 101320}
+{"wall": 1795903480.602, "event": "captured", "seq": 660}
+{"wall": 1795903482.597, "event": "captured", "seq": 661}
+{"wall": 1795903482.665, "event": "put", "seq": 660, "kind": "live", "status": 201, "ms": 67, "bytes": 99532}
+{"wall": 1795903482.678, "event": "put", "seq": 661, "kind": "live", "status": 201, "ms": 80, "bytes": 100426}
+{"wall": 1795903482.682, "event": "put", "seq": 661, "kind": "duplicate", "status": 200, "ms": 4, "bytes": 100426}
+{"wall": 1795903484.593, "event": "captured", "seq": 662}
+{"wall": 1795903484.658, "event": "put", "seq": 662, "kind": "live", "status": 201, "ms": 65, "bytes": 102358}
+{"wall": 1795903486.589, "event": "captured", "seq": 663}
+{"wall": 1795903486.653, "event": "put", "seq": 663, "kind": "live", "status": 201, "ms": 64, "bytes": 100462}
+{"wall": 1795903488.586, "event": "captured", "seq": 664}
+{"wall": 1795903488.652, "event": "put", "seq": 664, "kind": "live", "status": 201, "ms": 65, "bytes": 102075}
+{"wall": 1795903490.602, "event": "captured", "seq": 665}
+{"wall": 1795903490.669, "event": "put", "seq": 665, "kind": "live", "status": 201, "ms": 66, "bytes": 98930}
+{"wall": 1795903492.6, "event": "captured", "seq": 666}
+{"wall": 1795903492.662, "event": "put", "seq": 666, "kind": "live", "status": 201, "ms": 62, "bytes": 100798}
+{"wall": 1795903494.598, "event": "captured", "seq": 667}
+{"wall": 1795903494.666, "event": "put", "seq": 667, "kind": "live", "status": 201, "ms": 67, "bytes": 101112}
+{"wall": 1795903496.594, "event": "captured", "seq": 668}
+{"wall": 1795903496.657, "event": "put", "seq": 668, "kind": "live", "status": 201, "ms": 62, "bytes": 100565}
+{"wall": 1795903498.591, "event": "captured", "seq": 669}
+{"wall": 1795903498.673, "event": "put", "seq": 669, "kind": "live", "status": 201, "ms": 81, "bytes": 100987}
+{"wall": 1795903500.588, "event": "captured", "seq": 670}
+{"wall": 1795903500.669, "event": "put", "seq": 670, "kind": "live", "status": 201, "ms": 81, "bytes": 99586}
+{"wall": 1795903502.584, "event": "captured", "seq": 671}
+{"wall": 1795903502.666, "event": "put", "seq": 671, "kind": "live", "status": 201, "ms": 82, "bytes": 100102}
+{"wall": 1795903504.598, "event": "captured", "seq": 672}
+{"wall": 1795903504.685, "event": "put", "seq": 672, "kind": "live", "status": 201, "ms": 87, "bytes": 101665}
+{"wall": 1795903506.595, "event": "captured", "seq": 673}
+{"wall": 1795903508.59, "event": "captured", "seq": 674}
+{"wall": 1795903508.659, "event": "put", "seq": 674, "kind": "live", "status": 201, "ms": 69, "bytes": 101508}
+{"wall": 1795903508.66, "event": "put", "seq": 673, "kind": "live", "status": 201, "ms": 69, "bytes": 101140}
+{"wall": 1795903510.586, "event": "captured", "seq": 675}
+{"wall": 1795903510.665, "event": "put", "seq": 675, "kind": "live", "status": 201, "ms": 79, "bytes": 99026}
+{"wall": 1795903512.602, "event": "captured", "seq": 676}
+{"wall": 1795903512.665, "event": "put", "seq": 676, "kind": "live", "status": 201, "ms": 63, "bytes": 100939}
+{"wall": 1795903514.596, "event": "captured", "seq": 677}
+{"wall": 1795903514.66, "event": "put", "seq": 677, "kind": "live", "status": 201, "ms": 64, "bytes": 101440}
+{"wall": 1795903516.59, "event": "captured", "seq": 678}
+{"wall": 1795903516.654, "event": "put", "seq": 678, "kind": "live", "status": 201, "ms": 63, "bytes": 100802}
+{"wall": 1795903518.586, "event": "captured", "seq": 679}
+{"wall": 1795903518.667, "event": "put", "seq": 679, "kind": "live", "status": 201, "ms": 81, "bytes": 100985}
+{"wall": 1795903520.603, "event": "captured", "seq": 680}
+{"wall": 1795903520.682, "event": "put", "seq": 680, "kind": "live", "status": 201, "ms": 79, "bytes": 99445}
+{"wall": 1795903522.599, "event": "captured", "seq": 681}
+{"wall": 1795903522.684, "event": "put", "seq": 681, "kind": "live", "status": 201, "ms": 84, "bytes": 100146}
+{"wall": 1795903524.595, "event": "captured", "seq": 682}
+{"wall": 1795903524.66, "event": "put", "seq": 682, "kind": "live", "status": 201, "ms": 64, "bytes": 101408}
+{"wall": 1795903526.59, "event": "captured", "seq": 683}
+{"wall": 1795903526.676, "event": "put", "seq": 683, "kind": "live", "status": 201, "ms": 85, "bytes": 100481}
+{"wall": 1795903528.586, "event": "captured", "seq": 684}
+{"wall": 1795903528.647, "event": "put", "seq": 684, "kind": "live", "status": 201, "ms": 61, "bytes": 101493}
+{"wall": 1795903530.601, "event": "captured", "seq": 685}
+{"wall": 1795903530.675, "event": "put", "seq": 685, "kind": "live", "status": 201, "ms": 73, "bytes": 98633}
+{"wall": 1795903532.598, "event": "captured", "seq": 686}
+{"wall": 1795903532.661, "event": "put", "seq": 686, "kind": "live", "status": 201, "ms": 62, "bytes": 99806}
+{"wall": 1795903534.592, "event": "captured", "seq": 687}
+{"wall": 1795903534.652, "event": "put", "seq": 687, "kind": "live", "status": 201, "ms": 59, "bytes": 101193}
+{"wall": 1795903536.591, "event": "captured", "seq": 688}
+{"wall": 1795903536.654, "event": "put", "seq": 688, "kind": "live", "status": 201, "ms": 63, "bytes": 100755}
+{"wall": 1795903538.589, "event": "captured", "seq": 689}
+{"wall": 1795903538.653, "event": "put", "seq": 689, "kind": "live", "status": 201, "ms": 64, "bytes": 101471}
+{"wall": 1795903538.674, "event": "put", "seq": 689, "kind": "duplicate", "status": 200, "ms": 4, "bytes": 101471}
+{"wall": 1795903540.585, "event": "captured", "seq": 690}
+{"wall": 1795903540.654, "event": "put", "seq": 690, "kind": "live", "status": 201, "ms": 69, "bytes": 99027}
+{"wall": 1795903542.599, "event": "captured", "seq": 691}
+{"wall": 1795903542.673, "event": "put", "seq": 691, "kind": "live", "status": 201, "ms": 74, "bytes": 99909}
+{"wall": 1795903544.593, "event": "captured", "seq": 692}
+{"wall": 1795903544.653, "event": "put", "seq": 692, "kind": "live", "status": 201, "ms": 59, "bytes": 101608}
+{"wall": 1795903546.588, "event": "captured", "seq": 693}
+{"wall": 1795903546.667, "event": "put", "seq": 693, "kind": "live", "status": 201, "ms": 79, "bytes": 100995}
+{"wall": 1795903548.601, "event": "captured", "seq": 694}
+{"wall": 1795903548.667, "event": "put", "seq": 694, "kind": "live", "status": 201, "ms": 66, "bytes": 101649}
+{"wall": 1795903550.595, "event": "captured", "seq": 695}
+{"wall": 1795903550.678, "event": "put", "seq": 695, "kind": "live", "status": 201, "ms": 82, "bytes": 98537}
+{"wall": 1795903552.591, "event": "captured", "seq": 696}
+{"wall": 1795903552.678, "event": "put", "seq": 696, "kind": "live", "status": 201, "ms": 86, "bytes": 100729}
+{"wall": 1795903554.586, "event": "captured", "seq": 697}
+{"wall": 1795903554.647, "event": "put", "seq": 697, "kind": "live", "status": 201, "ms": 60, "bytes": 101170}
+{"wall": 1795903556.602, "event": "captured", "seq": 698}
+{"wall": 1795903556.665, "event": "put", "seq": 698, "kind": "live", "status": 201, "ms": 62, "bytes": 100708}
+{"wall": 1795903558.597, "event": "captured", "seq": 699}
+{"wall": 1795903558.671, "event": "put", "seq": 699, "kind": "live", "status": 201, "ms": 74, "bytes": 101038}
+{"wall": 1795903560.594, "event": "captured", "seq": 700}
+{"wall": 1795903560.666, "event": "put", "seq": 700, "kind": "live", "status": 201, "ms": 72, "bytes": 99148}
+{"wall": 1795903562.591, "event": "captured", "seq": 701}
+{"wall": 1795903562.671, "event": "put", "seq": 701, "kind": "live", "status": 201, "ms": 79, "bytes": 100166}
+{"wall": 1795903564.588, "event": "captured", "seq": 702}
+{"wall": 1795903564.668, "event": "put", "seq": 702, "kind": "live", "status": 201, "ms": 79, "bytes": 101334}
+{"wall": 1795903566.586, "event": "captured", "seq": 703}
+{"wall": 1795903566.653, "event": "put", "seq": 703, "kind": "live", "status": 201, "ms": 67, "bytes": 100113}
+{"wall": 1795903568.583, "event": "captured", "seq": 704}
+{"wall": 1795903568.657, "event": "put", "seq": 704, "kind": "live", "status": 201, "ms": 73, "bytes": 101694}
+{"wall": 1795903570.602, "event": "captured", "seq": 705}
+{"wall": 1795903570.682, "event": "put", "seq": 705, "kind": "live", "status": 201, "ms": 79, "bytes": 99513}
+{"wall": 1795903572.598, "event": "captured", "seq": 706}
+{"wall": 1795903572.679, "event": "put", "seq": 706, "kind": "live", "status": 201, "ms": 80, "bytes": 101016}
+{"wall": 1795903574.594, "event": "captured", "seq": 707}
+{"wall": 1795903574.659, "event": "put", "seq": 707, "kind": "live", "status": 201, "ms": 65, "bytes": 101356}
+{"wall": 1795903576.588, "event": "captured", "seq": 708}
+{"wall": 1795903576.669, "event": "put", "seq": 708, "kind": "live", "status": 201, "ms": 80, "bytes": 100607}
+{"wall": 1795903578.585, "event": "captured", "seq": 709}
+{"wall": 1795903578.651, "event": "put", "seq": 709, "kind": "live", "status": 201, "ms": 64, "bytes": 101829}
+{"wall": 1795903580.602, "event": "captured", "seq": 710}
+{"wall": 1795903580.668, "event": "put", "seq": 710, "kind": "live", "status": 201, "ms": 65, "bytes": 99424}
+{"wall": 1795903582.599, "event": "captured", "seq": 711}
+{"wall": 1795903582.677, "event": "put", "seq": 711, "kind": "live", "status": 201, "ms": 78, "bytes": 100088}
+{"wall": 1795903584.595, "event": "captured", "seq": 712}
+{"wall": 1795903584.667, "event": "put", "seq": 712, "kind": "live", "status": 201, "ms": 72, "bytes": 102164}
+{"wall": 1795903586.591, "event": "captured", "seq": 713}
+{"wall": 1795903586.66, "event": "put", "seq": 713, "kind": "live", "status": 201, "ms": 68, "bytes": 100604}
+{"wall": 1795903588.588, "event": "captured", "seq": 714}
+{"wall": 1795903588.673, "event": "put", "seq": 714, "kind": "live", "status": 201, "ms": 85, "bytes": 101727}
+{"wall": 1795903590.585, "event": "captured", "seq": 715}
+{"wall": 1795903590.655, "event": "put", "seq": 715, "kind": "live", "status": 201, "ms": 70, "bytes": 98992}
+{"wall": 1795903592.601, "event": "captured", "seq": 716}
+{"wall": 1795903592.675, "event": "put", "seq": 716, "kind": "live", "status": 201, "ms": 73, "bytes": 100893}
+{"wall": 1795903594.598, "event": "captured", "seq": 717}
+{"wall": 1795903594.667, "event": "put", "seq": 717, "kind": "live", "status": 201, "ms": 69, "bytes": 101778}
+{"wall": 1795903596.594, "event": "captured", "seq": 718}
+{"wall": 1795903596.677, "event": "put", "seq": 718, "kind": "live", "status": 201, "ms": 82, "bytes": 100707}
+{"wall": 1795903598.59, "event": "captured", "seq": 719}
+{"wall": 1795903598.654, "event": "put", "seq": 719, "kind": "live", "status": 201, "ms": 63, "bytes": 101201}
+{"wall": 1795903600.586, "event": "captured", "seq": 720}
+{"wall": 1795903600.647, "event": "put", "seq": 720, "kind": "live", "status": 201, "ms": 61, "bytes": 99229}
+{"wall": 1795903602.583, "event": "captured", "seq": 721}
+{"wall": 1795903602.653, "event": "put", "seq": 721, "kind": "live", "status": 201, "ms": 69, "bytes": 100560}
+{"wall": 1795903604.599, "event": "captured", "seq": 722}
+{"wall": 1795903604.675, "event": "put", "seq": 722, "kind": "live", "status": 201, "ms": 76, "bytes": 101979}
+{"wall": 1795903606.594, "event": "captured", "seq": 723}
+{"wall": 1795903606.678, "event": "put", "seq": 723, "kind": "live", "status": 201, "ms": 84, "bytes": 100524}
+{"wall": 1795903608.591, "event": "captured", "seq": 724}
+{"wall": 1795903608.656, "event": "put", "seq": 724, "kind": "live", "status": 201, "ms": 65, "bytes": 101519}
+{"wall": 1795903610.587, "event": "captured", "seq": 725}
+{"wall": 1795903610.671, "event": "put", "seq": 725, "kind": "live", "status": 201, "ms": 84, "bytes": 99102}
+{"wall": 1795903612.603, "event": "captured", "seq": 726}
+{"wall": 1795903612.672, "event": "put", "seq": 726, "kind": "live", "status": 201, "ms": 69, "bytes": 100001}
+{"wall": 1795903614.599, "event": "captured", "seq": 727}
+{"wall": 1795903616.596, "event": "captured", "seq": 728}
+{"wall": 1795903616.662, "event": "put", "seq": 728, "kind": "live", "status": 201, "ms": 65, "bytes": 100703}
+{"wall": 1795903616.662, "event": "put", "seq": 727, "kind": "live", "status": 201, "ms": 65, "bytes": 101260}
+{"wall": 1795903618.592, "event": "captured", "seq": 729}
+{"wall": 1795903618.672, "event": "put", "seq": 729, "kind": "live", "status": 201, "ms": 79, "bytes": 100988}
+{"wall": 1795903620.592, "event": "captured", "seq": 730}
+{"wall": 1795903620.654, "event": "put", "seq": 730, "kind": "live", "status": 201, "ms": 61, "bytes": 99417}
+{"wall": 1795903620.676, "event": "put", "seq": 730, "kind": "duplicate", "status": 200, "ms": 3, "bytes": 99417}
+{"wall": 1795903622.59, "event": "captured", "seq": 731}
+{"wall": 1795903622.666, "event": "put", "seq": 731, "kind": "live", "status": 201, "ms": 76, "bytes": 99965}
+{"wall": 1795903624.588, "event": "captured", "seq": 732}
+{"wall": 1795903626.584, "event": "captured", "seq": 733}
+{"wall": 1795903626.652, "event": "put", "seq": 732, "kind": "live", "status": 201, "ms": 66, "bytes": 101352}
+{"wall": 1795903626.656, "event": "put", "seq": 733, "kind": "live", "status": 201, "ms": 72, "bytes": 100647}
+{"wall": 1795903628.6, "event": "captured", "seq": 734}
+{"wall": 1795903628.667, "event": "put", "seq": 734, "kind": "live", "status": 201, "ms": 67, "bytes": 101291}
+{"wall": 1795903630.597, "event": "captured", "seq": 735}
+{"wall": 1795903632.594, "event": "captured", "seq": 736}
+{"wall": 1795903632.658, "event": "put", "seq": 735, "kind": "live", "status": 201, "ms": 63, "bytes": 98449}
+{"wall": 1795903632.68, "event": "put", "seq": 736, "kind": "live", "status": 201, "ms": 85, "bytes": 100483}
+{"wall": 1795903634.59, "event": "captured", "seq": 737}
+{"wall": 1795903634.658, "event": "put", "seq": 737, "kind": "live", "status": 201, "ms": 67, "bytes": 101384}
+{"wall": 1795903636.587, "event": "captured", "seq": 738}
+{"wall": 1795903638.603, "event": "captured", "seq": 739}
+{"wall": 1795903638.67, "event": "put", "seq": 738, "kind": "live", "status": 201, "ms": 67, "bytes": 100444}
+{"wall": 1795903638.692, "event": "put", "seq": 739, "kind": "live", "status": 201, "ms": 89, "bytes": 100806}
+{"wall": 1795903640.599, "event": "captured", "seq": 740}
+{"wall": 1795903640.675, "event": "put", "seq": 740, "kind": "live", "status": 201, "ms": 75, "bytes": 98861}
+{"wall": 1795903642.585, "event": "captured", "seq": 741}
+{"wall": 1795903642.648, "event": "put", "seq": 741, "kind": "live", "status": 201, "ms": 63, "bytes": 99752}
+{"wall": 1795903644.601, "event": "captured", "seq": 742}
+{"wall": 1795903644.667, "event": "put", "seq": 742, "kind": "live", "status": 201, "ms": 65, "bytes": 101350}
+{"wall": 1795903646.6, "event": "captured", "seq": 743}
+{"wall": 1795903646.68, "event": "put", "seq": 743, "kind": "live", "status": 201, "ms": 80, "bytes": 100247}
+{"wall": 1795903648.597, "event": "captured", "seq": 744}
+{"wall": 1795903648.671, "event": "put", "seq": 744, "kind": "live", "status": 201, "ms": 74, "bytes": 101579}
+{"wall": 1795903650.593, "event": "captured", "seq": 745}
+{"wall": 1795903650.659, "event": "put", "seq": 745, "kind": "live", "status": 201, "ms": 66, "bytes": 99112}
+{"wall": 1795903652.59, "event": "captured", "seq": 746}
+{"wall": 1795903652.666, "event": "put", "seq": 746, "kind": "live", "status": 201, "ms": 75, "bytes": 100509}
+{"wall": 1795903654.587, "event": "captured", "seq": 747}
+{"wall": 1795903654.666, "event": "put", "seq": 747, "kind": "live", "status": 201, "ms": 79, "bytes": 101108}
+{"wall": 1795903656.587, "event": "captured", "seq": 748}
+{"wall": 1795903656.67, "event": "put", "seq": 748, "kind": "live", "status": 201, "ms": 83, "bytes": 100391}
+{"wall": 1795903658.584, "event": "captured", "seq": 749}
+{"wall": 1795903658.672, "event": "put", "seq": 749, "kind": "live", "status": 201, "ms": 88, "bytes": 101524}
+{"wall": 1795903660.602, "event": "captured", "seq": 750}
+{"wall": 1795903660.68, "event": "put", "seq": 750, "kind": "live", "status": 201, "ms": 78, "bytes": 99154}
+{"wall": 1795903662.601, "event": "captured", "seq": 751}
+{"wall": 1795903662.664, "event": "put", "seq": 751, "kind": "live", "status": 201, "ms": 62, "bytes": 99892}
+{"wall": 1795903664.598, "event": "captured", "seq": 752}
+{"wall": 1795903664.663, "event": "put", "seq": 752, "kind": "live", "status": 201, "ms": 65, "bytes": 101189}
+{"wall": 1795903666.595, "event": "captured", "seq": 753}
+{"wall": 1795903666.663, "event": "put", "seq": 753, "kind": "live", "status": 201, "ms": 68, "bytes": 100628}
+{"wall": 1795903668.59, "event": "captured", "seq": 754}
+{"wall": 1795903668.651, "event": "put", "seq": 754, "kind": "live", "status": 201, "ms": 61, "bytes": 101661}
+{"wall": 1795903670.587, "event": "captured", "seq": 755}
+{"wall": 1795903670.668, "event": "put", "seq": 755, "kind": "live", "status": 201, "ms": 81, "bytes": 98776}
+{"wall": 1795903670.672, "event": "put", "seq": 755, "kind": "duplicate", "status": 200, "ms": 3, "bytes": 98776}
+{"wall": 1795903672.584, "event": "captured", "seq": 756}
+{"wall": 1795903672.644, "event": "put", "seq": 756, "kind": "live", "status": 201, "ms": 60, "bytes": 100770}
+{"wall": 1795903674.6, "event": "captured", "seq": 757}
+{"wall": 1795903674.68, "event": "put", "seq": 757, "kind": "live", "status": 201, "ms": 79, "bytes": 101127}
+{"wall": 1795903676.595, "event": "captured", "seq": 758}
+{"wall": 1795903676.677, "event": "put", "seq": 758, "kind": "live", "status": 201, "ms": 81, "bytes": 100229}
+{"wall": 1795903678.591, "event": "captured", "seq": 759}
+{"wall": 1795903678.668, "event": "put", "seq": 759, "kind": "live", "status": 201, "ms": 77, "bytes": 100864}
+{"wall": 1795903680.586, "event": "captured", "seq": 760}
+{"wall": 1795903680.659, "event": "put", "seq": 760, "kind": "live", "status": 201, "ms": 72, "bytes": 99379}
+{"wall": 1795903682.601, "event": "captured", "seq": 761}
+{"wall": 1795903682.664, "event": "put", "seq": 761, "kind": "live", "status": 201, "ms": 63, "bytes": 100045}
+{"wall": 1795903684.598, "event": "captured", "seq": 762}
+{"wall": 1795903684.661, "event": "put", "seq": 762, "kind": "live", "status": 201, "ms": 63, "bytes": 102031}
+{"wall": 1795903686.595, "event": "captured", "seq": 763}
+{"wall": 1795903686.679, "event": "put", "seq": 763, "kind": "live", "status": 201, "ms": 83, "bytes": 100259}
+{"wall": 1795903688.594, "event": "captured", "seq": 764}
+{"wall": 1795903688.66, "event": "put", "seq": 764, "kind": "live", "status": 201, "ms": 65, "bytes": 101645}
+{"wall": 1795903690.592, "event": "captured", "seq": 765}
+{"wall": 1795903690.669, "event": "put", "seq": 765, "kind": "live", "status": 201, "ms": 77, "bytes": 99297}
+{"wall": 1795903692.59, "event": "captured", "seq": 766}
+{"wall": 1795903692.654, "event": "put", "seq": 766, "kind": "live", "status": 201, "ms": 63, "bytes": 100391}
+{"wall": 1795903694.586, "event": "captured", "seq": 767}
+{"wall": 1795903694.655, "event": "put", "seq": 767, "kind": "live", "status": 201, "ms": 69, "bytes": 101250}
+{"wall": 1795903696.601, "event": "captured", "seq": 768}
+{"wall": 1795903696.683, "event": "put", "seq": 768, "kind": "live", "status": 201, "ms": 81, "bytes": 100789}
+{"wall": 1795903698.602, "event": "captured", "seq": 769}
+{"wall": 1795903698.669, "event": "put", "seq": 769, "kind": "live", "status": 201, "ms": 66, "bytes": 101405}
+{"wall": 1795903700.6, "event": "captured", "seq": 770}
+{"wall": 1795903700.667, "event": "put", "seq": 770, "kind": "live", "status": 201, "ms": 67, "bytes": 99214}
+{"wall": 1795903702.597, "event": "captured", "seq": 771}
+{"wall": 1795903702.684, "event": "put", "seq": 771, "kind": "live", "status": 201, "ms": 87, "bytes": 100164}
+{"wall": 1795903704.593, "event": "captured", "seq": 772}
+{"wall": 1795903704.652, "event": "put", "seq": 772, "kind": "live", "status": 201, "ms": 59, "bytes": 101565}
+{"wall": 1795903706.588, "event": "captured", "seq": 773}
+{"wall": 1795903706.658, "event": "put", "seq": 773, "kind": "live", "status": 201, "ms": 70, "bytes": 100879}
+{"wall": 1795903708.584, "event": "captured", "seq": 774}
+{"wall": 1795903708.644, "event": "put", "seq": 774, "kind": "live", "status": 201, "ms": 60, "bytes": 101452}
+{"wall": 1795903710.601, "event": "captured", "seq": 775}
+{"wall": 1795903710.686, "event": "put", "seq": 775, "kind": "live", "status": 201, "ms": 84, "bytes": 99014}
+{"wall": 1795903712.597, "event": "captured", "seq": 776}
+{"wall": 1795903712.658, "event": "put", "seq": 776, "kind": "live", "status": 201, "ms": 60, "bytes": 100781}
+{"wall": 1795903714.593, "event": "captured", "seq": 777}
+{"wall": 1795903714.672, "event": "put", "seq": 777, "kind": "live", "status": 201, "ms": 79, "bytes": 101647}
+{"wall": 1795903716.589, "event": "captured", "seq": 778}
+{"wall": 1795903718.603, "event": "captured", "seq": 779}
+{"wall": 1795903718.666, "event": "put", "seq": 779, "kind": "live", "status": 201, "ms": 63, "bytes": 101096}
+{"wall": 1795903718.666, "event": "put", "seq": 778, "kind": "live", "status": 201, "ms": 63, "bytes": 100822}
+{"wall": 1795903720.597, "event": "captured", "seq": 780}
+{"wall": 1795903720.662, "event": "put", "seq": 780, "kind": "live", "status": 201, "ms": 64, "bytes": 99185}
+{"wall": 1795903720.682, "event": "put", "seq": 780, "kind": "duplicate", "status": 200, "ms": 4, "bytes": 99185}
+{"wall": 1795903722.592, "event": "captured", "seq": 781}
+{"wall": 1795903722.654, "event": "put", "seq": 781, "kind": "live", "status": 201, "ms": 61, "bytes": 100252}
+{"wall": 1795903724.587, "event": "captured", "seq": 782}
+{"wall": 1795903724.65, "event": "put", "seq": 782, "kind": "live", "status": 201, "ms": 63, "bytes": 101569}
+{"wall": 1795903726.601, "event": "captured", "seq": 783}
+{"wall": 1795903726.682, "event": "put", "seq": 783, "kind": "live", "status": 201, "ms": 80, "bytes": 100795}
+{"wall": 1795903728.595, "event": "captured", "seq": 784}
+{"wall": 1795903728.658, "event": "put", "seq": 784, "kind": "live", "status": 201, "ms": 62, "bytes": 101780}
+{"wall": 1795903730.59, "event": "captured", "seq": 785}
+{"wall": 1795903730.661, "event": "put", "seq": 785, "kind": "live", "status": 201, "ms": 70, "bytes": 98504}
+{"wall": 1795903732.586, "event": "captured", "seq": 786}
+{"wall": 1795903732.664, "event": "put", "seq": 786, "kind": "live", "status": 201, "ms": 77, "bytes": 100279}
+{"wall": 1795903734.602, "event": "captured", "seq": 787}
+{"wall": 1795903734.662, "event": "put", "seq": 787, "kind": "live", "status": 201, "ms": 59, "bytes": 101252}
+{"wall": 1795903736.597, "event": "captured", "seq": 788}
+{"wall": 1795903736.66, "event": "put", "seq": 788, "kind": "live", "status": 201, "ms": 63, "bytes": 100892}
+{"wall": 1795903738.59, "event": "captured", "seq": 789}
+{"wall": 1795903738.651, "event": "put", "seq": 789, "kind": "live", "status": 201, "ms": 60, "bytes": 101179}
+{"wall": 1795903740.584, "event": "captured", "seq": 790}
+{"wall": 1795903740.658, "event": "put", "seq": 790, "kind": "live", "status": 201, "ms": 73, "bytes": 99088}
+{"wall": 1795903742.598, "event": "captured", "seq": 791}
+{"wall": 1795903742.678, "event": "put", "seq": 791, "kind": "live", "status": 201, "ms": 79, "bytes": 99777}
+{"wall": 1795903744.593, "event": "captured", "seq": 792}
+{"wall": 1795903744.675, "event": "put", "seq": 792, "kind": "live", "status": 201, "ms": 82, "bytes": 101379}
+{"wall": 1795903746.589, "event": "captured", "seq": 793}
+{"wall": 1795903746.653, "event": "put", "seq": 793, "kind": "live", "status": 201, "ms": 64, "bytes": 100334}
+{"wall": 1795903748.6, "event": "captured", "seq": 794}
+{"wall": 1795903750.594, "event": "captured", "seq": 795}
+{"wall": 1795903750.67, "event": "put", "seq": 795, "kind": "live", "status": 201, "ms": 76, "bytes": 98824}
+{"wall": 1795903750.675, "event": "put", "seq": 794, "kind": "live", "status": 201, "ms": 80, "bytes": 101654}
+{"wall": 1795903752.589, "event": "captured", "seq": 796}
+{"wall": 1795903752.667, "event": "put", "seq": 796, "kind": "live", "status": 201, "ms": 77, "bytes": 101014}
+{"wall": 1795903754.602, "event": "captured", "seq": 797}
+{"wall": 1795903754.669, "event": "put", "seq": 797, "kind": "live", "status": 201, "ms": 67, "bytes": 101434}
+{"wall": 1795903756.596, "event": "captured", "seq": 798}
+{"wall": 1795903756.657, "event": "put", "seq": 798, "kind": "live", "status": 201, "ms": 61, "bytes": 100712}
+{"wall": 1795903758.591, "event": "captured", "seq": 799}
+{"wall": 1795903758.658, "event": "put", "seq": 799, "kind": "live", "status": 201, "ms": 66, "bytes": 101433}
+{"wall": 1795903760.586, "event": "captured", "seq": 800}
+{"wall": 1795903760.65, "event": "put", "seq": 800, "kind": "live", "status": 201, "ms": 64, "bytes": 99405}
+{"wall": 1795903762.599, "event": "captured", "seq": 801}
+{"wall": 1795903762.67, "event": "put", "seq": 801, "kind": "live", "status": 201, "ms": 71, "bytes": 100322}
+{"wall": 1795903764.593, "event": "captured", "seq": 802}
+{"wall": 1795903764.663, "event": "put", "seq": 802, "kind": "live", "status": 201, "ms": 70, "bytes": 101455}
+{"wall": 1795903766.587, "event": "captured", "seq": 803}
+{"wall": 1795903766.664, "event": "put", "seq": 803, "kind": "live", "status": 201, "ms": 76, "bytes": 100176}
+{"wall": 1795903768.601, "event": "captured", "seq": 804}
+{"wall": 1795903768.668, "event": "put", "seq": 804, "kind": "live", "status": 201, "ms": 66, "bytes": 101611}
+{"wall": 1795903770.597, "event": "captured", "seq": 805}
+{"wall": 1795903770.659, "event": "put", "seq": 805, "kind": "live", "status": 201, "ms": 61, "bytes": 99390}
+{"wall": 1795903772.596, "event": "captured", "seq": 806}
+{"wall": 1795903772.659, "event": "put", "seq": 806, "kind": "live", "status": 201, "ms": 62, "bytes": 100557}
+{"wall": 1795903774.59, "event": "captured", "seq": 807}
+{"wall": 1795903774.662, "event": "put", "seq": 807, "kind": "live", "status": 201, "ms": 72, "bytes": 101255}
+{"wall": 1795903776.584, "event": "captured", "seq": 808}
+{"wall": 1795903776.646, "event": "put", "seq": 808, "kind": "live", "status": 201, "ms": 62, "bytes": 100433}
+{"wall": 1795903778.598, "event": "captured", "seq": 809}
+{"wall": 1795903778.66, "event": "put", "seq": 809, "kind": "live", "status": 201, "ms": 62, "bytes": 101409}
+{"wall": 1795903778.682, "event": "put", "seq": 809, "kind": "duplicate", "status": 200, "ms": 3, "bytes": 101409}
+{"wall": 1795903780.592, "event": "captured", "seq": 810}
+{"wall": 1795903780.659, "event": "put", "seq": 810, "kind": "live", "status": 201, "ms": 66, "bytes": 99602}
+{"wall": 1795903782.589, "event": "captured", "seq": 811}
+{"wall": 1795903782.649, "event": "put", "seq": 811, "kind": "live", "status": 201, "ms": 59, "bytes": 100147}
+{"wall": 1795903784.586, "event": "captured", "seq": 812}
+{"wall": 1795903784.649, "event": "put", "seq": 812, "kind": "live", "status": 201, "ms": 63, "bytes": 102151}
+{"wall": 1795903786.601, "event": "captured", "seq": 813}
+{"wall": 1795903786.676, "event": "put", "seq": 813, "kind": "live", "status": 201, "ms": 74, "bytes": 100584}
+{"wall": 1795903788.597, "event": "captured", "seq": 814}
+{"wall": 1795903788.659, "event": "put", "seq": 814, "kind": "live", "status": 201, "ms": 62, "bytes": 101555}
+{"wall": 1795903790.592, "event": "captured", "seq": 815}
+{"wall": 1795903790.657, "event": "put", "seq": 815, "kind": "live", "status": 201, "ms": 65, "bytes": 98823}
+{"wall": 1795903792.587, "event": "captured", "seq": 816}
+{"wall": 1795903792.648, "event": "put", "seq": 816, "kind": "live", "status": 201, "ms": 61, "bytes": 100802}
+{"wall": 1795903794.602, "event": "captured", "seq": 817}
+{"wall": 1795903794.665, "event": "put", "seq": 817, "kind": "live", "status": 201, "ms": 63, "bytes": 101506}
+{"wall": 1795903796.597, "event": "captured", "seq": 818}
+{"wall": 1795903796.66, "event": "put", "seq": 818, "kind": "live", "status": 201, "ms": 63, "bytes": 100400}
+{"wall": 1795903798.598, "event": "captured", "seq": 819}
+{"wall": 1795903798.678, "event": "put", "seq": 819, "kind": "live", "status": 201, "ms": 80, "bytes": 100887}
+{"wall": 1795903800.597, "event": "captured", "seq": 820}
+{"wall": 1795903800.664, "event": "put", "seq": 820, "kind": "live", "status": 201, "ms": 66, "bytes": 99147}
+{"wall": 1795903802.592, "event": "captured", "seq": 821}
+{"wall": 1795903802.657, "event": "put", "seq": 821, "kind": "live", "status": 201, "ms": 65, "bytes": 100075}
+{"wall": 1795903804.589, "event": "captured", "seq": 822}
+{"wall": 1795903804.665, "event": "put", "seq": 822, "kind": "live", "status": 201, "ms": 75, "bytes": 101498}
+{"wall": 1795903806.585, "event": "captured", "seq": 823}
+{"wall": 1795903806.658, "event": "put", "seq": 823, "kind": "live", "status": 201, "ms": 72, "bytes": 100130}
+{"wall": 1795903808.599, "event": "captured", "seq": 824}
+{"wall": 1795903808.664, "event": "put", "seq": 824, "kind": "live", "status": 201, "ms": 64, "bytes": 101625}
+{"wall": 1795903810.601, "event": "captured", "seq": 825}
+{"wall": 1795903810.685, "event": "put", "seq": 825, "kind": "live", "status": 201, "ms": 83, "bytes": 99014}
+{"wall": 1795903812.597, "event": "captured", "seq": 826}
+{"wall": 1795903812.662, "event": "put", "seq": 826, "kind": "live", "status": 201, "ms": 66, "bytes": 100124}
+{"wall": 1795903814.593, "event": "captured", "seq": 827}
+{"wall": 1795903814.679, "event": "put", "seq": 827, "kind": "live", "status": 201, "ms": 86, "bytes": 101293}
+{"wall": 1795903816.589, "event": "captured", "seq": 828}
+{"wall": 1795903816.665, "event": "put", "seq": 828, "kind": "live", "status": 201, "ms": 75, "bytes": 100820}
+{"wall": 1795903818.584, "event": "captured", "seq": 829}
+{"wall": 1795903820.599, "event": "captured", "seq": 830}
+{"wall": 1795903820.68, "event": "put", "seq": 830, "kind": "live", "status": 201, "ms": 81, "bytes": 99086}
+{"wall": 1795903820.683, "event": "put", "seq": 829, "kind": "live", "status": 201, "ms": 83, "bytes": 101776}
+{"wall": 1795903822.595, "event": "captured", "seq": 831}
+{"wall": 1795903822.666, "event": "put", "seq": 831, "kind": "live", "status": 201, "ms": 70, "bytes": 99885}
+{"wall": 1795903824.59, "event": "captured", "seq": 832}
+{"wall": 1795903824.666, "event": "put", "seq": 832, "kind": "live", "status": 201, "ms": 76, "bytes": 101455}
+{"wall": 1795903826.585, "event": "captured", "seq": 833}
+{"wall": 1795903826.656, "event": "put", "seq": 833, "kind": "live", "status": 201, "ms": 71, "bytes": 101265}
+{"wall": 1795903828.599, "event": "captured", "seq": 834}
+{"wall": 1795903828.662, "event": "put", "seq": 834, "kind": "live", "status": 201, "ms": 62, "bytes": 101450}
+{"wall": 1795903830.595, "event": "captured", "seq": 835}
+{"wall": 1795903830.678, "event": "put", "seq": 835, "kind": "live", "status": 201, "ms": 83, "bytes": 98421}
+{"wall": 1795903832.59, "event": "captured", "seq": 836}
+{"wall": 1795903832.67, "event": "put", "seq": 836, "kind": "live", "status": 201, "ms": 79, "bytes": 100487}
+{"wall": 1795903834.585, "event": "captured", "seq": 837}
+{"wall": 1795903834.667, "event": "put", "seq": 837, "kind": "live", "status": 201, "ms": 82, "bytes": 101291}
+{"wall": 1795903836.602, "event": "captured", "seq": 838}
+{"wall": 1795903836.685, "event": "put", "seq": 838, "kind": "live", "status": 201, "ms": 82, "bytes": 100705}
+{"wall": 1795903838.598, "event": "captured", "seq": 839}
+{"wall": 1795903838.678, "event": "put", "seq": 839, "kind": "live", "status": 201, "ms": 79, "bytes": 101342}
+{"wall": 1795903840.595, "event": "captured", "seq": 840}
+{"wall": 1795903840.659, "event": "put", "seq": 840, "kind": "live", "status": 201, "ms": 64, "bytes": 99486}
+{"wall": 1795903842.59, "event": "captured", "seq": 841}
+{"wall": 1795903842.673, "event": "put", "seq": 841, "kind": "live", "status": 201, "ms": 83, "bytes": 100354}
+{"wall": 1795903844.587, "event": "captured", "seq": 842}
+{"wall": 1795903844.668, "event": "put", "seq": 842, "kind": "live", "status": 201, "ms": 80, "bytes": 101651}
+{"wall": 1795903846.584, "event": "captured", "seq": 843}
+{"wall": 1795903846.668, "event": "put", "seq": 843, "kind": "live", "status": 201, "ms": 83, "bytes": 100675}
+{"wall": 1795903848.6, "event": "captured", "seq": 844}
+{"wall": 1795903848.683, "event": "put", "seq": 844, "kind": "live", "status": 201, "ms": 83, "bytes": 101904}
+{"wall": 1795903850.594, "event": "captured", "seq": 845}
+{"wall": 1795903850.675, "event": "put", "seq": 845, "kind": "live", "status": 201, "ms": 80, "bytes": 98763}
+{"wall": 1795903852.589, "event": "captured", "seq": 846}
+{"wall": 1795903852.651, "event": "put", "seq": 846, "kind": "live", "status": 201, "ms": 61, "bytes": 100904}
+{"wall": 1795903854.584, "event": "captured", "seq": 847}
+{"wall": 1795903854.651, "event": "put", "seq": 847, "kind": "live", "status": 201, "ms": 67, "bytes": 101336}
+{"wall": 1795903856.602, "event": "captured", "seq": 848}
+{"wall": 1795903856.666, "event": "put", "seq": 848, "kind": "live", "status": 201, "ms": 64, "bytes": 100661}
+{"wall": 1795903858.596, "event": "captured", "seq": 849}
+{"wall": 1795903858.68, "event": "put", "seq": 849, "kind": "live", "status": 201, "ms": 83, "bytes": 101446}
+{"wall": 1795903860.591, "event": "captured", "seq": 850}
+{"wall": 1795903860.656, "event": "put", "seq": 850, "kind": "live", "status": 201, "ms": 65, "bytes": 99035}
+{"wall": 1795903860.675, "event": "put", "seq": 850, "kind": "duplicate", "status": 200, "ms": 3, "bytes": 99035}
+{"wall": 1795903862.586, "event": "captured", "seq": 851}
+{"wall": 1795903862.65, "event": "put", "seq": 851, "kind": "live", "status": 201, "ms": 63, "bytes": 100067}
+{"wall": 1795903864.599, "event": "captured", "seq": 852}
+{"wall": 1795903864.662, "event": "put", "seq": 852, "kind": "live", "status": 201, "ms": 62, "bytes": 101336}
+{"wall": 1795903866.593, "event": "captured", "seq": 853}
+{"wall": 1795903866.675, "event": "put", "seq": 853, "kind": "live", "status": 201, "ms": 82, "bytes": 100664}
+{"wall": 1795903868.587, "event": "captured", "seq": 854}
+{"wall": 1795903868.666, "event": "put", "seq": 854, "kind": "live", "status": 201, "ms": 79, "bytes": 101404}
+{"wall": 1795903870.602, "event": "captured", "seq": 855}
+{"wall": 1795903870.683, "event": "put", "seq": 855, "kind": "live", "status": 201, "ms": 81, "bytes": 99019}
+{"wall": 1795903872.601, "event": "captured", "seq": 856}
+{"wall": 1795903872.662, "event": "put", "seq": 856, "kind": "live", "status": 201, "ms": 61, "bytes": 101076}
+{"wall": 1795903874.595, "event": "captured", "seq": 857}
+{"wall": 1795903874.679, "event": "put", "seq": 857, "kind": "live", "status": 201, "ms": 83, "bytes": 101316}
+{"wall": 1795903876.59, "event": "captured", "seq": 858}
+{"wall": 1795903876.653, "event": "put", "seq": 858, "kind": "live", "status": 201, "ms": 62, "bytes": 100722}
+{"wall": 1795903878.585, "event": "captured", "seq": 859}
+{"wall": 1795903878.672, "event": "put", "seq": 859, "kind": "live", "status": 201, "ms": 87, "bytes": 101207}
+{"wall": 1795903880.601, "event": "captured", "seq": 860}
+{"wall": 1795903880.69, "event": "put", "seq": 860, "kind": "live", "status": 201, "ms": 89, "bytes": 99156}
+{"wall": 1795903882.598, "event": "captured", "seq": 861}
+{"wall": 1795903882.682, "event": "put", "seq": 861, "kind": "live", "status": 201, "ms": 84, "bytes": 100308}
+{"wall": 1795903884.592, "event": "captured", "seq": 862}
+{"wall": 1795903884.661, "event": "put", "seq": 862, "kind": "live", "status": 201, "ms": 68, "bytes": 102189}
+{"wall": 1795903886.589, "event": "captured", "seq": 863}
+{"wall": 1795903886.671, "event": "put", "seq": 863, "kind": "live", "status": 201, "ms": 82, "bytes": 100285}
+{"wall": 1795903888.584, "event": "captured", "seq": 864}
+{"wall": 1795903888.648, "event": "put", "seq": 864, "kind": "live", "status": 201, "ms": 64, "bytes": 101616}
+{"wall": 1795903890.6, "event": "captured", "seq": 865}
+{"wall": 1795903890.662, "event": "put", "seq": 865, "kind": "live", "status": 201, "ms": 61, "bytes": 99183}
+{"wall": 1795903892.595, "event": "captured", "seq": 866}
+{"wall": 1795903892.662, "event": "put", "seq": 866, "kind": "live", "status": 201, "ms": 66, "bytes": 100896}
+{"wall": 1795903894.591, "event": "captured", "seq": 867}
+{"wall": 1795903894.654, "event": "put", "seq": 867, "kind": "live", "status": 201, "ms": 63, "bytes": 101561}
+{"wall": 1795903896.586, "event": "captured", "seq": 868}
+{"wall": 1795903896.67, "event": "put", "seq": 868, "kind": "live", "status": 201, "ms": 84, "bytes": 100711}
+{"wall": 1795903898.602, "event": "captured", "seq": 869}
+{"wall": 1795903898.667, "event": "put", "seq": 869, "kind": "live", "status": 201, "ms": 65, "bytes": 101547}
+{"wall": 1795903900.597, "event": "captured", "seq": 870}
+{"wall": 1795903900.667, "event": "put", "seq": 870, "kind": "live", "status": 201, "ms": 68, "bytes": 99229}
+{"wall": 1795903900.683, "event": "put", "seq": 870, "kind": "duplicate", "status": 200, "ms": 5, "bytes": 99229}
+{"wall": 1795903902.592, "event": "captured", "seq": 871}
+{"wall": 1795903902.676, "event": "put", "seq": 871, "kind": "live", "status": 201, "ms": 83, "bytes": 100215}
+{"wall": 1795903904.587, "event": "captured", "seq": 872}
+{"wall": 1795903904.658, "event": "put", "seq": 872, "kind": "live", "status": 201, "ms": 70, "bytes": 101779}
+{"wall": 1795903906.601, "event": "captured", "seq": 873}
+{"wall": 1795903906.67, "event": "put", "seq": 873, "kind": "live", "status": 201, "ms": 68, "bytes": 100701}
+{"wall": 1795903908.596, "event": "captured", "seq": 874}
+{"wall": 1795903908.661, "event": "put", "seq": 874, "kind": "live", "status": 201, "ms": 66, "bytes": 101320}
+{"wall": 1795903910.59, "event": "captured", "seq": 875}
+{"wall": 1795903910.659, "event": "put", "seq": 875, "kind": "live", "status": 201, "ms": 68, "bytes": 98846}
+{"wall": 1795903912.584, "event": "captured", "seq": 876}
+{"wall": 1795903912.67, "event": "put", "seq": 876, "kind": "live", "status": 201, "ms": 85, "bytes": 100489}
+{"wall": 1795903914.599, "event": "captured", "seq": 877}
+{"wall": 1795903914.664, "event": "put", "seq": 877, "kind": "live", "status": 201, "ms": 65, "bytes": 101424}
+{"wall": 1795903916.594, "event": "captured", "seq": 878}
+{"wall": 1795903916.663, "event": "put", "seq": 878, "kind": "live", "status": 201, "ms": 68, "bytes": 100563}
+{"wall": 1795903918.59, "event": "captured", "seq": 879}
+{"wall": 1795903918.654, "event": "put", "seq": 879, "kind": "live", "status": 201, "ms": 63, "bytes": 100858}
+{"wall": 1795903920.587, "event": "captured", "seq": 880}
+{"wall": 1795903920.655, "event": "put", "seq": 880, "kind": "live", "status": 201, "ms": 67, "bytes": 99098}
+{"wall": 1795903922.602, "event": "captured", "seq": 881}
+{"wall": 1795903922.661, "event": "put", "seq": 881, "kind": "live", "status": 201, "ms": 58, "bytes": 100267}
+{"wall": 1795903924.596, "event": "captured", "seq": 882}
+{"wall": 1795903924.659, "event": "put", "seq": 882, "kind": "live", "status": 201, "ms": 63, "bytes": 101437}
+{"wall": 1795903926.592, "event": "captured", "seq": 883}
+{"wall": 1795903926.672, "event": "put", "seq": 883, "kind": "live", "status": 201, "ms": 79, "bytes": 100646}
+{"wall": 1795903928.588, "event": "captured", "seq": 884}
+{"wall": 1795903928.666, "event": "put", "seq": 884, "kind": "live", "status": 201, "ms": 77, "bytes": 101873}
+{"wall": 1795903930.583, "event": "captured", "seq": 885}
+{"wall": 1795903930.65, "event": "put", "seq": 885, "kind": "live", "status": 201, "ms": 67, "bytes": 98949}
+{"wall": 1795903932.599, "event": "captured", "seq": 886}
+{"wall": 1795903932.662, "event": "put", "seq": 886, "kind": "live", "status": 201, "ms": 62, "bytes": 100214}
+{"wall": 1795903934.596, "event": "captured", "seq": 887}
+{"wall": 1795903934.684, "event": "put", "seq": 887, "kind": "live", "status": 201, "ms": 88, "bytes": 101188}
+{"wall": 1795903936.594, "event": "captured", "seq": 888}
+{"wall": 1795903936.673, "event": "put", "seq": 888, "kind": "live", "status": 201, "ms": 78, "bytes": 101051}
+{"wall": 1795903938.588, "event": "captured", "seq": 889}
+{"wall": 1795903938.662, "event": "put", "seq": 889, "kind": "live", "status": 201, "ms": 73, "bytes": 101587}
+{"wall": 1795903940.584, "event": "captured", "seq": 890}
+{"wall": 1795903940.662, "event": "put", "seq": 890, "kind": "live", "status": 201, "ms": 78, "bytes": 99230}
+{"wall": 1795903942.601, "event": "captured", "seq": 891}
+{"wall": 1795903942.683, "event": "put", "seq": 891, "kind": "live", "status": 201, "ms": 82, "bytes": 100036}
+{"wall": 1795903944.599, "event": "captured", "seq": 892}
+{"wall": 1795903944.665, "event": "put", "seq": 892, "kind": "live", "status": 201, "ms": 65, "bytes": 101688}
+{"wall": 1795903946.594, "event": "captured", "seq": 893}
+{"wall": 1795903946.677, "event": "put", "seq": 893, "kind": "live", "status": 201, "ms": 83, "bytes": 100800}
+{"wall": 1795903948.589, "event": "captured", "seq": 894}
+{"wall": 1795903948.669, "event": "put", "seq": 894, "kind": "live", "status": 201, "ms": 79, "bytes": 101782}
+{"wall": 1795903950.585, "event": "captured", "seq": 895}
+{"wall": 1795903950.646, "event": "put", "seq": 895, "kind": "live", "status": 201, "ms": 61, "bytes": 98749}
+{"wall": 1795903950.669, "event": "put", "seq": 895, "kind": "duplicate", "status": 200, "ms": 4, "bytes": 98749}
+{"wall": 1795903952.601, "event": "captured", "seq": 896}
+{"wall": 1795903952.668, "event": "put", "seq": 896, "kind": "live", "status": 201, "ms": 66, "bytes": 100981}
+{"wall": 1795903954.596, "event": "captured", "seq": 897}
+{"wall": 1795903954.659, "event": "put", "seq": 897, "kind": "live", "status": 201, "ms": 63, "bytes": 101535}
+{"wall": 1795903956.591, "event": "captured", "seq": 898}
+{"wall": 1795903956.668, "event": "put", "seq": 898, "kind": "live", "status": 201, "ms": 77, "bytes": 100979}
+{"wall": 1795903958.588, "event": "captured", "seq": 899}
+{"wall": 1795903958.668, "event": "put", "seq": 899, "kind": "live", "status": 201, "ms": 80, "bytes": 102098}
+{"wall": 1795903958.676, "event": "epoch_end", "status": 200}
+{"wall": 1795903958.681, "event": "finish", "status": 200, "acked": 900, "damaged": []}
+{"wall": 1795903958.687, "event": "status", "state": "finishing", "epochs": [{"epoch": 0, "received_through": 899, "missing": [], "ended": true}], "inits": [0], "playout": {"position_us": 1789700000, "behind_live_ms": 8300, "speed": 1.0, "mode": "catch_up", "catch_up_eta_s": 1}, "playout_delay_ms": 8300}

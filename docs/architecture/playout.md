@@ -53,7 +53,7 @@ Holding screen: a slowly moving element (clock, progress ring) so the encoder do
 
 ## Crash recovery
 
-The playout checkpoints `(state, epoch, sequence, frame offset)` to Postgres every second. On restart it reconnects to MediaMTX and resumes from the checkpoint; the RTMP session to platforms is held by the forwarders, which see a short input gap rather than a reconnect. Whether the forwarders bridge that gap cleanly is measured on the bench in M4 and against real Twitch and YouTube in M5 (risk R7).
+The playout checkpoints `(state, epoch, sequence, frame offset)` to Postgres every second. On restart it publishes to MediaMTX again and resumes from the checkpoint. MediaMTX ends its readers when the old publish goes, so the forwarders reconnect too: each platform sees its stream drop and come back a few seconds later (measured on the bench in M4; against real Twitch and YouTube in M5, risk R7). So that no reader misses footage while it reconnects, a restarted playout shows the holding picture for 3 s before footage resumes (built 2026-11-28, after the restart run's viewer missed 1.7 s of catch-up footage without it).
 
 **Guarantee after a crash: at most about one second repeated, nothing skipped.** Frames already sent to MediaMTX cannot be part of a Postgres transaction, so a crash between sending and the next checkpoint replays the frames since that checkpoint (up to the checkpoint interval plus whatever the encoder had buffered). Without a crash, footage is never repeated. We accept this rather than build a delivery protocol to the platforms, which RTMP does not support. `segments.played_at` records that a segment was handed to the encoder, not that a viewer saw it.
 
