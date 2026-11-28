@@ -21,7 +21,7 @@ KEY = "live_123456789_AbC/dEf+gh"
 
 @pytest.fixture
 def dclient(settings: Settings) -> Iterator[TestClient]:
-    from tests.unit.conftest import TOKEN
+    from conftest import TOKEN  # pytest puts this test's folder on sys.path
     s = dataclasses.replace(settings, key_encryption_key=KEK)
     with TestClient(create_app(s), headers={"Authorization": f"Bearer {TOKEN}"}) as c:
         yield c
