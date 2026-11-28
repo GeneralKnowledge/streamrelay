@@ -22,7 +22,7 @@ from psycopg.types.json import Jsonb
 from psycopg_pool import AsyncConnectionPool
 from pydantic import BaseModel, Field
 
-from .. import backlog, db, pairing, validate
+from .. import backlog, db, pairing, secrets, validate
 from ..config import Settings
 from ..ids import uuid7
 from ..limits import RateLimiter, StorageGuard
@@ -95,6 +95,24 @@ class CreateBroadcast(BaseModel):
     destination_ids: list[uuid.UUID] = []
     catch_up: CatchUp = CatchUp()
     client_broadcast_ref: uuid.UUID
+
+
+class NewDestination(BaseModel):
+    kind: Literal["twitch", "youtube", "rtmp"]
+    name: str = Field(min_length=1, max_length=100)
+    ingest_url: str = Field(min_length=10, max_length=500)
+    stream_key: str = Field(min_length=1, max_length=500)
+
+
+def check_ingest_url(url: str) -> str:
+    """rtmps:// only (ADR 0006), with a host, and no credentials, query or fragment in it."""
+    from urllib.parse import urlsplit
+    u = urlsplit(url)
+    if u.scheme != "rtmps":
+        raise Rejected(422, "ingest_url must start with rtmps:// (stream keys travel encrypted only)")
+    if not u.hostname or u.username or u.password or u.query or u.fragment:
+        raise Rejected(422, "ingest_url needs a host and no credentials, query or fragment")
+    return url.rstrip("/")
 
 
 class EpochEnd(BaseModel):
@@ -208,11 +226,65 @@ def create_app(settings: Settings) -> FastAPI:
         log.info("device %s paired", dev_id)
         return {"device_id": str(dev_id), "token": token}
 
+    kek = secrets.load_key(settings.key_encryption_key)
+
+    def dest_json(r: tuple) -> dict[str, Any]:
+        return {"id": str(r[0]), "kind": r[1], "name": r[2], "ingest_url": r[3], "created_at": r[4].isoformat()}
+
+    @app.post("/v1/destinations", status_code=201)
+    async def add_destination(body: NewDestination, conn: Conn, dev: Device) -> dict[str, Any]:
+        if kek is None:
+            raise Rejected(503, "destinations need SR_KEY_ENCRYPTION_KEY on the server")
+        url = check_ingest_url(body.ingest_url)
+        did = uuid7()
+        enc, nonce = secrets.seal(kek, did, body.stream_key)
+        async with conn.transaction():
+            await conn.execute("SELECT pg_advisory_xact_lock(hashtextextended(%s, 0))", (f"dest:{dev[1]}",))
+            cur = await conn.execute("SELECT count(*) FROM destinations WHERE owner_id = %s", (dev[1],))
+            if (await cur.fetchone() or [0])[0] >= settings.max_destinations:
+                raise Rejected(429, f"at most {settings.max_destinations} destinations per account")
+            cur = await conn.execute(
+                "INSERT INTO destinations (id, owner_id, kind, name, ingest_url, stream_key_enc, stream_key_nonce)"
+                " VALUES (%s, %s, %s, %s, %s, %s, %s) RETURNING id, kind, name, ingest_url, created_at",
+                (did, dev[1], body.kind, body.name, url, enc, nonce))
+            row = await cur.fetchone()
+        assert row is not None
+        log.info("destination %s added (%s)", did, body.kind)
+        return dest_json(row)
+
+    @app.get("/v1/destinations")
+    async def list_destinations(conn: Conn, dev: Device) -> dict[str, Any]:
+        cur = await conn.execute("SELECT id, kind, name, ingest_url, created_at FROM destinations"
+                                 " WHERE owner_id = %s ORDER BY created_at", (dev[1],))
+        return {"destinations": [dest_json(r) for r in await cur.fetchall()]}
+
+    @app.delete("/v1/destinations/{did}", status_code=204)
+    async def delete_destination(did: uuid.UUID, conn: Conn, dev: Device) -> Response:
+        async with conn.transaction():
+            cur = await conn.execute(
+                "SELECT count(*) FROM broadcast_destinations bd JOIN broadcasts b ON b.id = bd.broadcast_id"
+                " WHERE bd.destination_id = %s AND bd.owner_id = %s AND b.state NOT IN ('finished', 'failed')"
+                " AND b.deleted_at IS NULL", (did, dev[1]))
+            if (await cur.fetchone() or [0])[0]:
+                raise Rejected(409, "destination is in use by an active broadcast")
+            await conn.execute("DELETE FROM broadcast_destinations WHERE destination_id = %s AND owner_id = %s",
+                               (did, dev[1]))
+            cur = await conn.execute("DELETE FROM destinations WHERE id = %s AND owner_id = %s RETURNING id",
+                                     (did, dev[1]))
+            if await cur.fetchone() is None:
+                raise HTTPException(404, "destination not found")
+        return Response(status_code=204)
+
     @app.post("/v1/broadcasts", status_code=201)
     async def create(body: CreateBroadcast, conn: Conn, dev: Device, response: Response) -> dict[str, Any]:
-        if body.destination_ids:
-            raise Rejected(422, "destinations arrive in M5; send an empty destination_ids list")
         bid = uuid7()
+        dest_ids = list(dict.fromkeys(body.destination_ids))
+        if dest_ids:
+            cur = await conn.execute("SELECT id FROM destinations WHERE owner_id = %s AND id = ANY(%s)",
+                                     (dev[1], dest_ids))
+            known = {r[0] for r in await cur.fetchall()}
+            if unknown := [str(d) for d in dest_ids if d not in known]:
+                raise Rejected(422, f"unknown destinations: {unknown}")
         async with conn.transaction():
             await conn.execute("SELECT pg_advisory_xact_lock(hashtextextended(%s, 0))", (f"create:{dev[1]}",))
             cur = await conn.execute("SELECT 1 FROM broadcasts WHERE device_id = %s AND client_ref = %s",
@@ -243,6 +315,9 @@ def create_app(settings: Settings) -> FastAPI:
             else:
                 await conn.execute("INSERT INTO events (broadcast_id, kind, detail) VALUES (%s, 'created', '{}')",
                                    (bid,))
+                for d in dest_ids:
+                    await conn.execute("INSERT INTO broadcast_destinations (broadcast_id, destination_id, owner_id)"
+                                       " VALUES (%s, %s, %s)", (bid, d, dev[1]))
         return {"broadcast_id": str(bid), "playout_delay_target_ms": settings.playout_delay_target_ms,
                 "max_segment_bytes": settings.max_segment_bytes}
 
@@ -456,8 +531,14 @@ def create_app(settings: Settings) -> FastAPI:
                    if target_s is not None and behind_s > target_s else None)
             playout = {"position_us": p[0], "behind_live_ms": p[2], "speed": float(p[1]), "mode": mode,
                        "catch_up_eta_s": round(eta) if eta is not None else None}
+        cur = await conn.execute(
+            "SELECT d.id, d.name, d.kind, bd.enabled, bd.status, bd.reconnects, bd.last_error"
+            " FROM broadcast_destinations bd JOIN destinations d ON d.id = bd.destination_id"
+            " WHERE bd.broadcast_id = %s ORDER BY d.created_at", (bid,))
+        dests = [{"id": str(r[0]), "name": r[1], "kind": r[2], "enabled": r[3], "status": r[4], "reconnects": r[5],
+                  "last_error": r[6]} for r in await cur.fetchall()]
         return {"state": state, "epochs": out, "inits": inits, "playout": playout,
-                "playout_delay_ms": p[2] if p else None}
+                "playout_delay_ms": p[2] if p else None, "destinations": dests}
 
     return app
 

@@ -1,5 +1,6 @@
 # M1 stack: Postgres, MediaMTX (the playout's receiver), the upload API and the
-# playout supervisor. Set SR_STATIC_TOKEN (the M1 device token) first:
+# playout supervisor, and the destination fan-out (needs SR_KEY_ENCRYPTION_KEY).
+# Set SR_STATIC_TOKEN (the M1 device token) first:
 #   SR_STATIC_TOKEN=$(openssl rand -hex 32) docker compose up -d --build --wait
 services:
   postgres:
@@ -26,6 +27,7 @@ services:
       SR_DATABASE_URL: postgresql://streamrelay:${SR_DB_PASSWORD:-streamrelay}@postgres:5432/streamrelay
       SR_STATIC_TOKEN: ${SR_STATIC_TOKEN:?set SR_STATIC_TOKEN}
       SR_RTMP_URL_TEMPLATE: rtmp://mediamtx:1935/live/{broadcast_id}
+      SR_KEY_ENCRYPTION_KEY: ${SR_KEY_ENCRYPTION_KEY:-}     # base64 of 32 bytes: openssl rand -base64 32
     volumes: [store:/data]
     ports: ["127.0.0.1:8080:8080"]
     depends_on:
@@ -42,6 +44,15 @@ services:
     volumes: [store:/data:ro]
     depends_on:
       api: {condition: service_healthy}     # the API applies migrations and runs the startup scan
+      mediamtx: {condition: service_started}
+
+  fanout:                                 # one copy-only forwarder per destination (M5, ADR 0006)
+    build: .
+    command: streamrelay-fanout
+    environment: *env
+    restart: unless-stopped                 # idles without SR_KEY_ENCRYPTION_KEY
+    depends_on:
+      api: {condition: service_healthy}
       mediamtx: {condition: service_started}
 
 volumes:

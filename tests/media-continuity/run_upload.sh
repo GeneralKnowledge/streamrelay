@@ -41,9 +41,38 @@ streamrelay-api > "$work/api.log" 2>&1 & pids+=($!)
 until curl -sf "http://127.0.0.1:$SR_PORT/v1/health" > /dev/null; do sleep 0.2; done
 streamrelay-playout --log-dir "$work/playout" > "$work/playout.log" 2>&1 & pids+=($!)
 
+# Destinations (M5): FANOUT_RECEIVERS="a=19361 b=19362" names rtmps receivers already listening on
+# localhost (cert from FANOUT_CA). Each becomes a destination whose stream key is its name plus a
+# random part; a recorder per receiver writes dest-<name>-<n>.flv, one file per session.
+phone_extra=()
+if [[ -n "${FANOUT_RECEIVERS:-}" ]]; then
+  export SR_KEY_ENCRYPTION_KEY=${SR_KEY_ENCRYPTION_KEY:-$(head -c 32 /dev/urandom | base64)}
+  export SR_FANOUT_CA_FILE=${FANOUT_CA:?set FANOUT_CA to the receivers CA certificate}
+  ids=()
+  for rx in $FANOUT_RECEIVERS; do
+    name=${rx%%=*}; port=${rx#*=}; key="$name-$(od -An -tx1 -N8 /dev/urandom | tr -d ' \n')"
+    echo "$name $port $key" >> "$work/receivers.txt"
+    id=$(curl -sf -H "Authorization: Bearer $SR_STATIC_TOKEN" -H 'Content-Type: application/json' \
+      -d "{\"kind\":\"rtmp\",\"name\":\"$name\",\"ingest_url\":\"rtmps://localhost:$port/live\",\"stream_key\":\"$key\"}" \
+      "http://127.0.0.1:$SR_PORT/v1/destinations" | python3 -c "import json,sys;print(json.load(sys.stdin)['id'])")
+    ids+=("$id")
+  done
+  phone_extra=(--destinations "$(IFS=,; echo "${ids[*]}")")
+  streamrelay-fanout > "$work/fanout.log" 2>&1 & pids+=($!)
+  while read -r name port key; do
+    ( i=0; while [[ ! -f "$work/stop_viewer" ]]; do
+        ffmpeg -nostdin -v warning -rw_timeout 5000000 -tls_verify 1 -ca_file "$FANOUT_CA" \
+          -i "rtmps://localhost:$port/live/$key" -c copy -f flv "$work/dest-$name-$i.flv" 2>> "$work/dest-$name.log" \
+          && true
+        [[ -s "$work/dest-$name-$i.flv" ]] && { echo "$(date +%s.%N) session $i closed" >> "$work/dest-$name.sessions"; i=$((i + 1)); }
+        sleep 0.5
+      done ) & pids+=($!)
+  done < "$work/receivers.txt"
+fi
+
 # The phone
 python3 "$root/tools/fake_phone/fake_phone.py" --api "http://127.0.0.1:$SR_PORT" --token "$SR_STATIC_TOKEN" \
-  --segments "$segs" --log "$work/phone.jsonl" "$@" > "$work/phone.out" 2>&1 & phone=$!
+  --segments "$segs" --log "$work/phone.jsonl" "${phone_extra[@]}" "$@" > "$work/phone.out" 2>&1 & phone=$!
 until [[ -s "$work/phone.out" ]]; do sleep 0.1; kill -0 $phone 2>/dev/null || { cat "$work/phone.out"; exit 1; }; done
 bid=$(head -1 "$work/phone.out")
 echo "broadcast $bid"
@@ -73,8 +102,17 @@ wait $phone || { echo "fake phone failed"; tail "$work/phone.out"; exit 1; }
 echo "phone done; waiting for the playout to finish"
 until grep -q "$bid: playout finished" "$work/playout.log"; do sleep 1; done
 # the viewer ends by itself when the publisher closes; give it 15 s
-if [[ -n "${KILL_PLAYOUT_AT:-}" ]]; then
+if [[ -n "${KILL_PLAYOUT_AT:-}" || -n "${FANOUT_RECEIVERS:-}" ]]; then
   sleep 3; touch "$work/stop_viewer"; pkill -INT -f "ffmpeg .*live/$bid" 2>/dev/null || true
+fi
+if [[ -n "${FANOUT_RECEIVERS:-}" ]]; then
+  sleep 5   # the forwarders see the end of their source and the recorders the end of theirs
+  while read -r _ _ key; do pkill -INT -f "ffmpeg .*live/$key" 2>/dev/null || true; done < "$work/receivers.txt"
+  curl -sf -H "Authorization: Bearer $SR_STATIC_TOKEN" "http://127.0.0.1:$SR_PORT/v1/broadcasts/$bid/status" \
+    > "$work/status.json" || true
+  curl -sf -H "Authorization: Bearer $SR_STATIC_TOKEN" "http://127.0.0.1:$SR_PORT/v1/destinations" \
+    > "$work/destinations.json" || true
+  psql "$SR_DATABASE_URL" -Atc "SELECT kind, detail FROM events ORDER BY id" > "$work/events.txt"
 fi
 for _ in $(seq 150); do kill -0 $rec 2>/dev/null || break; sleep 0.1; done
 kill -INT $rec 2>/dev/null || true; wait $rec 2>/dev/null || true

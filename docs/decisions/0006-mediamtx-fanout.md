@@ -11,5 +11,7 @@ Playout publishes once to a MediaMTX path on the Compose network (`rtmp://mediam
 
 MediaMTX does **not** own segments, ordering, holding media or recovery; StreamRelay does. Its own always-available/fallback feature is not used, because our playout already guarantees a continuous publish.
 
+**Built (M5, 2026-11-28).** `streamrelay-fanout` (`services/streamrelay/fanout.py`) runs the forwarders; keys are sealed with AES-256-GCM under `SR_KEY_ENCRYPTION_KEY`, the destination id as associated data. FFmpeg in the bench: 6.1.1 (Ubuntu 24.04 package), TLS through GnuTLS; `-tls_verify 1 -ca_file` refuses a self-signed certificate ("Peer certificate failed verification") and a trusted certificate for another hostname ("The certificate's owner does not match hostname"). The server image (`python:3.12-slim`, Debian's ffmpeg) is to be checked the same way when it is built for the Hetzner server.
+
 ## Revisit if
 MediaMTX adds latency or a failure mode we can't control; the forwarders can read straight from the playout over a local pipe instead.

@@ -222,8 +222,9 @@ class Phone:
         ref = a.ref or str(uuid.uuid4())
         if a.pair:
             self.pair(a.pair, a.pair_api or a.api)
+        dests = [d for d in a.destinations.split(",") if d]
         r = self.call("POST", "/v1/broadcasts", json={"title": a.title, "client_broadcast_ref": ref,
-                                                      "catch_up": self.catch_up()})
+                                                      "catch_up": self.catch_up(), "destination_ids": dests})
         r.raise_for_status()
         self.bid = r.json()["broadcast_id"]
         t0 = time.time()
@@ -311,6 +312,7 @@ def main() -> None:
     ap.add_argument("--max-speed", type=float, default=1.25, help="catch-up speed (1.0-1.5)")
     ap.add_argument("--max-delay", type=int, help="hold mode: speed up only above this delay (s)")
     ap.add_argument("--title", default="fake phone")
+    ap.add_argument("--destinations", default="", help="destination ids, comma separated (M5)")
     ap.add_argument("--ref")
     ap.add_argument("--pair", help="pairing code: pair first and use the issued token")
     ap.add_argument("--pair-api", help="pair against this URL instead of --api (e.g. straight to the server,\
