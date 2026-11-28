@@ -1,0 +1,15 @@
+2026-11-28 21:43:48,641 INFO streamrelay.playout.supervisor 01a2241d-44cc-7ad4-9ad6-bc917c5a8d51: starting playout
+2026-11-28 21:43:55,938 INFO streamrelay.playout 01a2241d-44cc-7ad4-9ad6-bc917c5a8d51: starting -> live {'resumed_at': (0, 0)}
+2026-11-28 21:44:23,938 INFO streamrelay.playout 01a2241d-44cc-7ad4-9ad6-bc917c5a8d51: live -> holding {}
+2026-11-28 21:44:58,072 INFO streamrelay.playout 01a2241d-44cc-7ad4-9ad6-bc917c5a8d51: holding -> live {'resumed_at': (0, 14)}
+2026-11-28 21:44:58,072 INFO streamrelay.playout 01a2241d-44cc-7ad4-9ad6-bc917c5a8d51: live -> catching_up {'backlog_s': 20.0}
+2026-11-28 21:45:28,128 WARNING streamrelay.playout.supervisor 01a2241d-44cc-7ad4-9ad6-bc917c5a8d51: playout exited with -9; restarting in 1 s
+2026-11-28 21:45:29,132 INFO streamrelay.playout.supervisor 01a2241d-44cc-7ad4-9ad6-bc917c5a8d51: starting playout
+2026-11-28 21:45:29,378 INFO streamrelay.playout 01a2241d-44cc-7ad4-9ad6-bc917c5a8d51: resumed from checkpoint ('catching_up', 0, 35, 26, 2940)
+2026-11-28 21:45:32,381 INFO streamrelay.playout 01a2241d-44cc-7ad4-9ad6-bc917c5a8d51: resuming -> live {'resumed': True}
+2026-11-28 21:45:32,381 INFO streamrelay.playout 01a2241d-44cc-7ad4-9ad6-bc917c5a8d51: live -> catching_up {'backlog_s': 34.0}
+2026-11-28 21:46:21,547 INFO streamrelay.playout 01a2241d-44cc-7ad4-9ad6-bc917c5a8d51: catching_up -> live {'backlog_s': 7.8}
+2026-11-28 21:47:47,814 INFO streamrelay.playout 01a2241d-44cc-7ad4-9ad6-bc917c5a8d51: live -> finishing {}
+2026-11-28 21:47:56,947 INFO streamrelay.playout 01a2241d-44cc-7ad4-9ad6-bc917c5a8d51: finishing -> ended {}
+2026-11-28 21:48:06,981 INFO streamrelay.playout 01a2241d-44cc-7ad4-9ad6-bc917c5a8d51: ended -> finished {}
+2026-11-28 21:48:07,898 INFO streamrelay.playout.supervisor 01a2241d-44cc-7ad4-9ad6-bc917c5a8d51: playout finished

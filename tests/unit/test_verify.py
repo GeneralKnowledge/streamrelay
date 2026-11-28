@@ -88,3 +88,26 @@ def test_sessions():
     assert verify.viewer_closed_after_publisher(MTX_OK)
     assert verify.count_sessions(MTX_RECONNECT, "live/b") == (2, 2)          # fails the "1 session" gates
     assert not verify.viewer_closed_after_publisher(MTX_RECONNECT)           # the viewer was cut mid-broadcast
+
+
+def test_tone_hz_reads_pitch():
+    import numpy as np
+    t = np.arange(4800) / 48000
+    assert abs(verify.tone_hz(np.sin(2 * np.pi * 1000 * t)) - 1000) < 5
+    # a tempo stage that shifted pitch by 25% would be caught
+    assert abs(verify.tone_hz(np.sin(2 * np.pi * 1250 * t)) - 1250) < 5
+
+
+def test_all_seconds_catches_a_skip():
+    codes = list(range(0, 300)) + [HOLD] * 30 + list(range(300, 600))   # held, then carried on
+    assert verify.check_all_seconds(codes, 0, 19).passed
+    codes_skip = list(range(0, 300)) + list(range(360, 600))
+    c = verify.check_all_seconds(codes_skip, 0, 19)
+    assert not c.passed and "missing [10, 11]" in c.value
+
+
+def test_restart_checks():
+    before, after = list(range(0, 300)), list(range(290, 600))
+    assert all(c.passed for c in verify.restart_checks([before, after], [10.0], [0.0, 12.0]))
+    slow = verify.restart_checks([before, after], [10.0], [0.0, 30.0])
+    assert not all(c.passed for c in slow)

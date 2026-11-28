@@ -1,0 +1,140 @@
+{
+ "broadcast_id": "01a2241c-36ef-76ad-9b90-50bc1e783246",
+ "offline_windows_rel_s": [
+  [
+   120.0,
+   420.0
+  ]
+ ],
+ "viewer_warning_lines": [],
+ "recording_seconds": 1817.3,
+ "source_seconds_shown": 1800,
+ "source_seconds_range": [
+  0,
+  1799
+ ],
+ "source_frame_largest_step": 2,
+ "clock_mapping": {
+  "offset_frames": 60,
+  "recorded_switches": 4,
+  "max_mismatch_frames": 0
+ },
+ "catch_up_seconds_at_full_speed": 584,
+ "catch_up_episodes": [
+  {
+   "backlog_s": 31.87,
+   "outage_s": 300.0,
+   "predicted_s": 600.0,
+   "took_s": 585.5
+  }
+ ],
+ "final_delay_s": 9.4,
+ "total_offline_s": 300.0,
+ "cpu_mean_core": 0.266,
+ "cpu_by_showing": {
+  "starting": 0.274,
+  "footage": 0.281,
+  "holding": 0.192,
+  "ended": 0.22
+ },
+ "cpu_max_1s": 0.42,
+ "late_ticks": 13,
+ "late_max_s": 0.217,
+ "phone_puts": {
+  "200": 36,
+  "201": 900,
+  "429": 10
+ },
+ "phone_acknowledged": 900,
+ "phone_segments": 900,
+ "store_play_results": {
+  "played": "900"
+ },
+ "checks": [
+  {
+   "name": "publish sessions at the receiver",
+   "passed": true,
+   "value": 1,
+   "gate": "1"
+  },
+  {
+   "name": "viewer sessions (no reconnect)",
+   "passed": true,
+   "value": 1,
+   "gate": "1"
+  },
+  {
+   "name": "viewer disconnected only after the broadcast ended",
+   "passed": true,
+   "value": true,
+   "gate": "True"
+  },
+  {
+   "name": "viewer warnings",
+   "passed": true,
+   "value": 0,
+   "gate": "0"
+  },
+  {
+   "name": "video PTS strictly increasing",
+   "passed": true,
+   "value": "0 non-increasing of 54520",
+   "gate": "0"
+  },
+  {
+   "name": "video gaps over 1.5 frames",
+   "passed": true,
+   "value": "0 (max 34.0 ms)",
+   "gate": "0"
+  },
+  {
+   "name": "audio gaps over 25 ms",
+   "passed": true,
+   "value": "0 (max 1.0 ms)",
+   "gate": "0"
+  },
+  {
+   "name": "footage frames in source order, none twice",
+   "passed": true,
+   "value": "45218 frames, 0 repeated, 0 out of order",
+   "gate": "0 repeated, 0 out of order"
+  },
+  {
+   "name": "recorded switches match the playout log",
+   "passed": true,
+   "value": "4 switches, max 0 frame off",
+   "gate": "<= 1 frame"
+  },
+  {
+   "name": "gap 1: holding visible after uploads stopped",
+   "passed": true,
+   "value": "6.2 s",
+   "gate": "<= 10 s"
+  },
+  {
+   "name": "gap 1: footage back after uploads resumed",
+   "passed": true,
+   "value": "0.4 s",
+   "gate": "<= 12 s"
+  },
+  {
+   "name": "every source second shown (nothing skipped)",
+   "passed": true,
+   "value": "1800 of 1800",
+   "gate": "all"
+  },
+  {
+   "name": "tone pitch during catch-up (1 kHz)",
+   "passed": true,
+   "value": "1000.0-1000.9 Hz over 584 windows",
+   "gate": "1000 Hz \u00b12%"
+  },
+  {
+   "name": "catch-up 1: back to target within prediction + 2 min",
+   "passed": true,
+   "value": "586 s (predicted 600 s)",
+   "gate": "<= 720 s"
+  }
+ ],
+ "verdict": "pass"
+}

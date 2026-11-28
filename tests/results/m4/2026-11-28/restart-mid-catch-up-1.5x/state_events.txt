@@ -1,0 +1,10 @@
+2026-11-28 21:43:55.941061+00|{"n": 211, "prev": "starting", "state": "live", "resumed_at": [0, 0]}
+2026-11-28 21:44:23.941592+00|{"n": 1051, "prev": "live", "state": "holding"}
+2026-11-28 21:44:58.07894+00|{"n": 2075, "prev": "holding", "state": "live", "resumed_at": [0, 14]}
+2026-11-28 21:44:58.081568+00|{"n": 2075, "prev": "live", "state": "catching_up", "backlog_s": 20.0}
+2026-11-28 21:45:32.385345+00|{"n": 3030, "prev": "resuming", "state": "live", "resumed": true}
+2026-11-28 21:45:32.386838+00|{"n": 3030, "prev": "live", "state": "catching_up", "backlog_s": 34.0}
+2026-11-28 21:46:21.549928+00|{"n": 4505, "prev": "catching_up", "state": "live", "backlog_s": 7.8}
+2026-11-28 21:47:47.816017+00|{"n": 7093, "prev": "live", "state": "finishing"}
+2026-11-28 21:47:56.95013+00|{"n": 7367, "prev": "finishing", "state": "ended"}
+2026-11-28 21:48:06.983755+00|{"n": 7668, "prev": "ended", "state": "finished"}

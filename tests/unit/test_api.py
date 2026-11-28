@@ -261,3 +261,23 @@ def test_schema_doc_matches_migration():
     with open(os.path.join(root, "docs/architecture/schema.sql")) as a, \
          open(os.path.join(root, "services/streamrelay/migrations/0001_initial.sql")) as b:
         assert a.read() == b.read()
+
+
+def test_status_reports_catch_up(client: TestClient, settings: Settings):
+    r = client.post("/v1/broadcasts", json={"title": "t", "client_broadcast_ref": str(uuid.uuid4()),
+                                            "catch_up": {"mode": "catch_up", "max_speed": 1.5}})
+    bid = r.json()["broadcast_id"]
+    assert client.get(f"/v1/broadcasts/{bid}/status").json()["playout"] is None
+    with psycopg.connect(settings.database_url, autocommit=True) as db:
+        db.execute("INSERT INTO playout_checkpoints (broadcast_id, state, speed, position_us, behind_live_ms)"
+                   " VALUES (%s, 'catching_up', 1.5, 100000000, 68000)", (bid,))
+    p = client.get(f"/v1/broadcasts/{bid}/status").json()["playout"]
+    # 68 s behind against an 8 s target at 1.5x: 60 s of backlog takes 120 s
+    assert p["mode"] == "catch_up" and p["speed"] == 1.5 and p["catch_up_eta_s"] == 120
+
+
+def test_writes_commit_before_the_answer(client: TestClient):
+    # Over uvicorn the pool took a connection back (and committed) after the response was sent, so
+    # the M4 hold run's finish, right after its epoch end, got 409. The test client doesn't show
+    # that timing, so check the cause: pool connections autocommit, and transaction blocks commit.
+    assert client.app.state.pool.kwargs["autocommit"] is True  # type: ignore[attr-defined]

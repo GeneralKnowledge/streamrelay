@@ -1,0 +1,123 @@
+{
+ "receivers": {
+  "a": {
+   "sessions": 1,
+   "footage_frames": 10771,
+   "api_status": "stopped",
+   "api_reconnects": 0
+  },
+  "b": {
+   "sessions": 2,
+   "footage_frames": 6895,
+   "api_status": "stopped",
+   "api_reconnects": 6,
+   "publishes_s": [
+    6.3,
+    248.3
+   ],
+   "reconnected_after_lift_s": 8.3
+  },
+  "self": {
+   "sessions": 0,
+   "footage_frames": 0,
+   "api_status": "stopped",
+   "api_reconnects": 16
+  },
+  "other": {
+   "sessions": 0,
+   "footage_frames": 0,
+   "api_status": "stopped",
+   "api_reconnects": 16
+  }
+ },
+ "checks": [
+  {
+   "name": "a session 0: footage frames in source order, none twice",
+   "passed": true,
+   "value": "10771 frames, 0 repeated, 0 out of order",
+   "gate": "0 repeated, 0 out of order"
+  },
+  {
+   "name": "a: never dropped (one publish at the receiver)",
+   "passed": true,
+   "value": 1,
+   "gate": "1"
+  },
+  {
+   "name": "a: one recording session",
+   "passed": true,
+   "value": 1,
+   "gate": "1"
+  },
+  {
+   "name": "a: no reconnects in the API",
+   "passed": true,
+   "value": 0,
+   "gate": "0"
+  },
+  {
+   "name": "b session 0: footage frames in source order, none twice",
+   "passed": true,
+   "value": "3324 frames, 0 repeated, 0 out of order",
+   "gate": "0 repeated, 0 out of order"
+  },
+  {
+   "name": "b session 1: footage frames in source order, none twice",
+   "passed": true,
+   "value": "3571 frames, 0 repeated, 0 out of order",
+   "gate": "0 repeated, 0 out of order"
+  },
+  {
+   "name": "b: was up before the block",
+   "passed": true,
+   "value": [
+    6.3,
+    248.3
+   ],
+   "gate": "a publish before 120 s"
+  },
+  {
+   "name": "b: reconnected by itself after the block lifted",
+   "passed": true,
+   "value": "8.3 s",
+   "gate": "<= 40 s"
+  },
+  {
+   "name": "b: reconnects counted in the API",
+   "passed": true,
+   "value": 6,
+   "gate": ">= 1"
+  },
+  {
+   "name": "self: bad certificate refused (nothing delivered)",
+   "passed": true,
+   "value": "0 sessions",
+   "gate": "0"
+  },
+  {
+   "name": "self: the API says why",
+   "passed": true,
+   "value": "[tls] Peer certificate failed verification",
+   "gate": "a TLS error"
+  },
+  {
+   "name": "other: bad certificate refused (nothing delivered)",
+   "passed": true,
+   "value": "0 sessions",
+   "gate": "0"
+  },
+  {
+   "name": "other: the API says why",
+   "passed": true,
+   "value": "[tls] The certificate's owner does not match hostname localhost",
+   "gate": "a TLS error"
+  },
+  {
+   "name": "stream keys in logs, events or API answers",
+   "passed": true,
+   "value": "none",
+   "gate": "none"
+  }
+ ],
+ "verdict": "pass"
+}

@@ -11,6 +11,7 @@ import time
 from collections import deque
 from collections.abc import Callable
 from dataclasses import dataclass, field
+from fractions import Fraction
 from typing import Any
 
 import av
@@ -158,6 +159,48 @@ class AudioFifo:
         return got
 
 
+class Tempo:
+    """The catch-up speed stage for audio: FFmpeg's atempo through a libavfilter graph (pitch preserved).
+
+    One graph per speed; a speed change flushes the old graph's tail before the new one starts, so
+    no source audio is lost or played twice across a ramp step.
+    """
+
+    def __init__(self, speed: float) -> None:
+        self.speed = speed
+        self.g = av.filter.Graph()
+        self.src = self.g.add_abuffer(format="fltp", sample_rate=SR, layout="stereo", time_base=Fraction(1, SR))
+        at = self.g.add("atempo", f"{speed:.4f}")
+        fmt = self.g.add("aformat", "sample_fmts=fltp:channel_layouts=stereo")
+        self.sink = self.g.add("abuffersink")
+        self.src.link_to(at)
+        at.link_to(fmt)
+        fmt.link_to(self.sink)
+        self.g.configure()
+        self.pts = 0
+
+    def push(self, a: np.ndarray) -> list[np.ndarray]:
+        f = av.AudioFrame.from_ndarray(np.ascontiguousarray(a, np.float32), format="fltp", layout="stereo")
+        f.sample_rate, f.pts, f.time_base = SR, self.pts, Fraction(1, SR)
+        self.pts += a.shape[1]
+        self.src.push(f)
+        return self._pull()
+
+    def flush(self) -> list[np.ndarray]:
+        self.src.push(None)
+        return self._pull()
+
+    def _pull(self) -> list[np.ndarray]:
+        out = []
+        while True:
+            try:
+                f = self.sink.pull()
+                assert isinstance(f, av.AudioFrame)
+                out.append(f.to_ndarray())
+            except (av.BlockingIOError, av.EOFError):
+                return out
+
+
 CARD_TEXT = {
     "starting": ("Starting soon", "The broadcast will begin in a moment"),
     "holding": ("Reconnecting…", "The stream will continue in a moment"),
@@ -186,7 +229,7 @@ class Cards:
     def __init__(self) -> None:
         self.big, self.small = _font(64), _font(36)
         self.rng = np.random.default_rng(1)
-        self.cache: dict[tuple[str, str], np.ndarray] = {}
+        self.cache: dict[tuple[str, ...] | tuple[str, int, str], np.ndarray] = {}
 
     def _base(self, kind: str, line3: str) -> np.ndarray:
         k = (kind, line3)
@@ -209,6 +252,29 @@ class Cards:
         y = self._base(kind, line3).copy()
         x = int((n * 12) % (W - 60))
         y[560:580, x:x + 60] = 200                       # moving bar (luma plane): the output is alive
+        return av.VideoFrame.from_ndarray(y, format="yuv420p")
+
+    def frozen(self, last: av.VideoFrame, n: int, line: str = "") -> av.VideoFrame:
+        """Hold mode's holding picture: the last footage frame, frozen, with a small "Reconnecting…" badge.
+
+        The barcode strip is set to HOLD_CODE like every generated frame, so tools/verify counts it as
+        a card, not a repeated source frame. A dot in the badge moves so the encoder never sees a static picture.
+        """
+        k = ("frozen", id(last), line)
+        if k not in self.cache:
+            if len(self.cache) > 8:
+                self.cache.clear()
+            img = Image.fromarray(last.to_ndarray(format="rgb24"))
+            d = ImageDraw.Draw(img)
+            d.rounded_rectangle((W - 470, H - 110, W - 30, H - 30), radius=16, fill=(20, 20, 28))
+            d.text((W - 250, H - 70), f"Reconnecting… {line}".strip(), font=self.small, fill=(240, 240, 240),
+                   anchor="mm")
+            arr = np.asarray(img).copy()
+            arr[0:BLOCK, 0:BITS * BLOCK, :] = 255
+            self.cache[k] = av.VideoFrame.from_ndarray(arr, format="rgb24").reformat(format="yuv420p").to_ndarray()
+        y = self.cache[k].copy()
+        x = W - 460 + int((n * 6) % 420)
+        y[H - 36:H - 32, x:x + 12] = 200
         return av.VideoFrame.from_ndarray(y, format="yuv420p")
 
     def audio(self, k: int) -> np.ndarray:

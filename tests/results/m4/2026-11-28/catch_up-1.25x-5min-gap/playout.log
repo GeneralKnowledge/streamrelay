@@ -1,0 +1,10 @@
+2026-11-28 21:11:25,602 INFO streamrelay.playout.supervisor 01a223ff-9eba-77fd-b7b1-3e0a65c50bef: starting playout
+2026-11-28 21:11:32,877 INFO streamrelay.playout 01a223ff-9eba-77fd-b7b1-3e0a65c50bef: starting -> live {'resumed_at': (0, 0)}
+2026-11-28 21:13:30,877 INFO streamrelay.playout 01a223ff-9eba-77fd-b7b1-3e0a65c50bef: live -> holding {}
+2026-11-28 21:18:24,977 INFO streamrelay.playout 01a223ff-9eba-77fd-b7b1-3e0a65c50bef: holding -> live {'resumed_at': (0, 59)}
+2026-11-28 21:18:25,010 INFO streamrelay.playout 01a223ff-9eba-77fd-b7b1-3e0a65c50bef: live -> catching_up {'backlog_s': 16.0}
+2026-11-28 21:37:54,844 INFO streamrelay.playout 01a223ff-9eba-77fd-b7b1-3e0a65c50bef: catching_up -> live {'backlog_s': 7.9}
+2026-11-28 21:41:24,977 INFO streamrelay.playout 01a223ff-9eba-77fd-b7b1-3e0a65c50bef: live -> finishing {}
+2026-11-28 21:41:34,544 INFO streamrelay.playout 01a223ff-9eba-77fd-b7b1-3e0a65c50bef: finishing -> ended {}
+2026-11-28 21:41:44,580 INFO streamrelay.playout 01a223ff-9eba-77fd-b7b1-3e0a65c50bef: ended -> finished {}
+2026-11-28 21:41:45,446 INFO streamrelay.playout.supervisor 01a223ff-9eba-77fd-b7b1-3e0a65c50bef: playout finished
